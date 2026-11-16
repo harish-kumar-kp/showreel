@@ -459,7 +459,7 @@
     },
     {
       title: "Mouse Hunt 1997",
-      AspectRatio: "16:9", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
+      AspectRatio: "16:9", // "fit" (default) | "fill" | "zoom" | "16:9_1" |"16:9_2" | "4:3" | "squeeze"
       src: "https://archive.org/download/mousehunt1997_202001/Mousehunt%20%281997%29.mp4",
       thumb: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQM0I8vZl-cVzqrMgMIldwn0Jj0KVqKtkl0y3_qtzvbyw&s=10",
       subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
@@ -1151,7 +1151,7 @@
   },
 {
     title: "Encino Man (1992)",
-    AspectRatio: "zoom", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
+    AspectRatio: "16:9", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
     src: "https://archive.org/download/encino-man-1992_202412/ENCINO_MAN_1992.mp4",
     thumb: "https://image.tmdb.org/t/p/original/eIWkzF32Zt8IYA2n6OmwAEKq8gK.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Encino.Man.1992.1080p.WEBRip.x264-RARBG.srt",
@@ -1236,7 +1236,7 @@
 
    {
       title: "DUMB & DUMBER 1994",
-      AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
+      AspectRatio: "zoom", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
       src: "https://ia600700.us.archive.org/32/items/dumb-and-dumber-dvdiso/DUMBDUMBER.mp4",
       thumb: "https://shatpod.com/movies/wp-content/uploads/Dumb-and-Dumber-Poster-1994.jpg",
       subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
