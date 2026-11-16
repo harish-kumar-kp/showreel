@@ -386,19 +386,38 @@
     transform: scaleY(1.40);
     transform-origin: center center;
   }
-  }
-  video[data-ratio="zoom"] {
+  /*video[data-ratio="zoom"] {
     width: 100%;
     height: 100%;
     object-fit: cover;
     object-position: center center;
   }
+
   video[data-ratio="16:9"] {
     width: 120%;
     height: 120%;
     object-fit: cover;
     object-position: center center;
+  }*/
+
+ video[data-ratio="zoom"] {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center center;
+    transform: scale(1.15);          /* zoom: 1.15x scale-up from the centre */
+    transform-origin: center center;
   }
+
+ video[data-ratio="16:9"] {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center center;
+    transform: scale(1.30);          /* zoom: 1.30x scale-up from the centre */
+    transform-origin: center center;
+  }
+
   video[data-ratio="4:3"] {
     flex: 0 1 auto;
     width: auto;
@@ -1490,10 +1509,10 @@
     const eff = Math.max(h, Math.round(w * 9 / 16));
     if (eff >= 2000) return '4K';
     if (eff >= 1300) return '1440p';
-    if (eff >= 950)  return '1080p';
-    if (eff >= 650)  return '720p';
-    if (eff >= 450)  return '480p';
-    if (eff >= 300)  return '360p';
+    if (eff >= 950)  return 'FHD';
+    if (eff >= 650)  return 'HD';
+    if (eff >= 450)  return 'SD';
+    if (eff >= 300)  return 'VCD';
     return h + 'p';
   }
   function chLabel(n) {
