@@ -42,7 +42,7 @@
     {
       title: "Big Buck Bunny -Short",
       AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
-      src: "https://commons.wikimedia.org/wiki/File:Big_Buck_Bunny_4K.webm",
+      src: "https://archive.org/download/BigBuckBunny_328/BigBuckBunny_512kb.mp4",
       thumb: "https://i1.sndcdn.com/artworks-000005011281-9brqv2-t1080x1080.jpg",
       subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
       category: "Shorts"
@@ -1151,8 +1151,8 @@
   },
 {
     title: "Encino Man (1992)",
-    AspectRatio: "16:9", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
-    src: "https://archive.org/download/encino-man-1992_202412/ENCINO_MAN_1992.mp4",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
+    src: "https://archive.org/download/encino.-man.-1992.720p.-webrip.x-264.-aac-yts.-mx/Encino.Man.1992.720p.WEBRip.x264.AAC-%5BYTS.MX%5D.mp4",
     thumb: "https://image.tmdb.org/t/p/original/eIWkzF32Zt8IYA2n6OmwAEKq8gK.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Encino.Man.1992.1080p.WEBRip.x264-RARBG.srt",
     category: "Comedy",
@@ -1999,6 +1999,14 @@
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category: ["Action", "007"]
   },
+{
+    title: "From Russia with Love",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://ia801008.us.archive.org/26/items/james-bond-collection/James%20Bond%201-3.mp4",
+    thumb: "https://thumbs.worthpoint.com/zoom/images1/1/0715/22/james-bond-movie-posters-poster-1962_1_40644b06d5bc3891e9696ec7d3c776de.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: ["Action","007"],
+  },
   {
     title: "007:James Bond On Her Majesty's Secret Service (1969)",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
@@ -2014,6 +2022,39 @@
     thumb: "https://www.007.com/wp-content/uploads/2020/08/GE-1.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category: ["Action", "007"]
+  },
+
+  {
+    title: "Watch Tomorrow Never Dies (james Bond 007)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/watch-tomorrow-never-dies-james-bond-007/Watch%20Tomorrow%20Never%20Dies%20%28james%20Bond%20007%29.mp4",
+    thumb: "https://thumbs.worthpoint.com/zoom/images1/360/0313/15/tomorrow-never-dies-quad-poster-007_360_03a48cc3771be6a797fd6de88b4bd53e.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: ["Action","007"],
+  },
+  {
+    title: "James Bond Tomorrow Never Dies (1997)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/details/noah.-2014.720p.-blu-ray.x-264.-yify/James.Bond.Tomorrow.Never.Dies.1997.720p.BRrip.x264.YIFY.mp4",
+    thumb: "https://www.vintagemovieposters.co.uk/wp-content/uploads/2015/07/tomorrowneverdies1-482x359.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: ["Action","007"],
+  },
+  {
+    title: "Bond Die Another Day",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/die-another-day.-720p/World4ufree1.bond_DieAnotherDay.720pDual.mp4",
+    thumb: "https://bondscenes.com/wp-content/uploads/2023/03/Die-Another-Day.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: ["Action","007"],
+  },
+  {
+    title: "DieAnotherDay 720pDual",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://dn720300.ca.archive.org/0/items/die-another-day.-720p/World4ufree1.bond_DieAnotherDay.720pDual.mp4",
+    thumb: "https://pic-bstarstatic.akamaized.net/ugc/75d8fa1dae0ce0a17fb65a1b690bcae0cf350471.png@320w_180h_1e_1c_90q",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: ["Action","007"],
   },
   {
     title: "Skyfall (2012)",
@@ -2280,6 +2321,14 @@
     },
  
     {
+      title: "TrueLies 1994",
+      AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
+      src: "https://archive.org/download/true.-lies.-1994.-bootleg.-repack.-1080p.-blu-ray.x-264.-aac-5.1-yts.-mx_202401/True.Lies.1994.BOOTLEG.REPACK.1080p.BluRay.x264.AAC5.1-%5BYTS.MX%5D.mp4",
+      thumb: "https://m.media-amazon.com/images/S/pv-target-images/7f1febf752aba2f8e392247717048c68eb8d64f5a05ddcae893f039d6383c164.png",
+      subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+      category: "Action"
+    },
+ {
       title: "TrueLies 1994",
       AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
       src: "https://archive.org/download/true-lies-1994-d-theater/True%20Lies%20%281994%29%20%5BD-Theater%5D.mp4",
@@ -2714,7 +2763,7 @@
   {
     title: "Ghost Ship",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
-    src: "https://archive.org/download/ghost-ship-720p/Ghost-Ship_720p.mp4",
+    src: "https://ia600505.us.archive.org/29/items/ghost.-ship.-2002.1080p.-br-rip.x-264.-yify/Ghost.Ship.2002.1080p.BrRip.x264.YIFY.mp4",
     thumb: "https://img.wallpapic.com/i7565-945-339/medium/ghost-ship-poster-movie-ocean-wallpaper.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category: "Thriller"
@@ -2779,7 +2828,7 @@
   {
     title: "Army Of Darkness",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
-    src: "https://ia800703.us.archive.org/25/items/army-of-darkness_202507/ARMY_OF_DARKNESS.mp4",
+    src: "https://dn720304.ca.archive.org/0/items/dogma.-1999.1080p.-br-rip.x-264.-bokutox.-yify_202204/Army%20of%20Darkness%20%28Director%27s%20Cut%29.mp4",
     thumb: "https://get.wallhere.com/photo/movie-poster-Army-of-Darkness-Ashley-J-Williams-deadite-Deadite-Sheila-necronomicon-Oldsmobile-Delta-88-1877157.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category: "Thriller"
@@ -2787,7 +2836,7 @@
   {
     title: "Army Of Darkness (1992)",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
-    src: "https://archive.org/download/army-of-darkness-1992-vhs-rip-1/ARMY%20OF%20DARKNESS%201992%20VHS%20RIP-1.mp4",
+    src: "https://dn720304.ca.archive.org/0/items/dogma.-1999.1080p.-br-rip.x-264.-bokutox.-yify_202204/Army_Of_Darkness_-_Primitive_Screwhead_Edition%20supermarket%20alternative%20end.mp4",
     thumb: "https://www.armytimes.com/resizer/My_NhC1dDpuYK6KzHRhr3pcV9Zw=/1024x0/filters:format(jpg):quality(70)/cloudfront-us-east-1.images.arcpublishing.com/archetype/VLUJGM6BA5GIBNBOGUEM66RP3A.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category: "Thriller"
@@ -2984,7 +3033,7 @@
     {
       title: "Spaceballs 1987",
       AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
-      src: "https://archive.org/details/spaceballs-1987-mel-brooks-vhs-film",
+      src: "https://archive.org/details/dogma.-1999.1080p.-br-rip.x-264.-bokutox.-yify_202204/Spaceballs+(1987).mp4",
       thumb: "https://ccapp.osu.edu/sites/default/files/styles/news_and_events_image/public/2022-11/event_spaceballs_0.jpg?h=d1cb525d&itok=6elScADy",
       subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt", 
       category: "Comedy"
@@ -3923,6 +3972,1065 @@
     thumb: "https://www.mauvais-genres.com/46672-thickbox_default/the-towering-inferno-us-movie-poster-27x41-in-1974-john-guillermin-steve-mcqueen.jpg",
     subtitle: "https://archive.org/download/the.-towering.-inferno.-1974/The.Towering.Inferno.1974.English.srt",
     category: "unknown",
+  },
+
+  {
+    title: "That Darn Cat (1965)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/that-darn-cat-1965_202205/That%20Darn%20Cat%201965.mp4",
+    thumb: "https://1.bp.blogspot.com/-qd-RgqERy2s/Xxsmx2EfdNI/AAAAAAAAMdI/ucQU0IxOPboce8q177HAxd9eTqe2j9nSgCLcBGAsYHQ/s1600/1965_film_that_darn_cat_poster.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Coonskin",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/coonskin_202512/Coonskin.mp4",
+    thumb: "https://images-na.ssl-images-amazon.com/images/S/pv-target-images/11d34670d8a5b040412ef7c47bc083af6e9df89acc1a1169a80df0301140d96b._RI_.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "The 9 Lives Of Fritz The Cat",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/the-9-lives-of-fritz-the-cat/The%209%20Lives%20of%20Fritz%20the%20Cat.mp4",
+    thumb: "https://i.ebayimg.com/00/s/MTEwOVgxNDA3/z/-0oAAOSwHhNjOkTP/$_57.JPG?set_id=8800005007",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "The Lost World Of Sinbad",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+
+
+    src: "https://archive.org/download/the-lost-world-of-sinbad/The%20Lost%20World%20of%20Sinbad.mp4",
+    thumb: "https://m.media-amazon.com/images/I/515TEEAkwkL._AC_.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "The Black Hole 1979 (1979)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/details/doctor-dolittle-1967/The Black Hole 1979.mp4",
+    thumb: "http://manapop.com/wp-content/uploads/2017/11/The-Black-Hole.png",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Blacula (1972)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+
+    src: "https://archive.org/download/blacula-1972_202512/Blacula%20%281972%29.mp4",
+    thumb: "https://bmovieenema.com/wp-content/uploads/2016/10/blaculabanner.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Messiah Of Evil (1973)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/messiah.of.-evil.-1973.1080p.-blu-ray.-h-264.-aac-rarbg_202406/Messiah.of.Evil.1973.1080p.BluRay.H264.AAC-RARBG.mp4",
+    thumb: "https://metadata-static.plex.tv/8/gracenote/8f6471fd60923de6bc572ce5ce0adb0a.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Frogs (1972)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/frogs.-1972.1080p.-blu-ray.-h-264.-aac-rarbg/Frogs.1972.1080p.BluRay.H264.AAC-RARBG.mp4",
+    thumb: "https://www.canvasprintsperth.com.au/wp-content/uploads/2025/04/FROGS-Movie-Poster-Framed-Wall-Art-scaled.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "The Keep (1983)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/the.-keep.-1983.-dvdrip.-xvi-d.-b-4-nd-1-t-69/The.Keep.1983.DVDRip.XviD.B4ND1T69.mp4",
+    thumb: "http://static1.squarespace.com/static/54e310f0e4b0f4a6ba3ac899/t/651dd394a77e7a4b93c93190/1696453541055/The Keep UK Quad Poster 650.jpg?format=1500w",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Ride Lonesome (1959)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/ride-lonesome-1959/Ride%20Lonesome%20%281959%29/Ride%20Lonesome%20-%201959.mp4",
+    thumb: "https://originalvintagemovieposters.com/wp-content/uploads/2012/06/Ride-Lonesome-LC-6.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Freddy vs Jasson",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/details/brockie/Freddy Vs Jason (2003) %5B1080p%5D/fvj.mp4",
+    thumb: "https://mir-s3-cdn-cf.behance.net/project_modules/1400/14fb3049979853.58c3b800e3100.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Gimchi (2006)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/sakuran.2006.1080p.bluray.x264-gimchirarbg/Sakuran.2006.1080p.BluRay.x264-GiMCHi%5Brarbg%5D/gimchi-sakuran2006.1080p.mp4",
+    thumb: "https://static.toiimg.com/thumb/msid-67405633,width-1070,height-580,imgsize-91505,resizemode-75,overlay-toi_sw,pt-32,y_pad-40/photo.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "D M C (2021)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/d.-m.-c.-2021.-japanese.-webrip.x-264-vxt/D.M.C.2021.JAPANESE.WEBRip.x264-VXT.mp4",
+    thumb: "https://i.etsystatic.com/58127243/r/il/b27f43/6733783080/il_fullxfull.6733783080_jtgc.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Mammal (2016)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/mammal.-2016.1080p.-webrip.x-264-rarbg/Mammal.2016.1080p.WEBRip.x264-RARBG.mp4",
+    thumb: "https://flixpatrol.com/title/mammal/ogimage/",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "He Knows My Name (2015) (2015)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/details/national-treasure-book-of-secrets-2007-720p/He Knows My Name (2015).mp4",
+    thumb: "https://www.filmvandaag.nl/api/og-image/movie/132627-he-knows-my-name.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Saving Mr Banks(2013)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/details/national-treasure-book-of-secrets-2007-720p/Saving Mr. Banks 2013.mp4",
+    thumb: "https://gfx.videobuster.de/archive/v/cdvhSLeDikQfjsrBp2Lrf4wcz0lMkawqSUyRqglMkZpbWGZJTJGanBlZyUyRmRiNmE4ZTFh7-q70eA0YvLXN2I0Y7djYi5qcGcmcj1opjAw/saving-mr-banks-wallpaper.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Mad God (2021)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/mad-god-2021-720p/Mad%20God%20%282021%29%20720p.MP4",
+    thumb: "https://walkdenentertainment.com/wp-content/uploads/2022/05/MADGOD_KA_HZ-scaled.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Borat (2006)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/Popcornarchive-borat2006/Popcornarchive-borat2006.mp4",
+    thumb: "https://res.cloudinary.com/hxn9dbuhd/image/upload/c_fill,g_auto,f_jpg,q_auto,w_1200,h_630/v1777961192/organizations/5/f/a/9/5fa97cad-3e65-446c-a243-4cda833c8d27/01fce18e-3bcb-4339-a2bc-8cdfedf76afe.png",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Borat Subsequent Moviefilm (2020)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/borat.-subsequent.-moviefilm.-2020.1080p.-webrip.x-264-rarbg/Borat.Subsequent.Moviefilm.2020.1080p.WEBRip.x264-RARBG.mp4",
+    thumb: "https://venkatarangan.com/wp-content/uploads/2020/11/Borat-2.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "The Basketball Diaries (1995)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/the-basketball-diaries/The.Basketball.Diaries.1995.1080p.BluRay.x264.YIFY.mp4",
+    thumb: "https://files.ekmcdn.com/fozzy/images/basketball-diaries-original-uk-quad-poster-leonardo-dicaprio-95-2656-p.jpg?w=1000&h=1000&v=1ac0672f-3744-407c-922f-9658add10951",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "The Hourglass Sanatorium (1973)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/the.-hourglass.-sanatorium.-1973.1080p.-blu-ray.x-264.-aac-5.1-yts.-mx/The.Hourglass.Sanatorium.1973.1080p.BluRay.x264.AAC5.1-%5BYTS.MX%5D.mp4",
+    thumb: "https://m.media-amazon.com/images/I/71EzM8GLJFL._AC_SL1500_.jpg",
+    subtitle: "https://archive.org/download/the.-hourglass.-sanatorium.-1973.1080p.-blu-ray.x-264.-aac-5.1-yts.-mx/The.Hourglass.Sanatorium.1973.1080p.BluRay.x264.AAC5.1-%5BYTS.MX%5D.srt",
+    category: "Action",
+  },
+  {
+    title: "Pineapple Express 2008",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://ia801806.us.archive.org/21/items/pineapple-express_2008/Pineapple%20Express.mp4",
+    thumb: "http://2.bp.blogspot.com/__EkGxX8MhOo/SGDCI9EUU-I/AAAAAAAACTQ/RRnT7x760R8/w1200-h630-p-k-no-nu/Pineapple_Express_2008_movie_poster.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Poltergeist Ii The Other Side (1986)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/poltergeist.-ii.-the.-other.-side.-1986.1080p.-blu-ray.x-264.-yify/Poltergeist.II.The.Other.Side.1986.1080p.BluRay.x264.YIFY.mp4",
+    thumb: "https://i.pinimg.com/736x/69/ab/e3/69abe3755453e3b56be19714a0e04091.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Vlc Record (2025)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"     src: "https://ia800703.us.archive.org/27/items/vlc-record-2025-08-13-20h52m33s-dvd____D__-/vlc-record-2025-08-13-20h52m33s-dvd____D__-.mp4",
+    thumb: "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/5298bac0-b8bf-4c80-af67-725c1272dbb0/djefrva-95ab2a10-3688-4a94-81ce-53095a55d7d5.jpg/v1/fill/w_1192,h_670,q_70,strp/2025_posters__2nd_edition__by_thekingblader995_djefrva-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTA4MCIsInBhdGgiOiJcL2ZcLzUyOThiYWMwLWI4YmYtNGM4MC1hZjY3LTcyNWMxMjcyZGJiMFwvZGplZnJ2YS05NWFiMmExMC0zNjg4LTRhOTQtODFjZS01MzA5NWE1NWQ3ZDUuanBnIiwid2lkdGgiOiI8PTE5MjAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.r1R9BW19mLrclzB-51of228e7uZaq4kLmVOvAuHCv5o",
+    subtitle: "https://archive.org/download/vlc-record-2025-08-13-20h52m33s-dvd____D__-/vlc-record-2025-08-13-20h52m33s-dvd____D__-.disc.srt",
+    category: "Action",
+  },
+  {
+    title: "A Witches (2017)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://dn720005.ca.archive.org/0/items/alien-1979._202103/A%20Witches%20Ball%282017%29..mp4",
+    thumb: "https://pastposters.com/cdn/shop/files/witches-cinema-quad-movie-poster-_1_TL_e64c8e2e-4f80-4663-95c4-444d36b723d5.jpg?v=1730244413&width=1445",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "George Of The Jungle (1997)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/george-of-the-jungle-1997/George%20Of%20The%20Jungle%201997.mp4",
+    thumb: "https://ntvb.tmsimg.com/assets/p19586_v_h10_ah.jpg?w=960&h=540",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "George Of The Jungle (1997)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/george-of-the-jungle-1997_202402/George%20Of%20The%20Jungle%20%201997.mp4",
+    thumb: "https://wallpapers.com/images/file/george-of-the-jungle-brendan-fraser-teaser-poster-bd3ygvabqhhtcfgn.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Dinosaur (2001)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/details/fun-and-fancy-free-1997-vhs/Dinosaur (2001 DVD).mp4",
+    thumb: "https://c8.alamy.com/comp/2K8CKNN/film-poster-film-dinosaur-2000-director-eric-leighton-13-may-2000-warning-this-photograph-is-for-editorial-use-only-and-is-the-copyright-of-walt-disney-andor-the-photographer-assigned-by-the-film-or-production-company-and-can-only-be-reproduced-by-publications-in-conjunction-with-the-promotion-of-the-above-film-a-mandatory-credit-to-walt-disney-is-required-the-photographer-should-also-be-credited-when-known-no-commercial-use-can-be-granted-without-written-authority-from-the-film-company-2K8CKNN.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Ice Age (2002)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://dn720401.ca.archive.org/0/items/fun-and-fancy-free-1997-vhs/Ice%20Age%20%282002%20DVD%29%20%28Widescreen%20Version%29.mp4",
+    thumb: "https://images.citiesbox.com/poster8/ice-age-2002-ds13-1.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Madagascar Escape 2 Africa (2008)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://dn720401.ca.archive.org/0/items/fun-and-fancy-free-1997-vhs/Madagascar%20Escape%202%20Africa%20%282008%20DVD%29.mp4",
+    thumb: "https://image.tmdb.org/t/p/original/oiRbVBUZEgKOcNd09zhnVwnZHoh.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Madagascar 3 Europe's Most Wanted (2018)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://dn720401.ca.archive.org/0/items/fun-and-fancy-free-1997-vhs/Madagascar%203%20Europe%27s%20Most%20Wanted%20%282018%20DVD%29.mp4",
+    thumb: "https://images6.alphacoders.com/114/1144476.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Moana (2017)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://dn720401.ca.archive.org/0/items/fun-and-fancy-free-1997-vhs/Moana%20%282017%20DVD%29.mp4",
+    thumb: "https://i.etsystatic.com/51254936/r/il/1aadd2/6121791614/il_794xN.6121791614_kwl0.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Ice Age (2002)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://dn720401.ca.archive.org/0/items/fun-and-fancy-free-1997-vhs/Ice%20Age%20%282002%20DVD%29%20%28Widescreen%20Version%29.mp4",
+    thumb: "https://images.citiesbox.com/poster8/ice-age-2002-ds13-1.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Mulan (2004)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://dn720401.ca.archive.org/0/items/fun-and-fancy-free-1997-vhs/Mulan%20%282004%20DVD%29.mp4",
+    thumb: "https://static.cinemagia.ro/img/db/movie/02/32/05/mulan-ii-407562l.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Shrek 2 (2005)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://dn720401.ca.archive.org/0/items/fun-and-fancy-free-1997-vhs/Shrek%202%20%282005%20DVD%29.mp4",
+    thumb: "https://thumbs.worthpoint.com/zoom/images3/1/0620/21/shrek-movie-poster-double-sided_1_29067fcfbe1b6db115a07fba81cd9e8d.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Lightyear (2022)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://dn600207.us.archive.org/0/items/fun-and-fancy-free-1997-vhs/Lightyear%20%282022%20DVD%29.mp4",
+    thumb: "https://wallpapercave.com/wp/wp11508524.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Sinbad Beyond The Veil Of Mists (2000)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/sinbad.-beyond.-the.-veil.-of.-mists.-2000.1080p.-webrip.x-264.-aac-yts.-mx/Sinbad.Beyond.The.Veil.Of.Mists.2000.1080p.WEBRip.x264.AAC-%5BYTS.MX%5D.mp4",
+    thumb: "https://img.airtel.tv/unsafe/fit-in/1600x0/filters:format(webp)/https://xstreamcp-assets-msp.streamready.in/assets/SHEMAROOME/MOVIE/65534b17fad9a2131662492e/images/LANDSCAPE_169/xl_image_16_9_1676791260.jpg?o=production",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "OrionAndTheDark (2024)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://dn721907.ca.archive.org/0/items/Popcornarchive-orionAndTheDark2024/Popcornarchive-orionAndTheDark2024.mp4",
+    thumb: "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/5298bac0-b8bf-4c80-af67-725c1272dbb0/dgpg773-79ffc7eb-9dba-423f-9660-13c58fb83b48.jpg/v1/fill/w_1192,h_670,q_70,strp/2024_movies__and_series__posters__1st_edition__by_thekingblader995_dgpg773-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTA4MCIsInBhdGgiOiJcL2ZcLzUyOThiYWMwLWI4YmYtNGM4MC1hZjY3LTcyNWMxMjcyZGJiMFwvZGdwZzc3My03OWZmYzdlYi05ZGJhLTQyM2YtOTY2MC0xM2M1OGZiODNiNDguanBnIiwid2lkdGgiOiI8PTE5MjAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.5SwoNteuGWnO_lPcvLCFaJLU-0yfL9mmH6aZdTf0Q-Q",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Hook (1991)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/hook-1991-1080p-blu-ray-yts.-mx/Hook%20%281991%29%20%5B1080p%5D/Hook.1991.1080p.BRrip.x264.YIFY.mp4",
+    thumb: "https://images.squarespace-cdn.com/content/v1/5b18735a3917ee20d18a2117/ad488f05-178b-4b85-baec-ee098660ca49/dd8eb9cee9bab2a2f16084c10b574454466589cd13f28e9b885170a86f9b7c87.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Westworld (1973)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/westworld.-1973.720p.-blu-ray.x-264-yts.-ag/Westworld.1973.720p.BluRay.x264-%5BYTS.AG%5D.mp4",
+    thumb: "https://atthemovies.uk/cdn/shop/products/30x40_a5770638-65c6-4b19-8ab2-1d8f484df9b9.jpg?v=1676811664&width=1090",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Avatar The Way Of Water",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://dn721608.ca.archive.org/0/items/Popcornarchive-avatarTheWayOfWaternone3d/Popcornarchive-avatarTheWayOfWaternone3d.mp4",
+    thumb: "https://i.etsystatic.com/23281959/r/il/2fcf1f/7491896030/il_794xN.7491896030_l24j.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Dragonheart Vengeance (2020)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/dragonheart.-vengeance.-2020.1080p.-blu-ray.x-264.-aac-5.1-yts.-mx/Dragonheart.Vengeance.2020.1080p.BluRay.x264.AAC5.1-%5BYTS.MX%5D.mp4",
+    thumb: "https://www.filmvandaag.nl/api/og-image/movie/111713-dragonheart-vengeance.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Disclosure Day (2026)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://ia803207.us.archive.org/13/items/disclosure.-day.-2026.1080p.-webrip.x-264.-aac-5.1-yts.-gg-yts.-bz/Disclosure.Day.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+    thumb: "https://www.4to40.com/wp-content/uploads/2026/03/Disclosure-Day.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Mission Impossible Ii (2000)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://ia801406.us.archive.org/view_archive.php?archive=/20/items/mission-impossible-ii-2000-1080p-bluray-x-264-yts-ag/Mission.Impossible.II.2000.1080p.BluRay.x264-%5BYTS.AG%5D.zip&file=Mission.Impossible.II.2000.1080p.BluRay.x264-%5BYTS.AG%5D.mp4",
+    thumb: "https://i.etsystatic.com/47325174/r/il/550f96/5507158321/il_1080xN.5507158321_j3ea.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Diary Of A Wimpy Kid The Long Haul (2017)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/diary.-of.-a.-wimpy.-kid.-the.-long.-haul.-2017.1080p.-blu-ray.x-264-yts.-am/Diary.Of.A.Wimpy.Kid.The.Long.Haul.2017.1080p.BluRay.x264-%5BYTS.AM%5D.mp4",
+    thumb: "https://image.tmdb.org/t/p/original/76jls70cB11uqzZBXvNCkew3l2c.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Little Mermaid",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/little-mermaid-1975-dvdiso/LITTLE_MERMAID.mp4",
+    thumb: "https://i.etsystatic.com/43981608/r/il/546388/5079232213/il_fullxfull.5079232213_sb9z.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Xxfox 1770560234",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/xxfox_1770560234/xxfox_1770560234.mp4",
+    thumb: "https://www.bluehorizonprints.com.au/wp-content/uploads/2022/12/xxx-canvas-print-1.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Kull El CONQUISTADOR",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/kull-el-conquistador/KULL%20EL%20CONQUISTADOR.zip/KULL%20EL%20CONQUISTADOR%28mkv%29.mkv",
+    thumb: "https://is1-ssl.mzstatic.com/image/thumb/slOf2YRjBNN6ATerBUByng/1200x675.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "The Fifth Element(1997)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/the.-fifth.-element.-remastered.-1997.1080p.-br-rip/The.Fifth.Element.Remastered.1997.1080p.BrRip.x264.YIFY.mp4",
+    thumb: "https://thumbs.worthpoint.com/zoom/images1/1/0321/02/fifth-element-movie-poster-1997_1_01e237c37e4947bf1e928767025e6f1c.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Triangle (2009)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/Triangle.2009.720p.BluRay.x264.YIFY/Triangle.2009.720p.BluRay.x264.YIFY.mp4",
+    thumb: "https://m.media-amazon.com/images/M/MV5BMTAzMDcyNjI1NzNeQTJeQWpwZ15BbWU4MDc2ODI3MDMx._V1_.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Speed (1994)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://ia903103.us.archive.org/1/items/speed.-1994.720p.-br-rip.x-264.-bokutox.-yify/Speed.1994.720p.BrRip.x264.BOKUTOX.YIFY.mp4",
+    thumb: "https://www.vintagemovieposters.co.uk/wp-content/uploads/2015/01/IMG_7578-scaled.jpeg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Coherence (2013)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/Coherence.2013.1080p.BluRay.x264.YIFY/Coherence.2013.1080p.BluRay.x264.YIFY.mp4",
+    thumb: "https://images.squarespace-cdn.com/content/v1/65c5568ee7c0a0155d92045e/c458e58c-60ff-41f2-9f76-654a435ada59/Coherence-DVD-Design-Juan-Luis-Garcia-Movie-Poster-Key-Art-1500px-04.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "The God Send 1980 (1980)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://dn721906.ca.archive.org/0/items/Popcornarchive-theGodsend1980/Popcornarchive-theGodsend1980.mp4",
+    thumb: "https://archive.org/download/Popcornarchive-myMovie_iazh8/Popcornarchive-myMovie_iazh8_itemimage.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "London Is Falling",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://dn600206.us.archive.org/0/items/brockie/london.mp4",
+    thumb: "https://cdn.posteritati.com/posters/000/000/032/708/london-md-web.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Stealth (2005)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/Popcornarchive-stealth2005/Popcornarchive-stealth2005.mp4",
+    thumb: "https://www.metacritic.com/a/img/resize/dafd3e6e66a8d9d5b2544581458dc509e71d4387/catalog/provider/6/12/6-1-930053-52.jpg?auto=webp&fit=contain&height=480&quality=70",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Ghostbusters (1984)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"     
+    src: "https://ia903107.us.archive.org/13/items/ghostbusters.-1984.-unrated.-mega.-720p.-blu-ray.x-264.-dual-lat.-yify/Ghostbusters.1984.UNRATED.MEGA.720p.BluRay.x264.Dual-lat.YIFY.mp4",
+    thumb: "https://filmartgallery.com/cdn/shop/products/Ghostbusters-Vintage-Movie-Poster-Original.jpg?v=1738904442",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Ghostbusters (1984)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"     
+src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbusters%20-%20%5B1984%5D.mp4",
+    thumb: "https://www.vintagemovieposters.co.uk/wp-content/uploads/2024/12/IMG_7355-scaled.jpeg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Scars Of Dracula",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"     
+    src: "https://archive.org/download/scars-of-dracula_202107/Scars%20of%20Dracula.mp4",
+    thumb: "https://www.mauvais-genres.com/42399-large_default/scars-of-dracula-movie-poster-47x63-in-1970-roy-ward-baker-christopher-lee.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Santa Claws (1996)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/santa-claws-1996/Santa%20Claws%201996.mp4",
+    thumb: "https://images.plex.tv/photo?size=large-1280&url=https://metadata-static.plex.tv/9/gracenote/97c51cef905515588ed997b3077721b9.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Wyrmwood Road Of The Dead (2014)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/wyrmwood.-road.of.the.-dead.-2014.720p.-blu-ray.x-264.-yify/Wyrmwood.Road.of.the.Dead.2014.720p.BluRay.x264.YIFY.mp4",
+    thumb: "https://1.bp.blogspot.com/-z_O62LEsNWA/VaTRMC-WRDI/AAAAAAAAASA/rPYHjVFunGo/s1600/7635812.3.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "How The Grinch Stole Christmas (2000)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/how.the.-grinch.-stole.-christmas.-2000.1080p.-br-rip.x-264.-bokutox.-yify/How.the.Grinch.Stole.Christmas.2000.1080p.BrRip.x264.BOKUTOX.YIFY.mp4",
+    thumb: "https://livepkassets.pechakucha.com/slides/5e3f343a-5547-40f1-8edf-316312c51fc7/padblack_noborder_1200x630/slide_1_1638750813300.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Ernest Saves Christmas(1988)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/Popcornarchive-ernestSavesChristmas1988/Popcornarchive-ernestSavesChristmas1988.mp4",
+    thumb: "https://archive.org/download/Popcornarchive-myMovie_w8wh7/Popcornarchive-myMovie_w8wh7.thumbs/Popcornarchive-myMovie_w8wh7_000118.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Ms (1981)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/Popcornarchive-ms.451981/Popcornarchive-ms.451981.mp4",
+    thumb: "https://galerezo.com/cdn/shop/files/Action_4_Black_83385ad6-6288-4388-bb8f-57d1c4bd9a5a.jpg?v=1718364992&width=1080",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "the Adventures Of ElmoIn Grouchland 1998",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/Popcornarchive-theAdventuresOfElmoInGrouchland_z398y/Popcornarchive-theAdventuresOfElmoInGrouchland_z398y.mp4",
+    thumb: "https://media.themoviedb.org/t/p/w1280/bOnPUkSw6RnVEztZhY0iYSGadg5.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Return Of The Ghostbusters",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/rotgbdivx/Return%20of%20the%20Ghostbusters.mp4",
+    thumb: "https://images.fanart.tv/bigpreview/return-of-the-ghostbusters-6927ed5c6ac64.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Terror Train (1980)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/terror-train-1980-1080p-blu-ray-5.1-yts.-mx/Terror%20Train%20%281980%29%20%5B1080p%5D%20%5BBluRay%5D%20%5B5.1%5D%20%5BYTS.MX%5D/Terror.Train.1980.1080p.BluRay.x264.AAC5.1-%5BYTS.MX%5D.mp4",
+    thumb: "https://img.moviepostershop.com/terror-train-movie-poster-1980-1010682197.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "GulliversTravels",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/GulliversTravels720p_652/GulliversTravels.mp4",
+    thumb: "https://images.citiesbox.com/poster6/gullivers-travels-1939-ds05-2.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Noah (2014)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/details/noah.-2014.720p.-blu-ray.x-264.-yify/Noah.2014.720p.BluRay.x264.YIFY.mp4",
+    thumb: "https://wp.thenewdaily.com.au/wp-content/uploads/2024/03/1710735167-top10-films-united-states-5-mar-4-mar-10-2024.jpeg?resize=1000,561?w=1000quality=90",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Ran (1985)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/ran-1985-720p-blu-ray-yts/Ran.1985.720p.BluRay.x264.AAC-%5BYTS.MX%5D.mp4",
+    thumb: "http://www.impawards.com/1985/posters/ran_ver2.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Unforgiven (1992)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/unforgiven.-1992.1080p.-br-rip.x-264.-yify_202305/Unforgiven.1992.1080p.BrRip.x264.YIFY.mp4",
+    thumb: "https://www.vintagemovieposters.co.uk/wp-content/uploads/2015/07/unforgivenquadlarge1.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Pi (1998)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://ia600902.us.archive.org/13/items/life-changing-movies-rated-r-18-x-rated/Pi%20%281998%29%20BluRay%5Dmp4.mp4",
+    thumb: "https://spoilertown.com/wp-content/uploads/2024/09/pi-1998.webp",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Pink Floyd, The Wall (1982)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://ia800902.us.archive.org/13/items/life-changing-movies-rated-r-18-x-rated/Pink%20Floyd%2C%20The%20Wall%20%281982%29%20Bonus%20Original%20Clip%2C%20Hey%20You%20%28%20Remastered%29.mp4",
+    thumb: "https://www.mauvais-genres.com/19834-thickbox_default/pink-floyd-the-wall-movie-poster-22x28-in-half-sheet-1982-alan-parker-bob-geldof.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Magnolia (1999)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://ia600902.us.archive.org/13/items/life-changing-movies-rated-r-18-x-rated/Magnolia%20%281999%29%20BluRay.mp4",
+    thumb: "https://cdn.posteritati.com/posters/000/000/070/514/magnolia-md-web.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Requiem For A Dream (2000)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://ia600902.us.archive.org/13/items/life-changing-movies-rated-r-18-x-rated/Requiem%20for%20a%20Dream%20%282000%29%20English%2C%20English%20subtitles.mp4",
+    thumb: "https://cdn.posteritati.com/posters/000/000/049/643/requiem-for-a-dream-md-web.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Taxidriver (1976)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://ia600902.us.archive.org/13/items/life-changing-movies-rated-r-18-x-rated/Taxidriver%2C%20by%20Martin%20Scorcese%20%281976%29%20BluRay.mp4",
+    thumb: "https://i.pinimg.com/736x/db/e3/dd/dbe3dda9ed0af11a05b331073487f2f1.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "The Fountain (2006)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://ia600902.us.archive.org/13/items/life-changing-movies-rated-r-18-x-rated/The%20Fountain%20%282006%29.mp4",
+    thumb: "https://i.etsystatic.com/41119370/r/il/0de454/5742140181/il_600x600.5742140181_oyt1.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "The House That Jack Built, By Lars Von Trier (2018)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://ia600902.us.archive.org/13/items/life-changing-movies-rated-r-18-x-rated/The%20House%20That%20Jack%20Built%2C%20by%20Lars%20von%20Trier%20%282018%29.mp4",
+    thumb: "https://hips.hearstapps.com/hmg-prod/images/the-house-that-jack-built-posters-1538039152.jpg?crop=1xw:1xh;center,top&resize=2048:*",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "The Holy Mountain (1973)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://ia600902.us.archive.org/13/items/life-changing-movies-rated-r-18-x-rated/The%20Holy%20Mountain%20%281973%29.mp4",
+    thumb: "https://i.etsystatic.com/64293152/r/il/4444fe/7941468579/il_1080xN.7941468579_31ck.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "The Killing Of A Sacred Deer (2017)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://ia800902.us.archive.org/13/items/life-changing-movies-rated-r-18-x-rated/The%20Killing%20of%20a%20Sacred%20Deer%20%282017%29.mp4",
+    thumb: "https://static.cinemagia.ro/img/db/movie/12/48/129/the-killing-of-a-sacred-deer-373841l.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "The Neon Demon (2016)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://ia800902.us.archive.org/13/items/life-changing-movies-rated-r-18-x-rated/The%20Neon%20Demon%20%282016%29.mp4",
+    thumb: "http://www.electric-shadows.com/wp-content/uploads/2016/06/The-Neon-Demon-poster-1.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Valhalla Rising (2009)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://ia600902.us.archive.org/13/items/life-changing-movies-rated-r-18-x-rated/Valhalla%20Rising%20%282009%29.mp4",
+    thumb: "https://i.pinimg.com/736x/d6/d2/d1/d6d2d1aaa83ba0afe9345ce732a23fed.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Wake In Fright (Outback) (1971)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://ia800902.us.archive.org/13/items/life-changing-movies-rated-r-18-x-rated/Wake%20in%20Fright%20%28Outback%29%20%281971%29.mp4",
+    thumb: "https://i.etsystatic.com/19463182/r/il/8e5179/7603006236/il_1080xN.7603006236_grpf.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Mysterious Skin (2004)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://ia800902.us.archive.org/13/items/life-changing-movies-rated-r-18-x-rated/Mysterious%20Skin%20%282004%29.mp4",
+    thumb: "https://i.pinimg.com/originals/4f/91/af/4f91af0eee9bca24fb1e8a41bbf77924.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Eternal Sunshine Of The Spotless Mind (2004)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://ia800902.us.archive.org/13/items/life-changing-movies-rated-r-18-x-rated/Eternal%20Sunshine%20Of%20The%20Spotless%20Mind%20%282004%29.mp4",
+    thumb: "https://c8.alamy.com/comp/2K5EF2B/jim-carrey-eternal-sunshine-of-the-spotless-mind-2004-2K5EF2B.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Eternal Sunshine Of The Spotless Mind (2004)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://ia800902.us.archive.org/13/items/life-changing-movies-rated-r-18-x-rated/Eternal%20Sunshine%20Of%20The%20Spotless%20Mind%20%282004%29.mp4",
+    thumb: "https://www.mauvais-genres.com/52170-thickbox_default/eternal-sunshine-of-the-spotless-mind-french-movie-poster-23x63-in-2004-jim-carrey-michel-gondry.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Drive (2011)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://ia600902.us.archive.org/13/items/life-changing-movies-rated-r-18-x-rated/Drive%20%282011%29%20DVDRip%20Workprint%20-%20Russian.mp4",
+    thumb: "https://i.etsystatic.com/60938320/r/il/8f07e9/7125344594/il_1080xN.7125344594_qg1e.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "A Serbian Film (2010)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://ia600902.us.archive.org/13/items/life-changing-movies-rated-r-18-x-rated/A%20Serbian%20Film%20%282010%29%20Uncut%20-%20BluRay.mp4",
+    thumb: "http://karundhel.com/wp-content/uploads/2011/05/A-Serbian-Film.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Antichrist (2009)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://ia600902.us.archive.org/13/items/life-changing-movies-rated-r-18-x-rated/Antichrist%20%282009%29%20foreign%20subtitles.mp4",
+    thumb: "http://www.impawards.com/2009/posters/antichrist_ver4_xlg.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Dogville, By Lars Von Trier (2003)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://ia600902.us.archive.org/13/items/life-changing-movies-rated-r-18-x-rated/Dogville%2C%20by%20Lars%20von%20Trier%20%282003%29%20English.mp4",
+    thumb: "https://www.mauvais-genres.com/24447-thickbox_default/dogville-original-movie-poster-15x21-in-2003-lars-von-trier-nicole-kidman.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Baraka (1992)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://ia600902.us.archive.org/13/items/life-changing-movies-rated-r-18-x-rated/Baraka%20%281992%29.mp4",
+    thumb: "https://pastposters.com/cdn/shop/files/baraka-cinema-quad-movie-poster-_4.jpg?v=1730255566",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Samsara (2011)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://ia600902.us.archive.org/13/items/life-changing-movies-rated-r-18-x-rated/Samsara%20%282011%29.mp4",
+    thumb: "https://www.covercentury.com/covers/dvd/s/Samsara-2011-R4-cover.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Terra (2015)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://ia800902.us.archive.org/13/items/life-changing-movies-rated-r-18-x-rated/Terra%20%282015%29.mp4",
+    thumb: "https://www.filmvandaag.nl/api/og-image/movie/100318-terra.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Prometheus",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/prometheus_202011/Prometheus.mp4",
+    thumb: "http://www.impawards.com/2012/posters/prometheus_ver7.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Popcornarchive (1988)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/Popcornarchive-ernestSavesChristmas1988/Popcornarchive-ernestSavesChristmas1988.mp4",
+    thumb: "https://archive.org/download/Popcornarchive-myMovie_w8wh7/Popcornarchive-myMovie_w8wh7.thumbs/Popcornarchive-myMovie_w8wh7_000118.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Dr Cyclops",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/dr.-cyclops/Dr.%20Cyclops.mp4",
+    thumb: "https://i.etsystatic.com/9566552/r/il/21c3e7/1578187381/il_1080xN.1578187381_ie2e.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Django (1966)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/django.-1966_202512/Django%20%281966%29/mp4/Django.1966.mp4",
+    thumb: "https://keithandthemovies.com/wp-content/uploads/2021/08/djangoposter.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "The 36th Chamber Of Shaolin (1978)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/the-36th-chamber-of-shaolin-1978/The%2036th%20Chamber%20Of%20Shaolin%20%281978%29.mp4",
+    thumb: "https://images.citiesbox.com/poster9/the-36th-chamber-of-shaolin-1978-ds17-4.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "The Professionals (1966)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/the-professionals-1966/The%20Professionals%20%281966%29.mp4",
+    thumb: "https://www.mauvais-genres.com/16383-thickbox_default/the-professionals-movie-poster-23x32-in-french-1966-r1970-richard-brooks-burt-lancaster.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Bakrid (2019) Tamil",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/details/90-ml-2019-telugu-true-web-dl-1080p-z-flix-co_202203/07 - South Indian - 2019/Bakrid (2019) Tamil 720p_zFlix CO.mkv",
+    thumb: "https://static.toiimg.com/thumb/msid-67901745,width-1070,height-580,imgsize-183820,resizemode-75,overlay-toi_sw,pt-32,y_pad-500/photo.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Leo (2023)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/details/leo.-2023.720p.-webrip.x-264.-aac-yts.-mx/Leo.2023.720p.WEBRip.x264.AAC-%5BYTS.MX%5D.mp4",
+    thumb: "http://www.impawards.com/2023/posters/leo_ver2_xlg.jpg",
+    subtitle: "https://archive.org/download/vlc-record-2025-08-13-20h52m33s-dvd____D__-/vlc-record-2025-08-13-20h52m33s-dvd____D__-.disc.srt",
+    category: "Action",
+  },
+  {
+    title: "Beast (2022)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/beast.-2022.720p.-blu-ray.x-264.-aac-yts.-mx/Beast.2022.720p.BluRay.x264.AAC-%5BYTS.MX%5D.mp4",
+    thumb: "https://thebritishblacklist.co.uk/wp-content/uploads/2022/09/beast_2022_universal-1200x628-cropped.png",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "The Lone Ranger 2013 (2013)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/details/doctor-dolittle-1967/The Lone Ranger 2013.mp4",
+    thumb: "https://boonsartshop.com/wp-content/uploads/imported/6/ORIGINAL-MOVIE-POSTER-THE-LONE-RANGER-2013-DUTCH-UNFOLDED-TEASER-ONESHEET-DISNEY-185003540846.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Mr Nobody (2009)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://dn721608.ca.archive.org/0/items/mr.-nobody.-2009.-extended.-1080p.-blu-ray.-h-264.-aac-rarbg/Mr.Nobody.2009.Extended.1080p.BluRay.H264.AAC-RARBG.mp4",
+    thumb: "https://shop.umbrellaent.com.au/cdn/shop/products/4600_MrNobody_Packshot_BD_SLICK_800x.png?v=1646694982",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Ran (1985)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/ran-1985-720p-blu-ray-yts/Ran.1985.720p.BluRay.x264.AAC-%5BYTS.MX%5D.mp4",
+    thumb: "https://image.tmdb.org/t/p/original/7wdVJChPhA5CCBVDOffH7LZsGib.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "The Princess Bride (1987)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/the.-princess.-bride.-1987.-remastered.-1080p.-blu-ray.-h-264.-aac-rarbg_202610/The.Princess.Bride.1987.REMASTERED.1080p.BluRay.H264.AAC-RARBG.mp4",
+    thumb: "https://3.bp.blogspot.com/-N09XKfUZ7wo/UESugEq7ShI/AAAAAAAAM4U/FC4t2zGgxak/s1600/The Princess Bride (1987) 4.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Fiddler on the Roof 1971 (1971)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/details/national-treasure-book-of-secrets-2007-720p/Fiddler on the Roof 1971.mp4",
+    thumb: "https://www.originalfilmart.com/cdn/shop/products/fiddler_on_the_roof_1971_twenty_four_sheet_original_film_art_2000x.jpg?v=1591654323",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Kingdom Of Heaven (2005)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/kingdom.-of.-heaven.-2005.-directors.-cut.-roadshow.-version.-1080p.-blu-ray.-h-264.-aac-rarbg_202611/Kingdom.Of.Heaven.2005.Directors.Cut.Roadshow.Version.1080p.BluRay.H264.AAC-RARBG.mp4",
+    thumb: "https://images.citiesbox.com/poster8/kingdom-of-heaven-2005-ds07-0.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "The Black Hole 1979 (1979)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/details/doctor-dolittle-1967/The Black Hole 1979.mp4",
+    thumb: "http://manapop.com/wp-content/uploads/2017/11/The-Black-Hole.png",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "What A Way To Go (1964)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/what.a.-way.to.-go.-1964.1080p.-blu-ray.-h-264.-aac-rarbg/What.a.Way.to.Go.1964.1080p.BluRay.H264.AAC-RARBG.mp4",
+    thumb: "https://filmartgallery.com/cdn/shop/products/What-a-Way-to-Go-Vintage-Movie-Poster-Original_672f0c31.jpg?v=1771932567&width=1000",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "The War Within 2014 (2014)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/details/national-treasure-book-of-secrets-2007-720p/The War Within 2014.mp4",
+    thumb: "https://vhx.imgix.net/upfaithfamily/assets/175024c3-1bc2-44ef-9142-c6ab9b8392ee-398cb761.jpg?auto=format,compress&fit=crop&h=720&w=1280",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "The Throne Of Fire English",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://dn710606.ca.archive.org/0/items/IlTronoDiFuoco/The%20Throne%20of%20Fire_-_English_Fandub.mp4",
+    thumb: "https://s3.amazonaws.com/s3.timetoast.com/public/uploads/photos/3151338/untitled.png",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "The Big Lebowski (1998)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/the.-big.-lebowski.-1998.-remastered.-1080p.-blu-ray.-h-264.-aac-rarbg_202610/The.Big.Lebowski.1998.REMASTERED.1080p.BluRay.H264.AAC-RARBG.mp4",
+    thumb: "https://i.etsystatic.com/47325174/r/il/b564ac/5522320824/il_1080xN.5522320824_sb0f.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Virus (1999)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/virus.-1999.1080p.-blu-ray.-h-264.-aac-rarbg/Virus.1999.1080p.BluRay.H264.AAC-RARBG.mp4",
+    thumb: "https://image.tmdb.org/t/p/original/olwoaW7oihWDZufAv9ZUFi5BYOf.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Demon Hunter (2012)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/demon-hunter-2012-bdrip-xvid/Demon%20Hunter%202012%20bdrip-xvid.mp4",
+    thumb: "https://i.ytimg.com/vi/vArek0d7HtQ/maxresdefault.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Glorious 39 (2009)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/glorious-39-2009-dvdrip-xvid/Glorious%2039%202009%20dvdrip-xvid.mp4",
+    thumb: "https://image.tmdb.org/t/p/original/j8HNMv1BcyFTPgSHtg0OiWniPGb.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Last Kung Fu Monk (2010)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/last.-kung.-fu.-monk.-2010.720p.-blu-ray.x-264.-yify/Last.Kung.Fu.Monk.2010.720p.BluRay.x264.YIFY.mp4",
+    thumb: "https://images.plex.tv/photo?size=large-1280&url=https://metadata-static.plex.tv/5/gracenote/5523758f304511f196eafd2e7d9906e5.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "The Hand of Death",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/details/the-hand-of-death-directed-by-john-woo-dubbed/2. Hand of Death %5BDirected by John Woo%5D (dubbed).mp4",
+    thumb: "https://3.bp.blogspot.com/-Avhy9XqfuAo/XI0sQ1g9ISI/AAAAAAAAKss/Pb3Yw3Np1O8dr2WH9ni_pZy4LUKCIHKlQCLcBGAs/s1600/Hand_Of_Death_La_Mano_De_La_Muerte-Caratula.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Twin Dragons ",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/twin-dragons-film-vf-full-hd-1080p/Twin%20Dragons%20Film%20VF%20Full%20HD%201080p.mp4",
+    thumb: "https://images.fanart.tv/fanart/twin-dragons-589cbde225b02.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Enter the Game of Death (1978)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/details/enter-the-game-of-death-1978-dvdrip-vhsrip/1. Enter the Game of Death%E2%80%AF(1978) DVDrip.mp4",
+    thumb: "https://cdn.posteritati.com/posters/000/000/001/958/the-game-of-death-sm-web.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "2  The New Dragon Gate Inn",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/details/green-snake-flying-dagger-new-dragon-gate-inn/2. The New Dragon Gate Inn %E6%96%B0%E9%BE%8D%E9%96%80%E5%AE%A2%E6%A3%A7.mp4",
+    thumb: "https://i.ytimg.com/vi/eCy1YvYGsi0/maxresdefault.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Green Snake",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/details/green-snake-flying-dagger-new-dragon-gate-inn/1. Green Snake %E9%9D%92%E8%9B%87.mp4",
+    thumb: "https://www.scribblinggeek.com/wp-content/uploads/2021/12/green-snake-netflix-movie-review.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "The 8 Diagram Pole Fighter [Subtitled]",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/details/the-8-diagram-pole-fighter-subtitled-dubbed/1. The 8 Diagram Pole Fighter %5BSubtitled%5D.mp4",
+    thumb: "https://images.plex.tv/photo?size=large-1280&url=https://metadata-static.plex.tv/0/gracenote/0ac7d1836df33d15460fe419ccac67c0.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Hard Boiled(1992)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/details/hard-boiled-and-the-killer-directors-cut-dvdrip-/1. Hard Boiled %E8%BE%A3%E6%89%8B%E7%A5%9E%E6%8E%A2 %5BDVDrip 1992%5D.mp4",
+    thumb: "https://gfx.videobuster.de/archive/v/cHCWt9k2JWwjZdB9fjcFDNAcz0lMkawtCUyRjA3JTJGaW1hmSUyRmpwZWclMkbSZPDeZTlisWRkZmMwMWZiszVh8NEwZtMuanBnJnI9aKYwMA/1992-wallpaper.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Crouching Tiger, Hidden Dragon (2000)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://ia800607.us.archive.org/16/items/cthd-chn/Crouching%20Tiger%2C%20Hidden%20Dragon%20%282000%29%20USA%20Sony%20Pictures%20Bluray.mp4",
+    thumb: "https://image.tmdb.org/t/p/w780/uJI7jiMi0Ewbh912qKjeUZfF6si.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Crouching Tiger, Hidden Dragon (2000)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/cthd-chn/Crouching%20Tiger%2C%20Hidden%20Dragon%20%282000%29%20USA%20Sony%20Pictures%20Bluray.mp4",
+    thumb: "https://image.tmdb.org/t/p/w780/uJI7jiMi0Ewbh912qKjeUZfF6si.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "City On Fire (DVDrip)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/details/city-on-fire-laserdiscrip-dvdrip/2. City On Fire (DVDrip).mp4",
+    thumb: "https://www.critique-film.fr/wp-content/uploads/2026/04/City-on-Fire-BRD4K-Ouvert.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Bullet In The Head ",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/download/bullet-in-the-head-uk-dvd/Bullet%20in%20the%20Head%20Disc%201.mp4",
+    thumb: "https://www.ofdb.de/images/fassung_galerie/499/499936-000.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "A Better Tomorrow",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/details/a-better-tomorrow-a-better-tomorrow-ii-english-dubbed/1. A Better Tomorrow (Full Feature English Dubbed).mp4",
+    thumb: "https://cultsploitation.com/wp-content/uploads/2026/05/A-Better-Tomorrow-4K-Blu-ray-menu.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "A Better Tomorrow 2",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/details/a-better-tomorrow-a-better-tomorrow-ii-english-dubbed/2. A Better Tomorrow 2 (Full Feature English Dubbed).mp4",
+    thumb: "https://cultsploitation.com/wp-content/uploads/2026/05/A-Better-Tomorrow-II-4K-extras-menu-1.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "A Better Tomorrow III",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/details/a-better-tomorrow-iii-love-death-in-saigon/1. A Better Tomorrow III%2C Love %26 Death in Saigon_.mp4",
+    thumb: "https://asian-film.com/wp-content/themes/Video/thumb.php?src=https://asian-film.com/wp-content/uploads/2021/12/ying-hung-boon-sik-iii-zik-yeung-ji-gor_tete.jpg&w=630&zc=1&q=80&bid=1",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "The Killer (1989)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://archive.org/details/the-killer-1989-theatrical-and-extended-cut/2. The Killer %E5%96%8B%E8%A1%80%E9%9B%99%E9%9B%84 (Extended cut 1989).mp4",
+    thumb: "https://storagegohistorics.blob.core.windows.net/stock/17721-1.jpg?v=63884114583520",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+  {
+    title: "Swordsmen (2011)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src: "https://dn800300.us.archive.org/0/items/swordsmen.-2011.-subbed.-1080p.-blu-ray.-h-264.-aac-rarbg_202407/Swordsmen.2011.SUBBED.1080p.BluRay.H264.AAC-RARBG/Swordsmen.2011.SUBBED.1080p.BluRay.H264.AAC-RARBG.mp4",
+    thumb: "https://www.filmvandaag.nl/api/og-image/movie/73472-swordsmen.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
   },
   {
     title: "El Condor (1970)",
