@@ -1172,7 +1172,30 @@
 </div>
 
 <script>
-  
+  // ---- Playlist sanitizer: runs once before anything reads `videos` ----
+  // drops entries with no src / formats no browser can play, merges duplicate sources,
+  // upgrades http->https on secure pages, and percent-encodes spaces.
+  (function sanitizePlaylist() {
+    const seen = new Map(); const out = []; let dropped = 0, merged = 0;
+    for (const v of videos) {
+      if (!v || typeof v.src !== 'string' || !v.src.trim()) { dropped++; continue; }
+      let src = v.src.trim().replace(/ /g, '%20');
+      if (location.protocol === 'https:' && src.startsWith('http://')) src = 'https://' + src.slice(7);
+      if (/\.(avi|wmv|flv|divx|xvid)(\?|#|$)/i.test(src)) { dropped++; continue; }
+      v.src = src;
+      if (seen.has(src)) {                       // duplicate source: keep first, merge categories
+        const k = seen.get(src);
+        const a = [].concat(k.category || []), b = [].concat(v.category || []);
+        const all = Array.from(new Set(a.concat(b)));
+        if (all.length) k.category = all.length === 1 ? all[0] : all;
+        merged++; continue;
+      }
+      seen.set(src, v); out.push(v);
+    }
+    videos.splice(0, videos.length, ...out);
+    if (dropped || merged) console.info('[playlist] removed ' + dropped + ' unplayable, merged ' + merged + ' duplicates');
+  })();
+
   const video = document.getElementById('video');
   const nowPlaying = document.getElementById('nowPlaying');
   const runtimeEl = document.getElementById('runtime');
@@ -1253,7 +1276,7 @@
   }
 
   function escapeHTML(str) {
-    return str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    return String(str).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   }
 
   function parseSRT(raw) {
@@ -1719,7 +1742,17 @@
       if (currentIndex >= 0 && videos[currentIndex].src === src) { mediaInfo = Object.assign(mediaInfo || {}, { probed: true }); renderMediaInfo(); }
     });
   }
-  video.addEventListener('loadedmetadata', startMediaProbe);
+  video.addEventListener('loadedmetadata', () => {
+    if (currentIndex < 0) return;
+    const src0 = videos[currentIndex].src;
+    mediaInfo = Object.assign({ w: video.videoWidth, h: video.videoHeight }, mediaProbeCache[src0] || {});
+    renderMediaInfo();
+  });
+  video.addEventListener('playing', () => {
+    if (currentIndex < 0 || !/\.(mp4|m4v|mov)(\?|#|$)/i.test(videos[currentIndex].src)) return;
+    const srcAtPlay = videos[currentIndex].src;
+    setTimeout(() => { if (currentIndex >= 0 && videos[currentIndex].src === srcAtPlay && !video.paused) startMediaProbe(); }, 3000);
+  });
   video.addEventListener('resize', () => { if (mediaInfo) { mediaInfo.w = video.videoWidth; mediaInfo.h = video.videoHeight; renderMediaInfo(); } });
   // =========================================================================
 
@@ -1771,7 +1804,8 @@
     if (!key) return;
     const map = loadResumeMap();
     const dur = video.duration;
-    if (dur && video.currentTime > 5 && video.currentTime < dur - 5) {
+    if (!dur || !isFinite(dur)) return;          // switching/loading: never delete a saved position
+    if (video.currentTime > 5 && video.currentTime < dur - 5) {
       map[key] = video.currentTime;
     } else {
       delete map[key];
@@ -1812,8 +1846,47 @@
     if (activeBtn) aspectMenuBtn.textContent = activeBtn.textContent + ' ▾';
   }
 
+  let errTimer = null, metaHandler = null, failStreak = 0, hlsInst = null, hlsLoading = null, playToken = 0;
+
+  function loadHlsLib() {
+    if (window.Hls) return Promise.resolve();
+    if (hlsLoading) return hlsLoading;
+    hlsLoading = new Promise((res, rej) => {
+      const s = document.createElement('script');
+      s.src = 'https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js';
+      s.onload = res; s.onerror = () => { hlsLoading = null; rej(new Error('hls.js failed to load')); };
+      document.head.appendChild(s);
+    });
+    return hlsLoading;
+  }
+  function destroyHls() { if (hlsInst) { try { hlsInst.destroy(); } catch (e) {} hlsInst = null; } }
+
+  function attachSource(v, token) {
+    destroyHls();
+    const isHls = /\.m3u8(\?|#|$)/i.test(v.src);
+    if (isHls && !video.canPlayType('application/vnd.apple.mpegurl')) {
+      loadHlsLib().then(() => {
+        if (token !== playToken) return;
+        if (!window.Hls || !Hls.isSupported()) { video.dispatchEvent(new Event('error')); return; }
+        hlsInst = new Hls();
+        hlsInst.on(Hls.Events.ERROR, (e, d) => { if (d.fatal && token === playToken) video.dispatchEvent(new Event('error')); });
+        hlsInst.loadSource(v.src);
+        hlsInst.attachMedia(video);
+        video.play().catch(() => {});
+      }).catch(() => { if (token === playToken) video.dispatchEvent(new Event('error')); });
+      return;
+    }
+    video.src = v.src;
+    video.load();
+    video.play().catch(() => {});
+  }
+
   function playByIndex(i, isRetry) {
     if (i < 0 || i >= videos.length) return;
+    clearTimeout(errTimer);
+    if (!isRetry) saveResumePosition();                       // save the OLD video before switching
+    if (metaHandler) { video.removeEventListener('loadedmetadata', metaHandler); metaHandler = null; }
+    const token = ++playToken;
     currentIndex = i;
     const v = videos[i];
 
@@ -1825,21 +1898,15 @@
     }
 
     applyAspectRatio(v.AspectRatio || 'fit');
-    video.src = v.src;
-    video.load();
-
     if (resumeEnabled) {
       const savedPos = loadResumeMap()[resumeKeyFor(v)];
       if (savedPos && savedPos > 0) {
-        const onMeta = () => {
-          video.currentTime = savedPos;
-          video.removeEventListener('loadedmetadata', onMeta);
-        };
-        video.addEventListener('loadedmetadata', onMeta);
+        metaHandler = () => { metaHandler = null; if (token === playToken) video.currentTime = savedPos; };
+        video.addEventListener('loadedmetadata', metaHandler, { once: true });
       }
     }
 
-    video.play().catch(() => {});
+    attachSource(v, token);
     nowPlaying.textContent = " " + v.title;
     mediaInfo = null; if (probeAbort) { probeAbort.abort(); probeAbort = null; } renderMediaInfo();
     runtimeEl.textContent = '0:00 / --:--';
@@ -1863,15 +1930,21 @@
   video.addEventListener('error', () => {
     const v = videos[currentIndex];
     if (!v) return;
+    clearTimeout(errTimer);                                   // never stack timers
+    const at = currentIndex;
     if (!videoRetried) {
       videoRetried = true;
       nowPlaying.textContent = `Playback error — retrying "${v.title}"…`;
-      setTimeout(() => playByIndex(currentIndex, true), 1200);
-    } else {
+      errTimer = setTimeout(() => { if (currentIndex === at) playByIndex(at, true); }, 1200);
+    } else if (++failStreak < 5) {
       nowPlaying.textContent = `Couldn't play "${v.title}" — skipping to next.`;
-      setTimeout(playNext, 1500);
+      errTimer = setTimeout(() => { if (currentIndex === at) playNext(); }, 800);
+    } else {
+      failStreak = 0;
+      nowPlaying.textContent = 'Several titles in a row failed to load — stopped. Pick another title.';
     }
   });
+  video.addEventListener('playing', () => { failStreak = 0; });
 
   // Autoplay: when a video finishes, automatically advance to the next one in the playlist
   // (only if the Autorun toggle is switched on).
@@ -2102,10 +2175,10 @@
       const item = document.createElement('div');
       item.className = 'episode-item' + (i === currentIndex ? ' active' : '');
       item.innerHTML = `
-        <img data-src="${v.thumb}" decoding="async" alt="${v.title}">
+        <img data-src="${escapeHTML(v.thumb || '')}" decoding="async" alt="${escapeHTML(v.title)}">
         <div class="episode-info">
           <span class="episode-num">Episode ${v.episode || (pos + 1)}</span>
-          <span class="episode-name">${v.episodeTitle || v.title}</span>
+          <span class="episode-name">${escapeHTML(v.episodeTitle || v.title)}</span>
         </div>
       `;
       item.addEventListener('click', () => {
@@ -2204,10 +2277,10 @@
       const div = document.createElement('div');
       div.className = 'thumb series-thumb';
       div.innerHTML = `
-        <img data-src="${v.thumb}" decoding="async" alt="${v.series}">
+        <img data-src="${escapeHTML(v.thumb || '')}" decoding="async" alt="${escapeHTML(v.series)}">
         <div class="play-icon">▶</div>
         <div class="label">
-          <span class="series-name">${v.series}</span>
+          <span class="series-name">${escapeHTML(v.series)}</span>
           <span class="series-count">${indices.length} Episodes</span>
         </div>
         <div class="stack-icon">▤ Series</div>
@@ -2222,9 +2295,9 @@
       const div = document.createElement('div');
       div.className = 'thumb';
       div.innerHTML = `
-        <img data-src="${v.thumb}" decoding="async" alt="${v.title}">
+        <img data-src="${escapeHTML(v.thumb || '')}" decoding="async" alt="${escapeHTML(v.title)}">
         <div class="play-icon">▶</div>
-        <div class="label">${v.title}</div>
+        <div class="label">${escapeHTML(v.title)}</div>
       `;
       div.addEventListener('click', () => {
         playByIndex(i);
