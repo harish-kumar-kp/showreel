@@ -57,7 +57,7 @@
   .toggle-btn {
     position: absolute;
     top: 30px;
-    right: 254px;
+    right: calc(var(--pl-w) + 24px);
     z-index: 30;
     background: rgba(255,255,255,0.06);
     color: #eee;
@@ -66,7 +66,6 @@
     padding: 6px 10px;
     font-size: 0.72rem;
     cursor: pointer;
-    backdrop-filter: blur(0.1px);
     transition: background 0.15s, border-color 0.15s, right 0.2s;
   }
   .toggle-btn.panel-hidden {
@@ -90,7 +89,6 @@
     padding: 6px 10px;
     font-size: 0.72rem;
     cursor: pointer;
-    backdrop-filter: blur(0.1px);
     transition: background 0.15s, border-color 0.15s;
   }
   .controls-toggle-btn:hover { background: rgba(255,255,255,0.06); border-color: rgba(255,255,255,0.05); }
@@ -138,7 +136,6 @@
     gap: 10px;
     flex-wrap: wrap;
     background: rgba(15,15,15,0.35);
-    backdrop-filter: blur(0.1px);
     border: 1px solid rgba(255,255,255,0.1);
     border-radius: 10px;
     padding: 8px 12px;
@@ -164,6 +161,25 @@
     overflow: hidden;
     text-overflow: ellipsis;
   }
+  .media-badge {
+    flex-shrink: 0;
+    margin-left: 8px;
+    font-size: 0.68rem;
+    color: #9ab;
+    white-space: nowrap;
+  }
+  .media-badge:empty { display: none; }
+  .xray-tech {
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top: 1px solid rgba(255,255,255,0.12);
+    font-size: 0.74rem;
+    line-height: 1.6;
+    color: #cfd8e3;
+  }
+  .xray-tech:empty { display: none; }
+  .xray-tech b { color: #fff; font-weight: 600; }
+  .xray-tech .tech-h { color: #5da9ff; font-size: 0.68rem; letter-spacing: .06em; text-transform: uppercase; margin-bottom: 2px; }
   .custom-controls {
     display: flex;
     gap: 5px;
@@ -177,7 +193,6 @@
     padding: 3px 8px;
     font-size: 0.72rem;
     cursor: pointer;
-    backdrop-filter: blur(0.1px);
     transition: background 0.15s, border-color 0.15s;
   }
   .ctrl-btn:hover { background: rgba(255,255,255,0.18); border-color: rgba(255,255,255,0.5); }
@@ -188,8 +203,7 @@
     box-shadow: 0 0 6px rgba(93,169,255,0.1);
   }
   #video.hq-enhanced {
-    filter: contrast(1.12) saturate(1.18) brightness(1.03) drop-shadow(0 0 0.4px rgba(255,255,255,0.5));
-    image-rendering: -webkit-optimize-contrast;
+    filter: contrast(1.12) saturate(1.18) brightness(1.03);
   }
 
   /* ---- Timeline / seek bar (full-width row on top of the controls bar) ---- */
@@ -208,6 +222,7 @@
     outline: none;
   }
   .timeline-track {
+    contain: layout style;
     position: relative;
     width: 100%;
     height: 4px;
@@ -280,7 +295,6 @@
     font-size: 0.68rem;
     cursor: pointer;
     flex-shrink: 0;
-    backdrop-filter: blur(0.1px);
     transition: background 0.15s, border-color 0.15s;
   }
   .subtitle-btn:hover { background: rgba(255,255,255,0.18); color: #eee; border-color: rgba(255,255,255,0.1); }
@@ -300,6 +314,18 @@
     border-color: rgba(160,60,60,0.1);
     color: #c99;
     cursor: not-allowed;
+  }
+
+  /* ---- C-Safe glitch overlay: image sequence (canvas) layered over the main video during blurTimecodes ---- */
+  #glitchVideo {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    z-index: 3;              /* above the video, below subtitles (4) and controls (5+) */
+    visibility: hidden;
+    pointer-events: none;
+    opacity: 0;              /* invisible by default; JS sets it inside blur ranges */
+    background: transparent;
   }
   #subtitleOverlay {
     position: absolute;
@@ -329,7 +355,6 @@
     padding: 3px 7px;
     font-size: 0.62rem;
     cursor: pointer;
-    backdrop-filter: blur(0.1px);
     transition: background 0.15s, border-color 0.15s;
   }
   .aspect-btn:hover { background: rgba(255,255,255,0.18); color: #eee; border-color: rgba(255,255,255,0.5); }
@@ -347,24 +372,52 @@
     object-fit: contain;
     object-position: center center;
   }
-  video[data-ratio="fill"] {
+  /*video[data-ratio="fill"] {
     width: 100%;
     height: 100%;
     object-fit: fill;
+    object-position: center center;*/
+
+    video[data-ratio="fill"] {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
     object-position: center center;
+    transform: scaleY(1.40);
+    transform-origin: center center;
   }
-  video[data-ratio="zoom"] {
+  /*video[data-ratio="zoom"] {
     width: 100%;
     height: 100%;
     object-fit: cover;
     object-position: center center;
   }
+
   video[data-ratio="16:9"] {
     width: 120%;
     height: 120%;
     object-fit: cover;
     object-position: center center;
+  }*/
+
+ video[data-ratio="zoom"] {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center center;
+    transform: scale(1.15);          /* zoom: 1.15x scale-up from the centre */
+    transform-origin: center center;
   }
+
+ video[data-ratio="16:9"] {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center center;
+    transform: scale(1.30);          /* zoom: 1.30x scale-up from the centre */
+    transform-origin: center center;
+  }
+
   video[data-ratio="4:3"] {
     flex: 0 1 auto;
     width: auto;
@@ -390,13 +443,28 @@
     flex-shrink: 0;
   }
 
+  /* Playlist panel width + grid size. Change these to resize the title menu. */
+  :root {
+    /* width = cols*card + (cols-1)*gap + grid scrollbar pad (6) + panel padding (20) + border (2)
+             = 6*98 + 5*5 + 6 + 20 + 2 = 641px  (cards stay 98px wide) */
+    --pl-w: 641px;              /* panel width */
+    --pl-h: 450px;              /* panel height */
+    --pl-cols: 6;               /* columns */
+    --pl-rows: 6;               /* rows visible before the scrollbar kicks in */
+    --pl-row-h: 53px;           /* height of one card row */
+    --pl-gap: 5px;
+  }
   /* RIGHT: floating, scrollable playlist panel — overlays the full-screen player */
   .thumbs-col {
     position: absolute;
     top: 14px;
     right: 14px;
-    bottom: 90px;
-    width: 230px;
+    bottom: auto;
+    box-sizing: border-box;
+    height: var(--pl-h);
+    max-height: calc(100% - 104px);
+    max-width: calc(100% - 28px);
+    width: var(--pl-w);
     z-index: 25;
     display: flex;
     flex-direction: column;
@@ -409,6 +477,7 @@
     min-height: 0;
     transition: transform 0.2s ease, opacity 0.2s ease;
     overflow: hidden;
+    will-change: transform;
   }
   .thumbs-col.hidden {
     transform: translateX(calc(100% + 24px));
@@ -427,9 +496,9 @@
   }
   .switches-stack {
     display: flex;
-    flex-direction: column;
-    align-items: flex-end;
-    gap: 4px;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
     flex-shrink: 0;
   }
   .controls-row {
@@ -489,7 +558,6 @@
     line-height: 1;
     cursor: pointer;
     flex-shrink: 0;
-    backdrop-filter: blur(0.1px);
     transition: background 0.15s, border-color 0.15s;
   }
   .search-toggle-btn:hover { background: rgba(255,255,255,0.18); border-color: rgba(255,255,255,0.1); }
@@ -553,7 +621,9 @@
   }
   .category-row {
     display: flex;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
     gap: 5px;
     margin: 0 2px 8px 2px;
     flex-shrink: 0;
@@ -566,7 +636,6 @@
     padding: 3px 10px;
     font-size: 0.62rem;
     cursor: pointer;
-    backdrop-filter: blur(0.1px);
     transition: background 0.15s, border-color 0.15s, color 0.15s;
     flex-shrink: 0;
   }
@@ -578,17 +647,14 @@
   }
   .thumbs {
     overflow-y: auto;
-    display: flex;
-    flex-direction: column;
-    gap: 7px;
-    padding-right: 4px;
+    overflow-x: hidden;
+    display: grid;
+    grid-template-columns: repeat(var(--pl-cols), minmax(0, 1fr));
+    grid-auto-rows: var(--pl-row-h);
+    gap: var(--pl-gap);
+    padding-right: 6px;
     min-height: 0;
-    overscroll-behavior: contain;
-    -webkit-overflow-scrolling: touch;
-    contain: layout paint;
-    -webkit-user-select: none;
-    user-select: none;                      /* taps/long-press never text-select the list */
-    -webkit-tap-highlight-color: transparent;
+    flex: 1 1 0;   /* fills what is left of the fixed-height panel; extra titles scroll */
   }
   .thumbs::-webkit-scrollbar { width: 6px; }
   .thumbs::-webkit-scrollbar-thumb {
@@ -606,26 +672,39 @@
     transition: border-color 0.15s;
     position: relative;
     display: flex;
-    align-items: center;
-    flex-shrink: 0;
-    contain: layout style;
+    flex-direction: column;
+    align-items: stretch;
+    min-width: 0;
+    height: 100%;
   }
+  .thumb { contain: layout paint; content-visibility: auto; contain-intrinsic-size: 98px var(--pl-row-h); }
+  .thumbs { -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
+  @media (hover: none) { .thumb:hover { border-color: transparent; } }
   .thumb:hover { border-color: #4a4a4a; }
   .thumb.active { border-color: #5da9ff; }
 
   .thumb img {
-    width: 64px;
-    height: 38px;
+    width: 100%;
+    height: 100%;
     object-fit: cover;
     display: block;
     background: #000;
     flex-shrink: 0;
   }
   .thumb .label {
-    font-size: 0.66rem;
-    padding: 0 7px;
-    color: #da8;
-    line-height: 1.2;
+    position: absolute;
+    left: 0; right: 0; bottom: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.85), rgba(0,0,0,0));
+    font-size: 0.56rem;
+    padding: 8px 3px 2px;
+    color: #eec;
+    line-height: 1.15;
+    pointer-events: none;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    word-break: break-word;
   }
   .thumb .play-icon {
     position: absolute;
@@ -647,6 +726,12 @@
     display: flex;
     flex-direction: column;
     gap: 1px;
+    -webkit-line-clamp: unset;
+  }
+  .thumb.series-thumb .label .series-name {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
   }
   .thumb.series-thumb .label .series-name {
     color: #da8;
@@ -657,9 +742,9 @@
   }
   .thumb .stack-icon {
     position: absolute;
-    bottom: 3px;
+    top: 3px;
     right: 3px;
-    background: rgba(0,0,0,0.05);
+    background: rgba(0,0,0,0.55);
     color: #fff;
     font-size: 0.52rem;
     padding: 1px 5px;
@@ -682,12 +767,11 @@
   #episodePanel {
     position: absolute;
     top: 56px;
-    right: 254px;
+    right: calc(var(--pl-w) + 24px);
     max-height: calc(100% - 90px);
     width: 300px;
     max-width: 40%;
     background: rgba(12,12,12,0);
-    backdrop-filter: blur(0.05px);
     border: 1px solid rgba(255,255,255,0.01);
     border-radius: 10px;
     z-index: 40;
@@ -719,7 +803,6 @@
     padding: 3px 9px;
     font-size: 0.7rem;
     cursor: pointer;
-    backdrop-filter: blur(0.1px);
     transition: background 0.15s, border-color 0.15s;
   }
   .episode-close:hover { background: rgba(255,255,255,0.18); border-color: rgba(255,255,255,0.05); }
@@ -781,7 +864,6 @@
     left: 140px;
     bottom: 120px;
     background: rgba(15,15,15,0.45);
-    backdrop-filter: blur(0.1px);
     border: 1px solid rgba(255,255,255,0.18);
     border-radius: 8px;
     padding: 8px;
@@ -803,7 +885,6 @@
     cursor: pointer;
     text-align: center;
     white-space: pre-line;
-    backdrop-filter: blur(0.1px);
     transition: background 0.15s, border-color 0.15s;
   }
   .scene-panel .scene-item:hover { background: rgba(255,255,255,0.18); border-color: rgba(93,169,255,0.7); }
@@ -821,7 +902,6 @@
     left: 350px;
     bottom: 120px;
     background: rgba(15,15,15,0.45);
-    backdrop-filter: blur(0.1px);
     border: 1px solid rgba(255,255,255,0.18);
     border-radius: 8px;
     padding: 6px;
@@ -841,12 +921,11 @@
     width: 60%;
     /* Semi-transparent so the paused/playing video is still visible behind the info */
     background: rgba(10,10,10,0.62);
-    backdrop-filter: blur(0.1px);
     z-index: 9;
     display: none;
     flex-direction: column;
-    padding: 16px 18px;
-    overflow-y: auto;
+    padding: 16px 18px 104px;   /* bottom padding keeps the last line clear of the control bar */
+    overflow: hidden;
   }
   #xrayPanel.open { display: flex; }
   .xray-header {
@@ -869,7 +948,6 @@
     padding: 3px 9px;
     font-size: 0.7rem;
     cursor: pointer;
-    backdrop-filter: blur(0.1px);
     transition: background 0.15s, border-color 0.15s;
   }
   .xray-close:hover { background: rgba(255,255,255,0.18); border-color: rgba(255,255,255,0.5); }
@@ -877,7 +955,16 @@
     display: flex;
     gap: 16px;
     align-items: flex-start;
+    flex: 1 1 auto;
+    min-height: 0;              /* lets the body shrink so it can scroll */
+    overflow-y: scroll;         /* scroll bar for long plots / media info (always visible) */
+    padding-right: 10px;
+    scrollbar-width: thin;
+    scrollbar-color: #5da9ff rgba(255,255,255,0.08);
   }
+  .xray-body::-webkit-scrollbar { width: 10px; }
+  .xray-body::-webkit-scrollbar-thumb { background: #5da9ff; border-radius: 4px; }
+  .xray-body::-webkit-scrollbar-track { background: rgba(255,255,255,0.08); border-radius: 4px; }
   .xray-thumb {
     width: 130px;
     flex-shrink: 0;
@@ -894,6 +981,11 @@
     flex: 1;
     min-width: 0;
   }
+  .xray-plot-toggle {
+    display: flex; align-items: center; gap: 6px;
+    margin: 0 0 8px; font-size: 0.7rem; color: #aaa;
+  }
+  .xray-body:not(.show-plot) .xray-plot { display: none; }
   .xray-title {
     font-size: 1.05rem;
     font-weight: 600;
@@ -941,11 +1033,14 @@
     object-fit: cover;
     z-index: 9999;
     opacity: 0;
+    visibility: hidden;
     pointer-events: none;
-    transition: opacity 0.5s ease;
+    transition: opacity 0.5s ease, visibility 0s linear 0.5s;
   }
   .idle-overlay.show {
     opacity: 0.35;
+    visibility: visible;
+    transition: opacity 0.5s ease, visibility 0s;
   }
 
 </style>
@@ -958,7 +1053,8 @@
     <div class="player-col">
       <button class="toggle-btn selected" id="toggleBtn" title="Show/hide the floating playlist">⇄</button>
       <div class="player-wrap">
-        <video id="video" class="idle" controlsList="nodownload" data-ratio="fit"></video>
+        <video id="video" class="idle" controlsList="nodownload" data-ratio="fit" playsinline webkit-playsinline preload="metadata" disablePictureInPicture></video>
+        <canvas id="glitchVideo" aria-hidden="true"></canvas>
         <div id="subtitleOverlay"></div>
 <div id="xrayPanel">
           <div class="xray-header">
@@ -990,29 +1086,33 @@
             <button class="ctrl-btn" id="rewindBtn" title="Rewind 10s">⏪</button>
             <button class="ctrl-btn" id="playPauseBtn" title="Play/Pause">▶</button>
             <button class="ctrl-btn" id="forwardBtn" title="Forward 10s">⏩</button>
+            <button class="ctrl-btn" id="stopBtn" title="Stop and show the playlist">⏹</button>
             <button class="ctrl-btn" id="sceneBtn" title="Scene Selection — jump to one of 9 equal parts">Chapter 📖</button>
             <button class="ctrl-btn" id="hqBtn" title="Toggle HQ Upscale & Enhance">HQ</button>
             <button class="ctrl-btn" id="infoBtn" title="Movie Information">ℹnfo</button>
           </span>
 	<span>&nbsp;</span>
         <button class="subtitle-btn" id="subtitleBtn" title="Toggle subtitles">CC</button>
-        <span>&nbsp;</span>
-        <span class="autorun-wrap">
-          <span class="autorun-label">C-Safe</span>
-          <span class="autorun-switch on" id="cSafeSwitch" title="C-Safe: ON = blur panel follows the blur timecodes, OFF = blur panel always hidden"><span class="knob"></span></span>
-        </span>
         <span>&nbsp;</span>	
         <span id="runtime"></span>
 
 	<button class="ctrl-btn" id="aspectMenuBtn" title="Aspect Ratio">A:R 🖥️□ ▾</button>
         <span>&nbsp;</span> 
-        <font color="Orange">Now Playing🎞 :</font>           
+        <font color="Orange">Title🎞 :</font>           
 	<span id="nowPlaying">Click a thumbnail on the right to start playing</span>
+        <span id="mediaBadge" class="media-badge" title="Video / audio format"></span>
         <span>&nbsp;&nbsp;</span>
         <font color="Orange">Total Titles📚 :</font>
         <span id="totalTitles" style="color:#5da9ff;font-variant-numeric:tabular-nums;flex-shrink:0;">0</span>
+        <span id="mediaGroup" style="display:none;flex-shrink:0;white-space:nowrap;">
+          <span>&nbsp;&nbsp;</span>
+	<!--
+          <font color="Orange">Format🎬 :</font>
+          <span id="mediaBadge2" class="media-badge" style="margin-left:4px;"></span>
+	-->
+        </span>
         <span>&nbsp;&nbsp;</span>
-        <font color="Orange">Current Time⏲ :</font>	
+        <font color="Orange">Clock⏲ :</font>	
         <span id="clock"></span>          
         </div>
       </div>
@@ -1029,6 +1129,10 @@
           <span class="autorun-wrap">
             <span class="autorun-label">Resume</span>
             <span class="autorun-switch on" id="resumeSwitch" title="Toggle resuming videos from last watched position"><span class="knob"></span></span>
+          </span>
+          <span class="autorun-wrap">
+            <span class="autorun-label">C-Safe</span>
+            <span class="autorun-switch on" id="csafeSwitch" title="C-Safe: overlay the glitch video during flagged scenes"><span class="knob"></span></span>
           </span>
         </span>
       </div>
@@ -1068,7 +1172,30 @@
 </div>
 
 <script>
-  
+  // ---- Playlist sanitizer: runs once before anything reads `videos` ----
+  // drops entries with no src / formats no browser can play, merges duplicate sources,
+  // upgrades http->https on secure pages, and percent-encodes spaces.
+  (function sanitizePlaylist() {
+    const seen = new Map(); const out = []; let dropped = 0, merged = 0;
+    for (const v of videos) {
+      if (!v || typeof v.src !== 'string' || !v.src.trim()) { dropped++; continue; }
+      let src = v.src.trim().replace(/ /g, '%20');
+      if (location.protocol === 'https:' && src.startsWith('http://')) src = 'https://' + src.slice(7);
+      if (/\.(avi|wmv|flv|divx|xvid)(\?|#|$)/i.test(src)) { dropped++; continue; }
+      v.src = src;
+      if (seen.has(src)) {                       // duplicate source: keep first, merge categories
+        const k = seen.get(src);
+        const a = [].concat(k.category || []), b = [].concat(v.category || []);
+        const all = Array.from(new Set(a.concat(b)));
+        if (all.length) k.category = all.length === 1 ? all[0] : all;
+        merged++; continue;
+      }
+      seen.set(src, v); out.push(v);
+    }
+    videos.splice(0, videos.length, ...out);
+    if (dropped || merged) console.info('[playlist] removed ' + dropped + ' unplayable, merged ' + merged + ' duplicates');
+  })();
+
   const video = document.getElementById('video');
   const nowPlaying = document.getElementById('nowPlaying');
   const runtimeEl = document.getElementById('runtime');
@@ -1098,9 +1225,16 @@
   const playPauseBtn = document.getElementById('playPauseBtn');
   const rewindBtn = document.getElementById('rewindBtn');
   const forwardBtn = document.getElementById('forwardBtn');
+  const stopBtn = document.getElementById('stopBtn');
   const aspectMenuBtn = document.getElementById('aspectMenuBtn');
   const aspectPanel = document.getElementById('aspectPanel');
   const aspectBtns = aspectPanel.querySelectorAll('.aspect-btn');
+  // X-Ray panel elements are declared here (not further down) because updateControlsVisibility()
+  // runs during start-up, before the X-Ray section is reached.
+  const xrayBtn = document.getElementById('infoBtn');
+  const xrayPanel = document.getElementById('xrayPanel');
+  const xrayBody = document.getElementById('xrayBody');
+  const xrayCloseBtn = document.getElementById('closeInfo');
   const subtitleBtn = document.getElementById('subtitleBtn');
   const sceneBtn = document.getElementById('sceneBtn');
   const scenePanel = document.getElementById('scenePanel');
@@ -1142,7 +1276,7 @@
   }
 
   function escapeHTML(str) {
-    return str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    return String(str).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   }
 
   function parseSRT(raw) {
@@ -1225,6 +1359,7 @@
     const token = ++subtitleLoadToken;
     subtitleCues = [];
     subtitleOverlay.textContent = '';
+    lastSubCue = null;
 
     // Normalize input: allow a single URL string or an array of mirror URLs
     const urls = !source ? [] : (Array.isArray(source) ? source : [source]);
@@ -1244,6 +1379,7 @@
         if (token !== subtitleLoadToken) return; // a newer video was selected meanwhile
         if (!res.ok) throw new Error('HTTP ' + res.status);
         const text = await res.text();
+        await new Promise(r => setTimeout(r, 0));          // let the video start first
         const cues = parseSRT(text);
         if (cues.length === 0) throw new Error('No cues parsed from file');
         if (token !== subtitleLoadToken) return;
@@ -1261,13 +1397,22 @@
     setSubtitleStatus('unavailable');
   }
 
+  let lastSubCue = null;
   function updateSubtitleDisplay() {
     if (!subtitlesEnabled || subtitleCues.length === 0) {
-      subtitleOverlay.textContent = '';
+      if (lastSubCue !== null) { subtitleOverlay.textContent = ''; lastSubCue = null; }
       return;
     }
     const t = video.currentTime;
-    const cue = subtitleCues.find(c => t >= c.start && t <= c.end);
+    let lo = 0, hi = subtitleCues.length - 1, cue = null;
+    while (lo <= hi) {
+      const mid = (lo + hi) >> 1, c = subtitleCues[mid];
+      if (t < c.start) hi = mid - 1;
+      else if (t > c.end) lo = mid + 1;
+      else { cue = c; break; }
+    }
+    if (cue === lastSubCue) return;           // same cue -> no DOM write
+    lastSubCue = cue;
     subtitleOverlay.innerHTML = cue ? `<span>${escapeHTML(cue.text).replace(/\n/g, '<br>')}</span>` : '';
   }
 
@@ -1275,7 +1420,7 @@
     if (subtitleBtn.disabled) return;
     subtitlesEnabled = !subtitlesEnabled;
     setSubtitleStatus(subtitlesEnabled ? 'on' : 'off');
-    if (!subtitlesEnabled) subtitleOverlay.textContent = '';
+    if (!subtitlesEnabled) { subtitleOverlay.textContent = ''; lastSubCue = null; }
   });
   setSubtitleStatus('off');
 
@@ -1371,9 +1516,248 @@
     });
   });
 
+  // ================= Media info: resolution + audio channels =================
+  // Resolution comes straight from the <video> element. Audio channels / codecs are not exposed by
+  // any browser API, so we read the MP4 header ('moov' box) with a couple of small Range requests.
+  // Needs the host to allow CORS + Range; if it doesn't we simply show what the browser knows.
+  const mediaBadge = document.getElementById('mediaBadge');
+  const mediaBadge2 = document.getElementById('mediaBadge2');
+  const mediaGroup = document.getElementById('mediaGroup');
+  const mediaProbeCache = {};          // src -> { vcodec, acodec, channels, size }
+  let mediaInfo = null;                // info for the video that is currently loaded
+  let probeAbort = null;
+
+  function resLabel(w, h) {
+    if (!w || !h) return '';
+    const eff = Math.max(h, Math.round(w * 9 / 16));
+    if (eff >= 2000) return '4K';
+    if (eff >= 1300) return '1440p';
+    if (eff >= 950)  return 'FHD';
+    if (eff >= 650)  return 'HD';
+    if (eff >= 450)  return 'SD';
+    if (eff >= 300)  return 'VCD';
+    return h + 'p';
+  }
+  function chLabel(n) {
+    return ({1:'Mono',2:'Stereo',3:'3.0',4:'4.0',5:'5.0',6:'5.1',7:'6.1',8:'7.1'})[n] || (n ? n + 'ch' : '');
+  }
+  function fmtSize(b) {
+    if (!b) return '';
+    return b >= 1073741824 ? (b / 1073741824).toFixed(2) + ' GB' : Math.round(b / 1048576) + ' MB';
+  }
+  function badgeText(m) {
+    if (!m) return '';
+    const parts = [];
+    const r = resLabel(m.w, m.h);
+    if (r) parts.push(r);
+    if (m.vcodec) parts.push(m.vcodec);
+    const a = [chLabel(m.channels), m.acodec].filter(Boolean).join(' ');
+    if (a) parts.push(a);
+    return parts.length ? '· ' + parts.join(' · ') : '';
+  }
+  function techHtml(m) {
+    if (!m || (!m.w && !m.vcodec && !m.channels)) return '';
+    const rows = [];
+    if (m.w) rows.push(`<div><b>Video:</b> ${m.w}×${m.h} (${resLabel(m.w, m.h)})${m.vcodec ? ' · ' + m.vcodec : ''}</div>`);
+    if (m.channels || m.acodec) rows.push(`<div><b>Audio:</b> ${[chLabel(m.channels), m.channels ? '(' + m.channels + ' ch)' : '', m.acodec].filter(Boolean).join(' ')}</div>`);
+    else if (m.probed) rows.push('<div><b>Audio:</b> not readable for this file</div>');
+    if (m.size) {
+      const dur = video.duration;
+      const kbps = dur && isFinite(dur) ? Math.round(m.size * 8 / dur / 1000) : 0;
+      rows.push(`<div><b>File:</b> ${fmtSize(m.size)}${kbps ? ' · avg ' + (kbps >= 1000 ? (kbps / 1000).toFixed(1) + ' Mbps' : kbps + ' kbps') : ''}</div>`);
+    }
+    return `<div class="xray-tech"><div class="tech-h">Technical</div>${rows.join('')}</div>`;
+  }
+  function renderMediaInfo() {
+    const bt = badgeText(mediaInfo);
+    // mediaBadge2 is commented out in the markup, so every element is null-checked.
+    if (mediaBadge) mediaBadge.textContent = bt;
+    if (mediaBadge2) mediaBadge2.textContent = bt.replace(/^·\s*/, '');
+    if (mediaGroup) mediaGroup.style.display = (bt && mediaBadge2) ? '' : 'none';
+    const slot = document.getElementById('xrayTech');
+    if (slot) slot.innerHTML = techHtml(mediaInfo) ? techHtml(mediaInfo).replace(/^<div class="xray-tech">|<\/div>$/g, '') : '';
+  }
+
+  // ---- tiny MP4 parser ----
+  const u32 = (d, o) => d.getUint32(o);
+  const tag = (d, o) => String.fromCharCode(d.getUint8(o), d.getUint8(o+1), d.getUint8(o+2), d.getUint8(o+3));
+  function children(d, start, end) {
+    const out = [];
+    let p = start;
+    while (p + 8 <= end) {
+      let size = u32(d, p), hdr = 8;
+      const type = tag(d, p + 4);
+      if (size === 1) { size = u32(d, p + 12); hdr = 16; }      // 64-bit size (high word ignored)
+      else if (size === 0) size = end - p;
+      if (size < hdr || p + size > end) break;
+      out.push({ type, start: p, body: p + hdr, end: p + size });
+      p += size;
+    }
+    return out;
+  }
+  const kid = (d, box, type) => children(d, box.body, box.end).find(c => c.type === type);
+
+  function readDescLen(d, p) { let len = 0, n = 0, b; do { b = d.getUint8(p + n); len = (len << 7) | (b & 0x7f); n++; } while ((b & 0x80) && n < 4); return [len, n]; }
+
+  function parseAudio(d, e) {            // e = sample-entry box
+    const fmt = e.type;
+    const ver = d.getUint16(e.body + 8);
+    let ch = d.getUint16(e.body + 16);
+    const sub = e.body + 28 + (ver === 1 ? 16 : ver === 2 ? 36 : 0);
+    const info = { channels: ch, acodec: fmt };
+    const subs = children(d, sub, e.end);
+    if (fmt === 'mp4a') {
+      info.acodec = 'AAC';
+      const esds = subs.find(c => c.type === 'esds');
+      if (esds) {
+        try {
+          let p = esds.body + 4;
+          if (d.getUint8(p) === 0x03) { const [, n] = readDescLen(d, p + 1); p += 1 + n + 3; }
+          if (d.getUint8(p) === 0x04) {
+            const [, n] = readDescLen(d, p + 1);
+            const otype = d.getUint8(p + 1 + n);
+            if (otype === 0x6b || otype === 0x69) info.acodec = 'MP3';
+            p += 1 + n + 13;
+            if (d.getUint8(p) === 0x05) {                      // AudioSpecificConfig
+              const [, n2] = readDescLen(d, p + 1);
+              const b0 = d.getUint8(p + 1 + n2), b1 = d.getUint8(p + 2 + n2), b2 = d.getUint8(p + 3 + n2);
+              const bits = (b0 << 16) | (b1 << 8) | b2;
+              const freqIdx = (bits >> 15) & 0xf;
+              const cfg = freqIdx === 15 ? 0 : (bits >> 11) & 0xf;
+              const map = {1:1, 2:2, 3:3, 4:4, 5:5, 6:6, 7:8};
+              if (map[cfg]) info.channels = map[cfg];
+            }
+          }
+        } catch (_) {}
+      }
+    } else if (fmt === 'ac-3') {
+      info.acodec = 'Dolby Digital';
+      const b = subs.find(c => c.type === 'dac3');
+      if (b) { const b1 = d.getUint8(b.body + 1);
+        const acmod = (b1 >> 3) & 7, lfe = (b1 >> 2) & 1; info.channels = [2,1,2,3,3,4,4,5][acmod] + lfe; }
+    } else if (fmt === 'ec-3') {
+      info.acodec = 'Dolby Digital Plus';
+      const b = subs.find(c => c.type === 'dec3');
+      if (b) { const v = (d.getUint8(b.body + 2) << 8) | d.getUint8(b.body + 3);
+        const acmod = (v >> 1) & 7, lfe = v & 1; info.channels = [2,1,2,3,3,4,4,5][acmod] + lfe; }
+    } else if (fmt === 'Opus') info.acodec = 'Opus';
+    else if (fmt === 'fLaC') info.acodec = 'FLAC';
+    return info;
+  }
+
+  function parseVideo(d, e) {
+    const fmt = e.type;
+    const names = { avc1: 'H.264', avc3: 'H.264', hvc1: 'HEVC', hev1: 'HEVC', av01: 'AV1', vp09: 'VP9', mp4v: 'MPEG-4' };
+    const info = { vcodec: names[fmt] || fmt, w: d.getUint16(e.body + 24), h: d.getUint16(e.body + 26) };
+    if (fmt === 'avc1' || fmt === 'avc3') {
+      const avcC = children(d, e.body + 78, e.end).find(c => c.type === 'avcC');
+      if (avcC) { const pr = { 66: 'Baseline', 77: 'Main', 88: 'Extended', 100: 'High', 110: 'High 10', 122: 'High 4:2:2', 244: 'High 4:4:4' }[d.getUint8(avcC.body + 1)];
+        if (pr) info.vcodec = 'H.264 ' + pr; }
+    }
+    return info;
+  }
+
+  function parseMoov(buf, moovStart, moovEnd) {
+    const d = new DataView(buf);
+    const moov = { body: moovStart + 8, end: moovEnd };
+    const res = {};
+    for (const trak of children(d, moov.body, moov.end).filter(c => c.type === 'trak')) {
+      const mdia = kid(d, trak, 'mdia'); if (!mdia) continue;
+      const hdlr = kid(d, mdia, 'hdlr'); if (!hdlr) continue;
+      const kind = tag(d, hdlr.body + 8);
+      const stbl = kid(d, kid(d, mdia, 'minf') || mdia, 'stbl'); if (!stbl) continue;
+      const stsd = kid(d, stbl, 'stsd'); if (!stsd) continue;
+      const entry = children(d, stsd.body + 8, stsd.end)[0]; if (!entry) continue;
+      if (kind === 'vide' && !res.vcodec) Object.assign(res, parseVideo(d, entry));
+      else if (kind === 'soun' && !res.acodec) Object.assign(res, parseAudio(d, entry));
+    }
+    return res;
+  }
+
+  async function rangeFetch(url, start, end, signal) {
+    const r = await fetch(url, { headers: { Range: `bytes=${start}-${end}` }, signal });
+    let total = 0;
+    if (r.status === 206) {
+      const m = /\/(\d+)\s*$/.exec(r.headers.get('content-range') || '');
+      total = m ? +m[1] : 0;
+      return { buf: await r.arrayBuffer(), total };
+    }
+    if (r.status === 200 && start === 0) {                   // server ignored Range: read a slice then stop
+      total = +r.headers.get('content-length') || 0;
+      const reader = r.body.getReader(); const chunks = []; let got = 0;
+      while (got <= end) { const { value, done } = await reader.read(); if (done) break; chunks.push(value); got += value.length; }
+      reader.cancel().catch(() => {});
+      const all = new Uint8Array(got); let o = 0; chunks.forEach(c => { all.set(c, o); o += c.length; });
+      return { buf: all.buffer.slice(0, Math.min(got, end + 1)), total };
+    }
+    throw new Error('range unsupported');
+  }
+
+  async function probeMp4(url, signal) {
+    const WIN = 256 * 1024, MAX_MOOV = 4 * 1024 * 1024;
+    let win = await rangeFetch(url, 0, WIN - 1, signal), winStart = 0;
+    const total = win.total;
+    let dv = new DataView(win.buf);
+    if (dv.byteLength < 12 || tag(dv, 4) !== 'ftyp') return null;           // not an MP4 (mkv/webm/…)
+    let pos = 0;
+    for (let guard = 0; guard < 10; guard++) {
+      if (pos < winStart || pos + 16 > winStart + win.buf.byteLength) {
+        if (total && pos >= total) return null;
+        win = await rangeFetch(url, pos, pos + WIN - 1, signal); winStart = pos; dv = new DataView(win.buf);
+        if (dv.byteLength < 16) return null;
+      }
+      const o = pos - winStart;
+      let size = u32(dv, o); const type = tag(dv, o + 4);
+      if (size === 1) size = u32(dv, o + 12);
+      if (size === 0) size = (total || 0) - pos;
+      if (size < 8) return null;
+      if (type === 'moov') {
+        if (size > MAX_MOOV) return null;
+        if (o + size > dv.byteLength) { win = await rangeFetch(url, pos, pos + size - 1, signal); winStart = pos; dv = new DataView(win.buf); }
+        const info = parseMoov(win.buf, pos - winStart, pos - winStart + size);
+        info.size = total; return info;
+      }
+      pos += size;
+    }
+    return null;
+  }
+
+  function startMediaProbe() {
+    if (currentIndex < 0) return;
+    const v = videos[currentIndex], src = v.src;
+    mediaInfo = Object.assign({ w: video.videoWidth, h: video.videoHeight }, mediaProbeCache[src] || {});
+    renderMediaInfo();
+    if (mediaProbeCache[src]) return;
+    if (probeAbort) probeAbort.abort();
+    const ac = probeAbort = new AbortController();
+    probeMp4(src, ac.signal).then(info => {
+      if (currentIndex < 0 || videos[currentIndex].src !== src) return;
+      const m = Object.assign({ probed: true }, info || {});
+      mediaProbeCache[src] = m;
+      mediaInfo = Object.assign({ w: video.videoWidth || m.w, h: video.videoHeight || m.h }, m);
+      renderMediaInfo();
+    }).catch(err => {
+      if (err && err.name === 'AbortError') return;
+      console.warn('Media probe failed (host may block Range/CORS):', err && err.message);
+      if (currentIndex >= 0 && videos[currentIndex].src === src) { mediaInfo = Object.assign(mediaInfo || {}, { probed: true }); renderMediaInfo(); }
+    });
+  }
+  video.addEventListener('loadedmetadata', () => {
+    if (currentIndex < 0) return;
+    const src0 = videos[currentIndex].src;
+    mediaInfo = Object.assign({ w: video.videoWidth, h: video.videoHeight }, mediaProbeCache[src0] || {});
+    renderMediaInfo();
+  });
+  video.addEventListener('playing', () => {
+    if (currentIndex < 0 || !/\.(mp4|m4v|mov)(\?|#|$)/i.test(videos[currentIndex].src)) return;
+    const srcAtPlay = videos[currentIndex].src;
+    setTimeout(() => { if (currentIndex >= 0 && videos[currentIndex].src === srcAtPlay && !video.paused) startMediaProbe(); }, 3000);
+  });
+  video.addEventListener('resize', () => { if (mediaInfo) { mediaInfo.w = video.videoWidth; mediaInfo.h = video.videoHeight; renderMediaInfo(); } });
+  // =========================================================================
+
   let currentIndex = -1;
   let thumbEls = [];
-  let prevActiveThumb = null;
   let autorunEnabled = true;
 
   const autorunSwitch = document.getElementById('autorunSwitch');
@@ -1420,7 +1804,8 @@
     if (!key) return;
     const map = loadResumeMap();
     const dur = video.duration;
-    if (dur && video.currentTime > 5 && video.currentTime < dur - 5) {
+    if (!dur || !isFinite(dur)) return;          // switching/loading: never delete a saved position
+    if (video.currentTime > 5 && video.currentTime < dur - 5) {
       map[key] = video.currentTime;
     } else {
       delete map[key];
@@ -1451,34 +1836,79 @@
   video.addEventListener('pause', saveResumePosition);
   window.addEventListener('beforeunload', saveResumePosition);
 
+  // Apply a title's AspectRatio (from the playlist JS). Falls back to "fit" when missing/unknown.
+  function applyAspectRatio(r) {
+    let ratio = 'fit';
+    aspectBtns.forEach(b => { if (b.dataset.ratio === r) ratio = r; });
+    video.setAttribute('data-ratio', ratio);
+    aspectBtns.forEach(b => b.classList.toggle('active', b.dataset.ratio === ratio));
+    const activeBtn = aspectPanel.querySelector('.aspect-btn.active');
+    if (activeBtn) aspectMenuBtn.textContent = activeBtn.textContent + ' ▾';
+  }
+
+  let errTimer = null, metaHandler = null, failStreak = 0, hlsInst = null, hlsLoading = null, playToken = 0;
+
+  function loadHlsLib() {
+    if (window.Hls) return Promise.resolve();
+    if (hlsLoading) return hlsLoading;
+    hlsLoading = new Promise((res, rej) => {
+      const s = document.createElement('script');
+      s.src = 'https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js';
+      s.onload = res; s.onerror = () => { hlsLoading = null; rej(new Error('hls.js failed to load')); };
+      document.head.appendChild(s);
+    });
+    return hlsLoading;
+  }
+  function destroyHls() { if (hlsInst) { try { hlsInst.destroy(); } catch (e) {} hlsInst = null; } }
+
+  function attachSource(v, token) {
+    destroyHls();
+    const isHls = /\.m3u8(\?|#|$)/i.test(v.src);
+    if (isHls && !video.canPlayType('application/vnd.apple.mpegurl')) {
+      loadHlsLib().then(() => {
+        if (token !== playToken) return;
+        if (!window.Hls || !Hls.isSupported()) { video.dispatchEvent(new Event('error')); return; }
+        hlsInst = new Hls();
+        hlsInst.on(Hls.Events.ERROR, (e, d) => { if (d.fatal && token === playToken) video.dispatchEvent(new Event('error')); });
+        hlsInst.loadSource(v.src);
+        hlsInst.attachMedia(video);
+        video.play().catch(() => {});
+      }).catch(() => { if (token === playToken) video.dispatchEvent(new Event('error')); });
+      return;
+    }
+    video.src = v.src;
+    video.load();
+    video.play().catch(() => {});
+  }
+
   function playByIndex(i, isRetry) {
     if (i < 0 || i >= videos.length) return;
+    clearTimeout(errTimer);
+    if (!isRetry) saveResumePosition();                       // save the OLD video before switching
+    if (metaHandler) { video.removeEventListener('loadedmetadata', metaHandler); metaHandler = null; }
+    const token = ++playToken;
     currentIndex = i;
     const v = videos[i];
 
-    if (prevActiveThumb) prevActiveThumb.classList.remove('active');
+    const prevActive = thumbsEl.querySelectorAll('.thumb.active');
+    for (let k = 0; k < prevActive.length; k++) prevActive[k].classList.remove('active');
     if (thumbEls[i]) {
       thumbEls[i].classList.add('active');
-      prevActiveThumb = thumbEls[i];
       scrollThumbIntoView(thumbEls[i]);
     }
 
-    video.src = v.src;
-    video.load();
-
+    applyAspectRatio(v.AspectRatio || 'fit');
     if (resumeEnabled) {
       const savedPos = loadResumeMap()[resumeKeyFor(v)];
       if (savedPos && savedPos > 0) {
-        const onMeta = () => {
-          video.currentTime = savedPos;
-          video.removeEventListener('loadedmetadata', onMeta);
-        };
-        video.addEventListener('loadedmetadata', onMeta);
+        metaHandler = () => { metaHandler = null; if (token === playToken) video.currentTime = savedPos; };
+        video.addEventListener('loadedmetadata', metaHandler, { once: true });
       }
     }
 
-    video.play().catch(() => {});
+    attachSource(v, token);
     nowPlaying.textContent = " " + v.title;
+    mediaInfo = null; if (probeAbort) { probeAbort.abort(); probeAbort = null; } renderMediaInfo();
     runtimeEl.textContent = '0:00 / --:--';
     loadSubtitles(v.subtitle);
     closeScenePanel();
@@ -1500,15 +1930,21 @@
   video.addEventListener('error', () => {
     const v = videos[currentIndex];
     if (!v) return;
+    clearTimeout(errTimer);                                   // never stack timers
+    const at = currentIndex;
     if (!videoRetried) {
       videoRetried = true;
       nowPlaying.textContent = `Playback error — retrying "${v.title}"…`;
-      setTimeout(() => playByIndex(currentIndex, true), 1200);
-    } else {
+      errTimer = setTimeout(() => { if (currentIndex === at) playByIndex(at, true); }, 1200);
+    } else if (++failStreak < 5) {
       nowPlaying.textContent = `Couldn't play "${v.title}" — skipping to next.`;
-      setTimeout(playNext, 1500);
+      errTimer = setTimeout(() => { if (currentIndex === at) playNext(); }, 800);
+    } else {
+      failStreak = 0;
+      nowPlaying.textContent = 'Several titles in a row failed to load — stopped. Pick another title.';
     }
   });
+  video.addEventListener('playing', () => { failStreak = 0; });
 
   // Autoplay: when a video finishes, automatically advance to the next one in the playlist
   // (only if the Autorun toggle is switched on).
@@ -1530,15 +1966,8 @@
   // rendering. Uses 'playing' (not just 'play') so it stays up through any
   // buffering/loading gap, and reappears on 'waiting' (stalls/buffering).
   const idleOverlay = document.getElementById('idleOverlay');
-  // blurHold = true while a C-Safe blur timecode range is active: the wallpaper is held on screen
-  // for the whole range, so 'playing' events (after buffering / seeking) can't hide it early.
-  let blurHold = false;
   function showIdleWallpaper() { idleOverlay.classList.add('show'); video.classList.add('idle'); }
-  function hideIdleWallpaperNow() { idleOverlay.classList.remove('show'); video.classList.remove('idle'); }
-  function hideIdleWallpaper() {
-    if (blurHold) { video.classList.remove('idle'); return; }   // keep wallpaper overlay, just un-hide the video
-    hideIdleWallpaperNow();
-  }
+  function hideIdleWallpaper() { idleOverlay.classList.remove('show'); video.classList.remove('idle'); }
 
   video.addEventListener('play', () => { playPauseBtn.textContent = '⏸'; updateControlsVisibility(); });
   video.addEventListener('pause', () => { playPauseBtn.textContent = '▶'; updateControlsVisibility(); });
@@ -1609,13 +2038,21 @@
     return (d && isFinite(d) && d > 0) ? d : 0;
   }
 
+  let lastPaintPct = -1, lastAriaSec = -1;
   function paintTimeline(time) {
     const dur = timelineDuration();
     const pct = dur ? Math.min(100, Math.max(0, (time / dur) * 100)) : 0;
-    timelineElapsed.style.width = pct + '%';
-    timelineDot.style.left = pct + '%';
-    timeline.setAttribute('aria-valuenow', Math.round(pct));
-    timeline.setAttribute('aria-valuetext', formatTime(time) + (dur ? ' of ' + formatTime(dur) : ''));
+    if (Math.abs(pct - lastPaintPct) >= 0.02 || pct === 0 || pct === 100) {   // skip sub-pixel changes
+      lastPaintPct = pct;
+      timelineElapsed.style.width = pct + '%';
+      timelineDot.style.left = pct + '%';
+    }
+    const sec = Math.floor(time);
+    if (sec !== lastAriaSec) {                                                // aria text only once a second
+      lastAriaSec = sec;
+      timeline.setAttribute('aria-valuenow', Math.round(pct));
+      timeline.setAttribute('aria-valuetext', formatTime(time) + (dur ? ' of ' + formatTime(dur) : ''));
+    }
   }
 
   function timeFromPointer(e) {
@@ -1630,12 +2067,7 @@
   }
 
   // Smooth dot movement: timeupdate only fires ~4x/second, so also repaint every frame while playing.
-  function timelineLoop() {
-    if (!timelineDragging) paintTimeline(video.currentTime);
-    if (!video.paused && !video.ended) requestAnimationFrame(timelineLoop);
-  }
-  video.addEventListener('play', () => requestAnimationFrame(timelineLoop));
-  video.addEventListener('playing', () => requestAnimationFrame(timelineLoop));
+  // (the per-frame timeline repaint now lives in the single shared mainLoop at the end of the script)
   ['timeupdate', 'seeked', 'loadedmetadata', 'durationchange', 'emptied', 'pause', 'ended'].forEach(evt =>
     video.addEventListener(evt, () => { if (!timelineDragging) paintTimeline(video.currentTime || 0); })
   );
@@ -1695,77 +2127,32 @@
   paintTimeline(0);
 
   // From the transport buttons, ArrowUp jumps focus to the seekbar (it sits right above them).
-  ['rewindBtn', 'playPauseBtn', 'forwardBtn'].forEach(id => {
+  ['rewindBtn', 'playPauseBtn', 'forwardBtn', 'stopBtn'].forEach(id => {
     document.getElementById(id).addEventListener('keydown', (e) => {
       if (e.key === 'ArrowUp') { timeline.focus(); e.preventDefault(); }
     });
   });
 
-
-  // ---- C-Safe: wallpaper driven by per-video start/end timecodes (videos[i].blurTimecodes) ----
-  // Wallpaper shows inside a [start, end) range at that range's opacity; no blur effect is used.
-  (function () {
-    const cSafeSwitch = document.getElementById('cSafeSwitch');
-    let cSafe = true;    // ON by default: blur panel follows the blur timecodes
-    cSafeSwitch.addEventListener('click', () => {
-      cSafe = !cSafe;
-      cSafeSwitch.classList.toggle('on', cSafe);
-      apply();
-    });
-    const toSec = (t) => String(t).trim().split(':').reduce((a, n) => a * 60 + parseFloat(n), 0);
-    let cache = { idx: -2, list: null };
-    function ranges() {
-      if (cache.idx !== currentIndex) {
-        const v = currentIndex >= 0 ? videos[currentIndex] : null;
-        cache = {
-          idx: currentIndex,
-          list: v && Array.isArray(v.blurTimecodes)
-            ? v.blurTimecodes.map(e => ({
-                s: toSec(e.start),
-                e: (e.end === undefined || e.end === null || e.end === '') ? Infinity : toSec(e.end),
-                o: (e.opacity === undefined ? 1 : e.opacity)
-              }))
-            : null
-        };
-      }
-      return cache.list;
-    }
-    // Wallpaper follows the timecodes: shown at a range's start, hidden after its end.
-    let lastActive = false;
-    // The wallpaper's opacity is the range's "opacity" value (same number that drives the blur):
-    // 1 = wallpaper fully covers the video, lower = video (blurred) shows through it.
-    function syncWallpaper(active, o) {
-      if (active) {
-        idleOverlay.style.opacity = o;            // inline value overrides the default .show opacity
-        if (!lastActive) {
-          idleOverlay.classList.add('show');
-          video.classList.remove('idle');         // keep the video visible underneath the wallpaper
-        }
-      }
-      if (active === lastActive) return;
-      lastActive = active;
-      blurHold = active;
-      if (!active) {
-        idleOverlay.style.opacity = '';           // back to the stylesheet default
-        if (!video.ended && video.readyState >= 2) hideIdleWallpaperNow();
-      }
-    }
-    function apply() {
-      const l = ranges();
-      if (!cSafe || !l) { syncWallpaper(false, 0); return; }
-      const t = video.currentTime;
-      let o = 0, active = false;
-      for (const r of l) { if (t >= r.s && t < r.e) { o = r.o; active = true; break; } }
-      syncWallpaper(active, o);
-    }
-    ['timeupdate', 'seeked', 'seeking', 'loadedmetadata', 'emptied', 'play'].forEach(evt => video.addEventListener(evt, apply));
-  })();
-
-  toggleBtn.addEventListener('click', () => {
-    const isHidden = thumbsCol.classList.toggle('hidden');
+  // Show / hide the floating playlist. Shared by the ⇄ button, the ⏹ Stop button and
+  // title selection, so they all stay in sync and can be mixed freely.
+  function setPlaylistHidden(isHidden) {
+    thumbsCol.classList.toggle('hidden', isHidden);
     toggleBtn.classList.toggle('panel-hidden', isHidden);
     toggleBtn.classList.toggle('selected', !isHidden);
-    toggleBtn.textContent = isHidden ? '⇄' : '⇄';
+    if (!isHidden) pumpThumbs();
+  }
+
+  // ⇄ button: manual show/hide (unchanged behaviour)
+  toggleBtn.addEventListener('click', () => {
+    setPlaylistHidden(!thumbsCol.classList.contains('hidden'));
+  });
+
+  // ⏹ Stop: stop playback (back to the start) and expand the playlist so another title can be picked
+  stopBtn.addEventListener('click', () => {
+    video.pause();
+    try { video.currentTime = 0; } catch (e) {}
+    showIdleWallpaper();
+    setPlaylistHidden(false);
   });
 
   // ---- Episode picker: a "series" card stacks all episodes of a show behind one
@@ -1788,99 +2175,141 @@
       const item = document.createElement('div');
       item.className = 'episode-item' + (i === currentIndex ? ' active' : '');
       item.innerHTML = `
-        <img src="${v.thumb}" alt="" loading="lazy" decoding="async">
+        <img data-src="${escapeHTML(v.thumb || '')}" decoding="async" alt="${escapeHTML(v.title)}">
         <div class="episode-info">
           <span class="episode-num">Episode ${v.episode || (pos + 1)}</span>
-          <span class="episode-name">${v.episodeTitle || v.title}</span>
+          <span class="episode-name">${escapeHTML(v.episodeTitle || v.title)}</span>
         </div>
       `;
       item.addEventListener('click', () => {
         playByIndex(i);
         closeEpisodePanel();
+        setPlaylistHidden(true);   // title chosen: play it and tuck the playlist away
       });
       episodeList.appendChild(item);
     });
+    episodePanel.querySelectorAll('img[data-src]').forEach(img => { img.src = img.dataset.src; img.removeAttribute('data-src'); });
     episodePanel.classList.add('open');
   }
 
   // Build the playlist. Videos sharing the same `series` field are collapsed
   // into a single stacked thumbnail (badged with the episode count); every
   // other video keeps its own individual thumbnail, same as before.
-  let renderItems = []; // { el, indices: [videoIndex, ...] } — used by search filtering
-
-  // Thumbnails are loaded lazily: an <img> only gets its real src when its card is close to the
-  // visible area of the playlist. Loading+decoding 400+ remote images up-front was what made
-  // scrolling/navigation crawl on Android.
-  const imgObserver = ('IntersectionObserver' in window)
-    ? new IntersectionObserver((entries) => {
-        entries.forEach(en => {
-          if (!en.isIntersecting) return;
-          const img = en.target;
-          imgObserver.unobserve(img);
-          if (img.dataset.src) { img.src = img.dataset.src; img.removeAttribute('data-src'); }
-        });
-      }, { root: thumbsEl, rootMargin: '400px 0px' })
-    : null;
-  function lazyImg(img) {
-    if (imgObserver) imgObserver.observe(img);
-    else { img.src = img.dataset.src; }
+  // ---- Thumbnail loader: an <img> only gets its real src when its card scrolls near the
+  // visible part of the playlist AND the playlist is open. Max 4 downloads at once so poster
+  // traffic never starves the video stream (works on old WebViews; no native-lazy needed). ----
+  // ---- Thumbnail loading (tuned for smooth scrolling) ----
+  // 1. Posters come from many hosts and are often huge (1000px+). Each one is decoded in full even
+  //    though a card is ~100px wide, which is what made scrolling lag. With THUMB_RESIZER on, a
+  //    free image resizer (wsrv.nl) serves a small WebP instead; if it fails, the original URL is used.
+  // 2. Only images that are on screen are loaded; ones you scrolled past before they started
+  //    are dropped from the queue, and the newest (what you are looking at) loads first.
+  // 3. A slow/dead host can no longer block a download slot for more than a few seconds.
+  const THUMB_RESIZER = true;     // set to false to always load the original poster URLs
+  const THUMB_MAX_PARALLEL = 8;
+  const THUMB_TIMEOUT_MS = 6000;
+  function thumbUrl(u) {
+    return (THUMB_RESIZER && /^https?:\/\//i.test(u))
+      ? 'https://wsrv.nl/?url=' + encodeURIComponent(u) + '&w=200&h=112&fit=cover&output=webp&q=70'
+      : u;
   }
-
-  // Group episodes by series in one pass (was O(n²)).
-  const seriesMap = new Map();
-  videos.forEach((v, i) => {
-    if (!v.series) return;
-    if (!seriesMap.has(v.series)) seriesMap.set(v.series, []);
-    seriesMap.get(v.series).push(i);
-  });
-  // false = every title is its own playlist card (selected/highlighted individually);
-  // true  = episodes of a series are collapsed into one stacked "Series" card.
-  const GROUP_SERIES = false;
+  const thumbQueue = [];
+  let thumbActive = 0;
+  function pumpThumbs() {
+    while (thumbActive < THUMB_MAX_PARALLEL && thumbQueue.length) {
+      const img = thumbQueue.pop();           // newest first = what is on screen now
+      img._queued = false;
+      const orig = img.dataset.src;
+      if (!orig) continue;
+      img.removeAttribute('data-src');
+      let finished = false, triedOrig = false, timer = 0;
+      const done = () => {
+        if (finished) return;
+        finished = true;
+        clearTimeout(timer);
+        img.removeEventListener('load', done);
+        img.removeEventListener('error', onErr);
+        thumbActive--;
+        pumpThumbs();
+      };
+      const onErr = () => {
+        const resized = thumbUrl(orig) !== orig;
+        if (resized && !triedOrig) { triedOrig = true; img.src = orig; return; }   // resizer failed: use original
+        done();
+      };
+      img.addEventListener('load', done);
+      img.addEventListener('error', onErr);
+      timer = setTimeout(done, THUMB_TIMEOUT_MS);
+      thumbActive++;
+      img.src = thumbUrl(orig);
+    }
+  }
+  const thumbIO = ('IntersectionObserver' in window) ? new IntersectionObserver((entries) => {
+    entries.forEach(en => {
+      const img = en.target;
+      if (!img.dataset.src) { thumbIO.unobserve(img); return; }   // already started loading
+      if (en.isIntersecting) {
+        if (!img._queued) { img._queued = true; thumbQueue.push(img); }
+      } else if (img._queued) {                                     // scrolled away before it started
+        img._queued = false;
+        const k = thumbQueue.indexOf(img);
+        if (k >= 0) thumbQueue.splice(k, 1);
+      }
+    });
+    if (!thumbsCol.classList.contains('hidden')) pumpThumbs();
+  }, { root: thumbsEl, rootMargin: '120px 0px' }) : null;
+  function observeThumbs(scope) {
+    scope.querySelectorAll('img[data-src]').forEach(img => {
+      if (thumbIO && scope !== document) thumbIO.observe(img);
+      else { img.src = img.dataset.src; img.removeAttribute('data-src'); }
+    });
+  }
+  let renderItems = []; // { el, indices: [videoIndex, ...] } — used by search filtering
   const seenSeries = new Set();
-  const frag = document.createDocumentFragment();
 
   videos.forEach((v, i) => {
-    const div = document.createElement('div');
-    if (v.series && GROUP_SERIES) {
-      if (seenSeries.has(v.series)) return;
+    if (v.series) {
+      if (seenSeries.has(v.series)) return; // already rendered as part of its group card
       seenSeries.add(v.series);
-      const indices = seriesMap.get(v.series);
+      const indices = [];
+      videos.forEach((vv, ii) => { if (vv.series === v.series) indices.push(ii); });
+
+      const div = document.createElement('div');
       div.className = 'thumb series-thumb';
-      div.dataset.series = v.series;
       div.innerHTML = `
-        <img data-src="${v.thumb}" alt="" decoding="async" width="64" height="38">
+        <img data-src="${escapeHTML(v.thumb || '')}" decoding="async" alt="${escapeHTML(v.series)}">
         <div class="play-icon">▶</div>
         <div class="label">
-          <span class="series-name">${v.series}</span>
+          <span class="series-name">${escapeHTML(v.series)}</span>
           <span class="series-count">${indices.length} Episodes</span>
         </div>
         <div class="stack-icon">▤ Series</div>
       `;
+      div.addEventListener('click', () => {
+        openEpisodePanel(v.series, indices);
+      });
+      thumbsEl.appendChild(div);
       indices.forEach(idx => { thumbEls[idx] = div; });
       renderItems.push({ el: div, indices, category: 'Series' });
     } else {
+      const div = document.createElement('div');
       div.className = 'thumb';
-      div.dataset.vi = i;
       div.innerHTML = `
-        <img data-src="${v.thumb}" alt="" decoding="async" width="64" height="38">
+        <img data-src="${escapeHTML(v.thumb || '')}" decoding="async" alt="${escapeHTML(v.title)}">
         <div class="play-icon">▶</div>
-        <div class="label">${v.title}</div>
+        <div class="label">${escapeHTML(v.title)}</div>
       `;
+      div.addEventListener('click', () => {
+        playByIndex(i);
+        setPlaylistHidden(true);   // title chosen: play it and tuck the playlist away
+      });
+      thumbsEl.appendChild(div);
       thumbEls[i] = div;
-      renderItems.push({ el: div, indices: [i], category: v.category || (v.series ? 'Series' : null) });
+      renderItems.push({ el: div, indices: [i], category: v.category || null });  // category: "Shorts" or ["Shorts", "Family"]
     }
-    frag.appendChild(div);
   });
-  thumbsEl.appendChild(frag);
-  thumbsEl.querySelectorAll('img[data-src]').forEach(lazyImg);
 
-  // One delegated click handler instead of 400+ individual listeners.
-  thumbsEl.addEventListener('click', (e) => {
-    const card = e.target.closest('.thumb');
-    if (!card) return;
-    if (card.dataset.series) openEpisodePanel(card.dataset.series, seriesMap.get(card.dataset.series));
-    else playByIndex(parseInt(card.dataset.vi, 10));
-  });
+  observeThumbs(thumbsEl);
 
   // Total titles = first-level playlist cards only (a series counts as 1, its episodes are not added)
   document.getElementById('totalTitles').textContent = renderItems.length;
@@ -1941,11 +2370,7 @@
     else openSearch();
   });
 
-  let searchTimer = null;
-  titleSearch.addEventListener('input', () => {
-    clearTimeout(searchTimer);
-    searchTimer = setTimeout(filterThumbs, 150);
-  });
+  titleSearch.addEventListener('input', filterThumbs);
 
   titleSearch.addEventListener('keydown', (e) => {
     if (e.key === 'Enter') {
@@ -1955,6 +2380,7 @@
           openEpisodePanel(videos[match.indices[0]].series, match.indices);
         } else {
           playByIndex(match.indices[0]);
+          setPlaylistHidden(true);
         }
       }
     } else if (e.key === 'Escape') {
@@ -1968,39 +2394,29 @@
     titleSearch.focus();
   });
 
-  // ---- X-Ray: short movie info pulled live from Wikipedia's public REST API ----
-  // Wikipedia summaries are released under CC BY-SA and are explicitly meant for
-  // this kind of "info card" reuse; we always show a link back to the full
-  // article for attribution rather than displaying more than a short extract.
-  const xrayBtn = document.getElementById('infoBtn');
-  const xrayPanel = document.getElementById('xrayPanel');
-  const xrayBody = document.getElementById('xrayBody');
-  const xrayCloseBtn = document.getElementById('closeInfo');
-  const xrayCache = {}; // videoIndex -> { title, extract, thumb, pageUrl } | 'unavailable'
+  // ---- X-Ray: movie info from Wikipedia (+ IMDb data via OMDb) + technical media info ----
+  // * Wikipedia: summary, poster and the "Plot" section (public API, CORS enabled, CC BY-SA).
+  // * IMDb: IMDb has no free public API and blocks browser requests, so IMDb data (plot, rating,
+  //   genre, director, cast, runtime) comes through OMDb (omdbapi.com), which serves IMDb data.
+  //   Put your free key below. Without a key the plot is taken from Wikipedia's "Plot" section.
+  //   Optional per-title fields in the playlist JS:  wiki: "Exact Article Title",  imdb: "tt0060153"
+  const OMDB_API_KEY = '';   // <-- free key: https://www.omdbapi.com/apikey.aspx
+  let xrayShowPlot = false;   // plot is hidden by default; the Plot switch in the panel turns it on
+  const xrayCache = {}; // videoIndex -> { wiki, imdb, plot } | 'unavailable'
   let xrayToken = 0;
 
-  function cleanTitleForSearch(title) {
-    return title
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+  function parseTitle(title) {
+    const ym = String(title).match(/\((\d{4})\)/);
+    const name = String(title)
+      .replace(/\(\d{4}\)/g, '')
       .replace(/-Short\.?/gi, '')
       .replace(/-Doc\.?/gi, '')
       .replace(/^Making[- ]/i, '')
       .replace(/\s+/g, ' ')
       .trim();
-  }
-
-  async function fetchWikipediaInfo(v) {
-    // An explicit `wiki` field (exact article title) always wins and skips the search step.
-    if (v.wiki) {
-      return fetchWikipediaSummary(v.wiki);
-    }
-    const query = cleanTitleForSearch(v.title);
-    const searchUrl = `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=${encodeURIComponent(query + ' film')}&format=json&origin=*`;
-    const res = await fetchWithTimeout(searchUrl, 8000);
-    if (!res.ok) throw new Error('search HTTP ' + res.status);
-    const data = await res.json();
-    const hit = data && data.query && data.query.search && data.query.search[0];
-    if (!hit) throw new Error('no search results');
-    return fetchWikipediaSummary(hit.title);
+    return { name, year: ym ? ym[1] : '' };
   }
 
   async function fetchWikipediaSummary(pageTitle) {
@@ -2008,9 +2424,10 @@
     const res = await fetchWithTimeout(url, 8000);
     if (!res.ok) throw new Error('summary HTTP ' + res.status);
     const data = await res.json();
-    if (!data.extract) throw new Error('no extract');
+    if (!data.extract || data.type === 'disambiguation') throw new Error('no usable extract');
     return {
       title: data.title || pageTitle,
+      description: data.description || '',
       extract: data.extract,
       thumb: (data.thumbnail && data.thumbnail.source) || (data.originalimage && data.originalimage.source) || null,
       pageUrl: (data.content_urls && data.content_urls.desktop && data.content_urls.desktop.page)
@@ -2018,48 +2435,151 @@
     };
   }
 
-  function renderXray(state) {
+  async function fetchWikipediaInfo(v) {
+    if (v.wiki) return fetchWikipediaSummary(v.wiki);   // exact article title wins
+    const { name, year } = parseTitle(v.title);
+    const q = `${name} ${year} film`.replace(/\s+/g, ' ').trim();
+    const searchUrl = `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=${encodeURIComponent(q)}&srlimit=5&format=json&origin=*`;
+    const res = await fetchWithTimeout(searchUrl, 8000);
+    if (!res.ok) throw new Error('search HTTP ' + res.status);
+    const data = await res.json();
+    const hits = (data && data.query && data.query.search) || [];
+    if (!hits.length) throw new Error('no search results');
+    let fallback = null;
+    for (const hit of hits.slice(0, 3)) {
+      try {
+        const info = await fetchWikipediaSummary(hit.title);
+        if (/film|movie|series|documentary|animated|short/i.test(info.description + ' ' + info.extract.slice(0, 300))) return info;
+        if (!fallback) fallback = info;
+      } catch (e) { /* try next hit */ }
+    }
+    if (fallback) return fallback;
+    throw new Error('no usable page');
+  }
+
+  // "Plot" / "Synopsis" section of the article as plain text
+  async function fetchWikipediaPlot(pageTitle) {
+    const url = `https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&exsectionformat=wiki&redirects=1&titles=${encodeURIComponent(pageTitle)}&format=json&origin=*`;
+    const res = await fetchWithTimeout(url, 10000);
+    if (!res.ok) throw new Error('plot HTTP ' + res.status);
+    const data = await res.json();
+    const pages = (data && data.query && data.query.pages) || {};
+    const page = pages[Object.keys(pages)[0]];
+    const text = page && page.extract || '';
+    const m = text.match(/\n==+\s*(?:Plot|Synopsis|Premise|Summary|Story)[^=\n]*==+\s*\n([\s\S]*?)(?=\n==[^=]|$)/i);
+    if (!m) return '';
+    let plot = m[1].replace(/\n==+[^=\n]+==+\s*\n/g, '\n').trim();
+    if (plot.length > 2200) plot = plot.slice(0, 2200).replace(/\s+\S*$/, '') + '…';
+    return plot;
+  }
+
+  async function fetchImdbInfo(v) {
+    if (!OMDB_API_KEY) return null;
+    const { name, year } = parseTitle(v.title);
+    const q = v.imdb
+      ? `i=${encodeURIComponent(v.imdb)}`
+      : `t=${encodeURIComponent(name)}${year ? '&y=' + year : ''}`;
+    const res = await fetchWithTimeout(`https://www.omdbapi.com/?${q}&plot=full&apikey=${encodeURIComponent(OMDB_API_KEY)}`, 8000);
+    if (!res.ok) throw new Error('OMDb HTTP ' + res.status);
+    const d = await res.json();
+    if (d.Response === 'False') throw new Error(d.Error || 'not found on IMDb');
+    const ok = x => x && x !== 'N/A' ? x : '';
+    return {
+      imdbID: d.imdbID, plot: ok(d.Plot), rating: ok(d.imdbRating), votes: ok(d.imdbVotes),
+      genre: ok(d.Genre), director: ok(d.Director), actors: ok(d.Actors), runtime: ok(d.Runtime),
+      rated: ok(d.Rated), year: ok(d.Year), poster: ok(d.Poster)
+    };
+  }
+
+  xrayBody.classList.toggle('show-plot', xrayShowPlot);
+  xrayBody.addEventListener('click', (e) => {
+    const sw = e.target.closest('#plotSwitch');
+    if (!sw) return;
+    xrayShowPlot = !xrayShowPlot;
+    sw.classList.toggle('on', xrayShowPlot);
+    sw.setAttribute('aria-checked', xrayShowPlot);
+    xrayBody.classList.toggle('show-plot', xrayShowPlot);
+  });
+
+  function renderXray(state, v) {
+    // The "Technical" slot is always present so media info shows in every state.
+    const techSlot = '<div class="xray-tech" id="xrayTech"></div>';
     if (state === 'loading') {
-      xrayBody.innerHTML = '<div class="xray-status">Looking this up on Wikipedia…</div>';
+      xrayBody.innerHTML = `<div class="xray-content"><div class="xray-status">Looking this up on Wikipedia${OMDB_API_KEY ? ' / IMDb' : ''}…</div>${techSlot}</div>`;
+      renderMediaInfo();
       return;
     }
     if (state === 'unavailable' || !state) {
-      xrayBody.innerHTML = '<div class="xray-status">No Wikipedia info found for this title.</div>';
+      xrayBody.innerHTML = `<div class="xray-content"><div class="xray-title">${esc(v ? v.title : '')}</div><div class="xray-status">No Wikipedia / IMDb info found for this title.</div>${techSlot}</div>`;
+      renderMediaInfo();
       return;
     }
-    const thumbHtml = state.thumb
-      ? `<div class="xray-thumb"><img src="${state.thumb}" alt="${state.title}"></div>`
-      : '';
+    const { wiki, imdb, plot } = state;
+    const title = (wiki && wiki.title) || (v && v.title) || '';
+    const poster = (wiki && wiki.thumb) || (imdb && imdb.poster) || (v && v.thumb) || '';
+    const thumbHtml = poster ? `<div class="xray-thumb"><img src="${esc(poster)}" alt="${esc(title)}" referrerpolicy="no-referrer"></div>` : '';
+
+    const facts = [];
+    if (imdb) {
+      const meta = [imdb.year, imdb.rated, imdb.runtime].filter(Boolean).join(' · ');
+      if (imdb.rating) facts.push(`<div><b>IMDb:</b> ⭐ ${esc(imdb.rating)}/10${imdb.votes ? ' (' + esc(imdb.votes) + ' votes)' : ''}</div>`);
+      if (meta) facts.push(`<div><b>Info:</b> ${esc(meta)}</div>`);
+      if (imdb.genre) facts.push(`<div><b>Genre:</b> ${esc(imdb.genre)}</div>`);
+      if (imdb.director) facts.push(`<div><b>Director:</b> ${esc(imdb.director)}</div>`);
+      if (imdb.actors) facts.push(`<div><b>Cast:</b> ${esc(imdb.actors)}</div>`);
+    }
+    const factsHtml = facts.length ? `<div class="xray-tech">${facts.join('')}</div>` : '';
+
+    const plotText = (imdb && imdb.plot) || plot || '';
+    const plotSrc = (imdb && imdb.plot) ? 'IMDb' : 'Wikipedia';
+    const plotHtml = plotText ? `<div class="xray-tech xray-plot"><div class="tech-h">Plot</div><div class="xray-extract">${esc(plotText)}</div></div>` : '';
+
+    const links = [];
+    if (wiki) links.push(`Summary from <a href="${esc(wiki.pageUrl)}" target="_blank" rel="noopener">Wikipedia</a> · CC BY-SA`);
+    if (imdb && imdb.imdbID) links.push(`<a href="https://www.imdb.com/title/${esc(imdb.imdbID)}/" target="_blank" rel="noopener">IMDb</a>${plotText && plotSrc === 'IMDb' ? ' (plot)' : ''}`);
+    else if (plotText && plotSrc === 'Wikipedia' && wiki) links.push('Plot from Wikipedia');
+
     xrayBody.innerHTML = `
       ${thumbHtml}
       <div class="xray-content">
-        <div class="xray-title">${state.title}</div>
-        <div class="xray-extract">${state.extract}</div>
-        <div class="xray-attribution">Summary from <a href="${state.pageUrl}" target="_blank" rel="noopener">Wikipedia</a> · CC BY-SA</div>
+        <div class="xray-title">${esc(title)}</div>
+        ${plotText ? `<div class="xray-plot-toggle"><span>Plot</span><span class="autorun-switch${xrayShowPlot ? ' on' : ''}" id="plotSwitch" role="switch" aria-checked="${xrayShowPlot}" title="Show / hide the plot"><span class="knob"></span></span></div>` : ''}
+        ${wiki && wiki.description ? `<div class="xray-attribution" style="margin:0 0 6px">${esc(wiki.description)}</div>` : ''}
+        ${wiki ? `<div class="xray-extract">${esc(wiki.extract)}</div>` : ''}
+        ${factsHtml}
+        ${plotHtml}
+        <div class="xray-attribution">${links.join(' · ')}</div>
+        ${techSlot}
       </div>
     `;
+    renderMediaInfo();
   }
 
   async function loadXrayInfo() {
     const idx = currentIndex;
     if (idx < 0) return;
+    const v = videos[idx];
     if (xrayCache[idx]) {
-      renderXray(xrayCache[idx] === 'unavailable' ? null : xrayCache[idx]);
+      renderXray(xrayCache[idx] === 'unavailable' ? null : xrayCache[idx], v);
       return;
     }
     const token = ++xrayToken;
-    renderXray('loading');
-    try {
-      const info = await fetchWikipediaInfo(videos[idx]);
-      if (token !== xrayToken) return; // a different video was selected meanwhile
-      xrayCache[idx] = info;
-      renderXray(info);
-    } catch (err) {
-      console.warn('X-Ray lookup failed:', err);
+    renderXray('loading', v);
+    const [wR, iR] = await Promise.allSettled([fetchWikipediaInfo(v), fetchImdbInfo(v)]);
+    if (token !== xrayToken) return; // a different video was selected meanwhile
+    const wiki = wR.status === 'fulfilled' ? wR.value : null;
+    const imdb = iR.status === 'fulfilled' ? iR.value : null;
+    if (wR.status === 'rejected') console.warn('Wikipedia lookup failed:', wR.reason);
+    if (iR.status === 'rejected') console.warn('IMDb (OMDb) lookup failed:', iR.reason);
+    if (!wiki && !imdb) { xrayCache[idx] = 'unavailable'; renderXray(null, v); return; }
+    // Wikipedia "Plot" section is the fallback when IMDb has no plot
+    let plot = '';
+    if (wiki && !(imdb && imdb.plot)) {
+      try { plot = await fetchWikipediaPlot(wiki.title); } catch (e) { console.warn('Plot lookup failed:', e); }
       if (token !== xrayToken) return;
-      xrayCache[idx] = 'unavailable';
-      renderXray(null);
     }
+    xrayCache[idx] = { wiki, imdb, plot };
+    renderXray(xrayCache[idx], v);
   }
 
   function openXrayPanel() {
@@ -2078,6 +2598,173 @@
     else openXrayPanel();
   });
   xrayCloseBtn.addEventListener('click', closeXrayPanel);
+
+  // =====================================================================
+  // C-Safe glitch overlay
+  // While the main video is inside any {start,end,opacity} range of the current
+  // title's `blurTimecodes`, the glitch image sequence is overlaid at that opacity.
+  // The C-Safe switch turns the whole feature on/off.
+  // =====================================================================
+  // Image-sequence based glitch (works in APK/WebView where overlay <video> fails)
+  const GLITCH_DIR = 'data/imageSequence/';
+  const GLITCH_PREFIX = 'vid2';          // files: vid2.mp40001.jpg ... vid2.mp40106.jpg
+  const GLITCH_FIRST = 1;
+  const GLITCH_LAST = 106;
+  const GLITCH_PAD = 4;
+  const GLITCH_FPS = 6;                     // <-- playback speed of the glitch loop
+  const glitchVideo = document.getElementById('glitchVideo');   // <canvas>
+  const glitchCtx = glitchVideo.getContext('2d');
+  const glitchFrames = [];
+  let glitchPlaying = false;
+  let glitchTimer = null;
+  let glitchFrameIdx = 0;
+  let glitchLastTick = 0;
+  const csafeSwitch = document.getElementById('csafeSwitch');
+  let csafeEnabled = true;
+  let glitchLoaded = false;
+
+  // "5:45", "105:34", "1:02:03" or plain seconds -> seconds
+  function parseTimecode(t) {
+    if (typeof t === 'number') return t;
+    if (typeof t !== 'string') return NaN;
+    const parts = t.trim().split(':').map(Number);
+    if (parts.some(isNaN)) return NaN;
+    return parts.reduce((acc, n) => acc * 60 + n, 0);
+  }
+
+  // Returns the opacity (0..1) for the current playhead, or null if outside every range.
+  const parsedRangeCache = new WeakMap();
+  function getParsedRanges(ranges) {
+    let p = parsedRangeCache.get(ranges);
+    if (!p) {
+      p = [];
+      for (const r of ranges) {
+        const start = parseTimecode(r.start);
+        if (isNaN(start)) continue;
+        const end = (r.end === undefined || r.end === null || r.end === '') ? Infinity : parseTimecode(r.end);
+        const o = (r.opacity === undefined) ? 1 : Number(r.opacity);
+        p.push({ start, end, op: Math.min(1, Math.max(0, isNaN(o) ? 1 : o)) });
+      }
+      parsedRangeCache.set(ranges, p);
+    }
+    return p;
+  }
+  function activeGlitchOpacity() {
+    if (currentIndex < 0) return null;
+    const ranges = videos[currentIndex] && videos[currentIndex].blurTimecodes;
+    if (!ranges || !ranges.length) return null;
+    const t = video.currentTime;
+    for (const r of getParsedRanges(ranges)) {
+      if (t >= r.start && t < r.end) return r.op;
+    }
+    return null;
+  }
+  let lastGlitchOp = -1;
+  function setGlitchOpacity(o) {
+    if (o !== lastGlitchOp) {
+      lastGlitchOp = o;
+      glitchVideo.style.visibility = o > 0 ? 'visible' : 'hidden';   // hidden = no GPU layer
+      glitchVideo.style.opacity = o;
+    }
+  }
+
+  function ensureGlitchLoaded() {
+    if (glitchLoaded) return;
+    glitchLoaded = true;
+    // Load in small batches so 100+ JPEGs don't hit the network/decoder all at once on a phone.
+    let n = GLITCH_FIRST;
+    (function loadBatch() {
+      for (let k = 0; k < 8 && n <= GLITCH_LAST; k++, n++) {
+        const img = new Image();
+        img.decoding = 'async';
+        img.src = GLITCH_DIR + GLITCH_PREFIX + String(n).padStart(GLITCH_PAD, '0') + '.jpg';
+        glitchFrames.push(img);
+      }
+      if (n <= GLITCH_LAST) setTimeout(loadBatch, 120);
+    })();
+  }
+
+  // Draw a frame onto the canvas with object-fit: cover behaviour
+  function drawGlitchFrame(img) {
+    if (!img || !img.complete || !img.naturalWidth) return;
+    const cw = glitchVideo.clientWidth, ch = glitchVideo.clientHeight;
+    if (!cw || !ch) return;
+    // Render at reduced resolution (max 640px wide); CSS stretches the canvas to full size.
+    const k = Math.min(1, 640 / cw);
+    const rw = Math.max(1, Math.round(cw * k)), rh = Math.max(1, Math.round(ch * k));
+    if (glitchVideo.width !== rw || glitchVideo.height !== rh) {
+      glitchVideo.width = rw;
+      glitchVideo.height = rh;
+    }
+    const iw = img.naturalWidth, ih = img.naturalHeight;
+    const scale = Math.max(rw / iw, rh / ih);
+    const dw = iw * scale, dh = ih * scale;
+    glitchCtx.drawImage(img, (rw - dw) / 2, (rh - dh) / 2, dw, dh);
+  }
+
+  function glitchTick(ts) {
+    if (!glitchPlaying) return;
+    if (ts - glitchLastTick >= 1000 / GLITCH_FPS) {
+      glitchLastTick = ts;
+      // find next loaded frame (skip ones still downloading)
+      for (let i = 0; i < glitchFrames.length; i++) {
+        glitchFrameIdx = (glitchFrameIdx + 1) % glitchFrames.length;
+        const img = glitchFrames[glitchFrameIdx];
+        if (img.complete && img.naturalWidth) { drawGlitchFrame(img); break; }
+      }
+    }
+    glitchTimer = requestAnimationFrame(glitchTick);
+  }
+
+  function startGlitchAnim() {
+    if (glitchPlaying) return;
+    glitchPlaying = true;
+    glitchTimer = requestAnimationFrame(glitchTick);
+  }
+
+  function stopGlitchAnim() {
+    if (!glitchPlaying && !glitchTimer) return;
+    glitchPlaying = false;
+    if (glitchTimer) cancelAnimationFrame(glitchTimer);
+    glitchTimer = null;
+  }
+
+  function updateGlitch() {
+    const op = csafeEnabled ? activeGlitchOpacity() : null;
+    if (op === null) {
+      setGlitchOpacity(0);
+      stopGlitchAnim();
+      return;
+    }
+    ensureGlitchLoaded();
+    setGlitchOpacity(op);
+    if (video.paused || video.ended) {
+      stopGlitchAnim();
+    } else {
+      startGlitchAnim();
+    }
+  }
+
+  // ONE shared per-frame loop (timeline + C-Safe check). Guarded so play/playing/seek/buffer
+  // events can never start a second copy (the old code stacked a new loop on every event).
+  let mainRaf = 0;
+  function mainLoop() {
+    if (!timelineDragging) paintTimeline(video.currentTime);
+    updateGlitch();
+    mainRaf = (!video.paused && !video.ended) ? requestAnimationFrame(mainLoop) : 0;
+  }
+  function startMainLoop() { if (!mainRaf) mainRaf = requestAnimationFrame(mainLoop); }
+
+  ['timeupdate', 'seeked', 'seeking', 'loadedmetadata', 'emptied', 'pause', 'ended']
+    .forEach(evt => video.addEventListener(evt, updateGlitch));
+  video.addEventListener('play', startMainLoop);
+  video.addEventListener('playing', startMainLoop);
+
+  csafeSwitch.addEventListener('click', () => {
+    csafeEnabled = !csafeEnabled;
+    csafeSwitch.classList.toggle('on', csafeEnabled);
+    updateGlitch();
+  });
 
 </script>
 
