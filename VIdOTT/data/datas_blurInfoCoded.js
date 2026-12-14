@@ -2036,7 +2036,7 @@
   {
     title: "James Bond Tomorrow Never Dies (1997)",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
-    src: "https://archive.org/details/noah.-2014.720p.-blu-ray.x-264.-yify/James.Bond.Tomorrow.Never.Dies.1997.720p.BRrip.x264.YIFY.mp4",
+    src: "https://archive.org/download/noah.-2014.720p.-blu-ray.x-264.-yify/James.Bond.Tomorrow.Never.Dies.1997.720p.BRrip.x264.YIFY.mp4",
     thumb: "https://www.vintagemovieposters.co.uk/wp-content/uploads/2015/07/tomorrowneverdies1-482x359.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category: ["Action","007"],
@@ -3034,7 +3034,7 @@
     {
       title: "Spaceballs 1987",
       AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
-      src: "https://archive.org/details/dogma.-1999.1080p.-br-rip.x-264.-bokutox.-yify_202204/Spaceballs+(1987).mp4",
+      src: "https://archive.org/download/dogma.-1999.1080p.-br-rip.x-264.-bokutox.-yify_202204/Spaceballs+(1987).mp4",
       thumb: "https://ccapp.osu.edu/sites/default/files/styles/news_and_events_image/public/2022-11/event_spaceballs_0.jpg?h=d1cb525d&itok=6elScADy",
       subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt", 
       category: "Comedy"
@@ -4012,7 +4012,7 @@
   {
     title: "The Black Hole 1979 (1979)",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
-    src: "https://archive.org/details/doctor-dolittle-1967/The Black Hole 1979.mp4",
+    src: "https://archive.org/download/doctor-dolittle-1967/The%20Black%20Hole%201979.mp4",
     thumb: "http://manapop.com/wp-content/uploads/2017/11/The-Black-Hole.png",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category: "Action",
@@ -4061,7 +4061,7 @@
   {
     title: "Freddy vs Jasson",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
-    src: "https://archive.org/details/brockie/Freddy Vs Jason (2003) %5B1080p%5D/fvj.mp4",
+    src: "https://archive.org/download/brockie/Freddy%20Vs%20Jason%20(2003)%20%5B1080p%5D/fvj.mp4",
     thumb: "https://mir-s3-cdn-cf.behance.net/project_modules/1400/14fb3049979853.58c3b800e3100.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category: "Action",
@@ -4093,7 +4093,7 @@
   {
     title: "He Knows My Name (2015) (2015)",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
-    src: "https://archive.org/details/national-treasure-book-of-secrets-2007-720p/He Knows My Name (2015).mp4",
+    src: "https://archive.org/download/national-treasure-book-of-secrets-2007-720p/He%20Knows%20My%20Name%20(2015).mp4",
     thumb: "https://www.filmvandaag.nl/api/og-image/movie/132627-he-knows-my-name.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category: "Action",
@@ -4101,7 +4101,7 @@
   {
     title: "Saving Mr Banks(2013)",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
-    src: "https://archive.org/details/national-treasure-book-of-secrets-2007-720p/Saving Mr. Banks 2013.mp4",
+    src: "https://archive.org/download/national-treasure-book-of-secrets-2007-720p/Saving%20Mr.%20Banks%202013.mp4",
     thumb: "https://gfx.videobuster.de/archive/v/cdvhSLeDikQfjsrBp2Lrf4wcz0lMkawqSUyRqglMkZpbWGZJTJGanBlZyUyRmRiNmE4ZTFh7-q70eA0YvLXN2I0Y7djYi5qcGcmcj1opjAw/saving-mr-banks-wallpaper.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category: "Action",
@@ -4164,7 +4164,8 @@
   },
   {
     title: "Vlc Record (2025)",
-    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"     src: "https://ia800703.us.archive.org/27/items/vlc-record-2025-08-13-20h52m33s-dvd____D__-/vlc-record-2025-08-13-20h52m33s-dvd____D__-.mp4",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
+    src: "https://ia800703.us.archive.org/27/items/vlc-record-2025-08-13-20h52m33s-dvd____D__-/vlc-record-2025-08-13-20h52m33s-dvd____D__-.mp4",
     thumb: "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/5298bac0-b8bf-4c80-af67-725c1272dbb0/djefrva-95ab2a10-3688-4a94-81ce-53095a55d7d5.jpg/v1/fill/w_1192,h_670,q_70,strp/2025_posters__2nd_edition__by_thekingblader995_djefrva-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTA4MCIsInBhdGgiOiJcL2ZcLzUyOThiYWMwLWI4YmYtNGM4MC1hZjY3LTcyNWMxMjcyZGJiMFwvZGplZnJ2YS05NWFiMmExMC0zNjg4LTRhOTQtODFjZS01MzA5NWE1NWQ3ZDUuanBnIiwid2lkdGgiOiI8PTE5MjAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.r1R9BW19mLrclzB-51of228e7uZaq4kLmVOvAuHCv5o",
     subtitle: "https://archive.org/download/vlc-record-2025-08-13-20h52m33s-dvd____D__-/vlc-record-2025-08-13-20h52m33s-dvd____D__-.disc.srt",
     category: "Action",
@@ -4196,7 +4197,7 @@
   {
     title: "Dinosaur (2001)",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
-    src: "https://archive.org/details/fun-and-fancy-free-1997-vhs/Dinosaur (2001 DVD).mp4",
+    src: "https://archive.org/download/fun-and-fancy-free-1997-vhs/Dinosaur%20(2001%20DVD).mp4",
     thumb: "https://c8.alamy.com/comp/2K8CKNN/film-poster-film-dinosaur-2000-director-eric-leighton-13-may-2000-warning-this-photograph-is-for-editorial-use-only-and-is-the-copyright-of-walt-disney-andor-the-photographer-assigned-by-the-film-or-production-company-and-can-only-be-reproduced-by-publications-in-conjunction-with-the-promotion-of-the-above-film-a-mandatory-credit-to-walt-disney-is-required-the-photographer-should-also-be-credited-when-known-no-commercial-use-can-be-granted-without-written-authority-from-the-film-company-2K8CKNN.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category: "Action",
@@ -4516,7 +4517,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   {
     title: "Noah (2014)",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
-    src: "https://archive.org/details/noah.-2014.720p.-blu-ray.x-264.-yify/Noah.2014.720p.BluRay.x264.YIFY.mp4",
+    src: "https://archive.org/download/noah.-2014.720p.-blu-ray.x-264.-yify/Noah.2014.720p.BluRay.x264.YIFY.mp4",
     thumb: "https://wp.thenewdaily.com.au/wp-content/uploads/2024/03/1710735167-top10-films-united-states-5-mar-4-mar-10-2024.jpeg?resize=1000,561?w=1000quality=90",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category: "Action",
@@ -4764,7 +4765,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   {
     title: "Bakrid (2019) Tamil",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
-    src: "https://archive.org/details/90-ml-2019-telugu-true-web-dl-1080p-z-flix-co_202203/07 - South Indian - 2019/Bakrid (2019) Tamil 720p_zFlix CO.mkv",
+    src: "https://archive.org/download/90-ml-2019-telugu-true-web-dl-1080p-z-flix-co_202203/07%20-%20South%20Indian%20-%202019/Bakrid%20(2019)%20Tamil%20720p_zFlix%20CO.mkv",
     thumb: "https://static.toiimg.com/thumb/msid-67901745,width-1070,height-580,imgsize-183820,resizemode-75,overlay-toi_sw,pt-32,y_pad-500/photo.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category: "Action",
@@ -4772,7 +4773,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   {
     title: "Leo (2023)",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
-    src: "https://archive.org/details/leo.-2023.720p.-webrip.x-264.-aac-yts.-mx/Leo.2023.720p.WEBRip.x264.AAC-%5BYTS.MX%5D.mp4",
+    src: "https://archive.org/download/leo.-2023.720p.-webrip.x-264.-aac-yts.-mx/Leo.2023.720p.WEBRip.x264.AAC-%5BYTS.MX%5D.mp4",
     thumb: "http://www.impawards.com/2023/posters/leo_ver2_xlg.jpg",
     subtitle: "https://archive.org/download/vlc-record-2025-08-13-20h52m33s-dvd____D__-/vlc-record-2025-08-13-20h52m33s-dvd____D__-.disc.srt",
     category: "Action",
@@ -4788,7 +4789,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   {
     title: "The Lone Ranger 2013 (2013)",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
-    src: "https://archive.org/details/doctor-dolittle-1967/The Lone Ranger 2013.mp4",
+    src: "https://archive.org/download/doctor-dolittle-1967/The%20Lone%20Ranger%202013.mp4",
     thumb: "https://boonsartshop.com/wp-content/uploads/imported/6/ORIGINAL-MOVIE-POSTER-THE-LONE-RANGER-2013-DUTCH-UNFOLDED-TEASER-ONESHEET-DISNEY-185003540846.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category: "Action",
@@ -4820,7 +4821,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   {
     title: "Fiddler on the Roof 1971 (1971)",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
-    src: "https://archive.org/details/national-treasure-book-of-secrets-2007-720p/Fiddler on the Roof 1971.mp4",
+    src: "https://archive.org/download/national-treasure-book-of-secrets-2007-720p/Fiddler%20on%20the%20Roof%201971.mp4",
     thumb: "https://www.originalfilmart.com/cdn/shop/products/fiddler_on_the_roof_1971_twenty_four_sheet_original_film_art_2000x.jpg?v=1591654323",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category: "Action",
@@ -4836,7 +4837,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   {
     title: "The Black Hole 1979 (1979)",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
-    src: "https://archive.org/details/doctor-dolittle-1967/The Black Hole 1979.mp4",
+    src: "https://archive.org/download/doctor-dolittle-1967/The%20Black%20Hole%201979.mp4",
     thumb: "http://manapop.com/wp-content/uploads/2017/11/The-Black-Hole.png",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category: "Action",
@@ -4852,7 +4853,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   {
     title: "The War Within 2014 (2014)",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
-    src: "https://archive.org/details/national-treasure-book-of-secrets-2007-720p/The War Within 2014.mp4",
+    src: "https://archive.org/download/national-treasure-book-of-secrets-2007-720p/The%20War%20Within%202014.mp4",
     thumb: "https://vhx.imgix.net/upfaithfamily/assets/175024c3-1bc2-44ef-9142-c6ab9b8392ee-398cb761.jpg?auto=format,compress&fit=crop&h=720&w=1280",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category: "Action",
@@ -4908,7 +4909,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   {
     title: "The Hand of Death",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
-    src: "https://archive.org/details/the-hand-of-death-directed-by-john-woo-dubbed/2. Hand of Death %5BDirected by John Woo%5D (dubbed).mp4",
+    src: "https://archive.org/download/the-hand-of-death-directed-by-john-woo-dubbed/2.%20Hand%20of%20Death%20%5BDirected%20by%20John%20Woo%5D%20(dubbed).mp4",
     thumb: "https://3.bp.blogspot.com/-Avhy9XqfuAo/XI0sQ1g9ISI/AAAAAAAAKss/Pb3Yw3Np1O8dr2WH9ni_pZy4LUKCIHKlQCLcBGAs/s1600/Hand_Of_Death_La_Mano_De_La_Muerte-Caratula.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category: "Action",
@@ -4924,7 +4925,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   {
     title: "Enter the Game of Death (1978)",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
-    src: "https://archive.org/details/enter-the-game-of-death-1978-dvdrip-vhsrip/1. Enter the Game of Death%E2%80%AF(1978) DVDrip.mp4",
+    src: "https://archive.org/download/enter-the-game-of-death-1978-dvdrip-vhsrip/1.%20Enter%20the%20Game%20of%20Death%E2%80%AF(1978)%20DVDrip.mp4",
     thumb: "https://cdn.posteritati.com/posters/000/000/001/958/the-game-of-death-sm-web.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category: "Action",
@@ -4932,7 +4933,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   {
     title: "2  The New Dragon Gate Inn",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
-    src: "https://archive.org/details/green-snake-flying-dagger-new-dragon-gate-inn/2. The New Dragon Gate Inn %E6%96%B0%E9%BE%8D%E9%96%80%E5%AE%A2%E6%A3%A7.mp4",
+    src: "https://archive.org/download/green-snake-flying-dagger-new-dragon-gate-inn/2.%20The%20New%20Dragon%20Gate%20Inn%20%E6%96%B0%E9%BE%8D%E9%96%80%E5%AE%A2%E6%A3%A7.mp4",
     thumb: "https://i.ytimg.com/vi/eCy1YvYGsi0/maxresdefault.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category: "Action",
@@ -4940,7 +4941,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   {
     title: "Green Snake",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
-    src: "https://archive.org/details/green-snake-flying-dagger-new-dragon-gate-inn/1. Green Snake %E9%9D%92%E8%9B%87.mp4",
+    src: "https://archive.org/download/green-snake-flying-dagger-new-dragon-gate-inn/1.%20Green%20Snake%20%E9%9D%92%E8%9B%87.mp4",
     thumb: "https://www.scribblinggeek.com/wp-content/uploads/2021/12/green-snake-netflix-movie-review.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category: "Action",
@@ -4948,7 +4949,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   {
     title: "The 8 Diagram Pole Fighter [Subtitled]",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
-    src: "https://archive.org/details/the-8-diagram-pole-fighter-subtitled-dubbed/1. The 8 Diagram Pole Fighter %5BSubtitled%5D.mp4",
+    src: "https://archive.org/download/the-8-diagram-pole-fighter-subtitled-dubbed/1.%20The%208%20Diagram%20Pole%20Fighter%20%5BSubtitled%5D.mp4",
     thumb: "https://images.plex.tv/photo?size=large-1280&url=https://metadata-static.plex.tv/0/gracenote/0ac7d1836df33d15460fe419ccac67c0.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category: "Action",
@@ -4956,7 +4957,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   {
     title: "Hard Boiled(1992)",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
-    src: "https://archive.org/details/hard-boiled-and-the-killer-directors-cut-dvdrip-/1. Hard Boiled %E8%BE%A3%E6%89%8B%E7%A5%9E%E6%8E%A2 %5BDVDrip 1992%5D.mp4",
+    src: "https://archive.org/download/hard-boiled-and-the-killer-directors-cut-dvdrip-/1.%20Hard%20Boiled%20%E8%BE%A3%E6%89%8B%E7%A5%9E%E6%8E%A2%20%5BDVDrip%201992%5D.mp4",
     thumb: "https://gfx.videobuster.de/archive/v/cHCWt9k2JWwjZdB9fjcFDNAcz0lMkawtCUyRjA3JTJGaW1hmSUyRmpwZWclMkbSZPDeZTlisWRkZmMwMWZiszVh8NEwZtMuanBnJnI9aKYwMA/1992-wallpaper.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category: "Action",
@@ -4980,7 +4981,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   {
     title: "City On Fire (DVDrip)",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
-    src: "https://archive.org/details/city-on-fire-laserdiscrip-dvdrip/2. City On Fire (DVDrip).mp4",
+    src: "https://archive.org/download/city-on-fire-laserdiscrip-dvdrip/2.%20City%20On%20Fire%20(DVDrip).mp4",
     thumb: "https://www.critique-film.fr/wp-content/uploads/2026/04/City-on-Fire-BRD4K-Ouvert.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category: "Action",
@@ -4996,7 +4997,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   {
     title: "A Better Tomorrow",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
-    src: "https://archive.org/details/a-better-tomorrow-a-better-tomorrow-ii-english-dubbed/1. A Better Tomorrow (Full Feature English Dubbed).mp4",
+    src: "https://archive.org/download/a-better-tomorrow-a-better-tomorrow-ii-english-dubbed/1.%20A%20Better%20Tomorrow%20(Full%20Feature%20English%20Dubbed).mp4",
     thumb: "https://cultsploitation.com/wp-content/uploads/2026/05/A-Better-Tomorrow-4K-Blu-ray-menu.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category: "Action",
@@ -5004,7 +5005,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   {
     title: "A Better Tomorrow 2",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
-    src: "https://archive.org/details/a-better-tomorrow-a-better-tomorrow-ii-english-dubbed/2. A Better Tomorrow 2 (Full Feature English Dubbed).mp4",
+    src: "https://archive.org/download/a-better-tomorrow-a-better-tomorrow-ii-english-dubbed/2.%20A%20Better%20Tomorrow%202%20(Full%20Feature%20English%20Dubbed).mp4",
     thumb: "https://cultsploitation.com/wp-content/uploads/2026/05/A-Better-Tomorrow-II-4K-extras-menu-1.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category: "Action",
@@ -5012,7 +5013,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   {
     title: "A Better Tomorrow III",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
-    src: "https://archive.org/details/a-better-tomorrow-iii-love-death-in-saigon/1. A Better Tomorrow III%2C Love %26 Death in Saigon_.mp4",
+    src: "https://archive.org/download/a-better-tomorrow-iii-love-death-in-saigon/1.%20A%20Better%20Tomorrow%20III%2C%20Love%20%26%20Death%20in%20Saigon_.mp4",
     thumb: "https://asian-film.com/wp-content/themes/Video/thumb.php?src=https://asian-film.com/wp-content/uploads/2021/12/ying-hung-boon-sik-iii-zik-yeung-ji-gor_tete.jpg&w=630&zc=1&q=80&bid=1",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category: "Action",
@@ -5020,7 +5021,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   {
     title: "The Killer (1989)",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
-    src: "https://archive.org/details/the-killer-1989-theatrical-and-extended-cut/2. The Killer %E5%96%8B%E8%A1%80%E9%9B%99%E9%9B%84 (Extended cut 1989).mp4",
+    src: "https://archive.org/download/the-killer-1989-theatrical-and-extended-cut/2.%20The%20Killer%20%E5%96%8B%E8%A1%80%E9%9B%99%E9%9B%84%20(Extended%20cut%201989).mp4",
     thumb: "https://storagegohistorics.blob.core.windows.net/stock/17721-1.jpg?v=63884114583520",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category: "Action",
@@ -6512,7 +6513,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   },
   {
     title: "Vanishing Point 1997 ",
-    src: "https://archive.org/details/movies-zipped/Vanishing+Point.1997.ff.TV-film.2012.dvd.XviD.Viggo+Mortensen.Jason+Priestley/2.Vanishing+Point+1997.ff.TV-film+2012+dvd+XviD+movie.avi",
+    src: "https://archive.org/download/movies-zipped/Vanishing+Point.1997.ff.TV-film.2012.dvd.XviD.Viggo+Mortensen.Jason+Priestley/2.Vanishing+Point+1997.ff.TV-film+2012+dvd+XviD+movie.avi",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
     thumb: "https://www.moviemistakes.com/images/titles/social/4580.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
@@ -6584,7 +6585,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   },
   {
     title: "Poseidon (2006)",
-    src: "https://archive.org/details/the-poseidon-adventure-2005_202406/Poseidon+(2006)+%5B1080p%5D+%5BBluRay%5D+%5B5.1%5D+%5BYTS.MX%5D/Poseidon.2006.1080p.BluRay.x264.AAC5.1-%5BYTS.MX%5D.mp4",
+    src: "https://archive.org/download/the-poseidon-adventure-2005_202406/Poseidon+(2006)+%5B1080p%5D+%5BBluRay%5D+%5B5.1%5D+%5BYTS.MX%5D/Poseidon.2006.1080p.BluRay.x264.AAC5.1-%5BYTS.MX%5D.mp4",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
     thumb: "https://images.citiesbox.com/poster6/poseidon-2006-ds05-1.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
@@ -6608,7 +6609,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   },
   {
     title: "The Poseidon Adventure (2005)",
-    src: "https://archive.org/details/the-poseidon-adventure-2005_202406/The+Poseidon+Adventure+(2005)+%5B1080p%5D+%5BBluRay%5D+%5BYTS.MX%5D/The+Poseidon+Adventure+(2005).mp4",
+    src: "https://archive.org/download/the-poseidon-adventure-2005_202406/The+Poseidon+Adventure+(2005)+%5B1080p%5D+%5BBluRay%5D+%5BYTS.MX%5D/The+Poseidon+Adventure+(2005).mp4",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
     thumb: "https://www.iann.net/movies/poseidon_adventure/gallery/collectibles/posters/images/poseidon_poster_001.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
@@ -8360,7 +8361,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   },
   {
     title: "Conan+the+destroyer",
-    src: "https://archive.org/details/PG-movie-dump/conan+the+destroyer.mp4",
+    src: "https://archive.org/download/PG-movie-dump/conan+the+destroyer.mp4",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
     thumb: "https://www.cinemasterpieces.com/cdn/shop/files/7db9d7b8-ce88-46aa-bf5c-a6bb9d459544.jpg?v=1782347317",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
@@ -8372,7 +8373,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   },
   {
     title: "V\u00f6r\u00f6s+Szonja+ (1985)",
-    src: "https://archive.org/details/my-mp4-pack/V%C3%B6r%C3%B6s+Szonja+%5B1985%5D+Red+Sonja.mp4",
+    src: "https://archive.org/download/my-mp4-pack/V%C3%B6r%C3%B6s+Szonja+%5B1985%5D+Red+Sonja.mp4",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
     thumb: "https://videa.stb.hu/FWSpQUmcrk2CtNI7.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
@@ -8396,7 +8397,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   },
   {
     title: "Mongol+ (2007)",
-    src: "https://archive.org/details/my-mp4-pack/Mongol+%5B2007%5D.mp4",
+    src: "https://archive.org/download/my-mp4-pack/Mongol+%5B2007%5D.mp4",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
     thumb: "https://helloartsy.com/wp-content/uploads/kids/animals/how-to-draw-a-lion/how-to-draw-a-lion-step-9.jpg",
     subtitle: "https://archive.org/download/logan_202409/Logan.2017.720p.BRRip.X264.AC3-EVO%5B1%5D.srt",
@@ -8456,7 +8457,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   },
   {
     title: "Kill+Bill+Volume+01+2003+Movie",
-    src: "https://archive.org/details/quentin-tarantino-kill-bill-movies-collection/Kill+Bill+Volume+01+2003+Movie.mkv",
+    src: "https://archive.org/download/quentin-tarantino-kill-bill-movies-collection/Kill+Bill+Volume+01+2003+Movie.mkv",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
     thumb: "https://98types.co.uk/cdn/shop/files/modern-minimal-movies98-types-studiokill-bill-vol-1-2003-movie-poster-8002120.png?v=1775241684&width=1445",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
@@ -8468,7 +8469,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   },
   {
     title: "Kill+Bill+Volume+02+2004+Movie",
-    src: "https://archive.org/details/quentin-tarantino-kill-bill-movies-collection/Kill+Bill+Volume+02+2004+Movie.mkv",
+    src: "https://archive.org/download/quentin-tarantino-kill-bill-movies-collection/Kill+Bill+Volume+02+2004+Movie.mkv",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
     thumb: "https://thumbs.worthpoint.com/zoom/images1/1/0321/09/kill-bill-vol-original-movie-poster_1_e833ee60f7c3db5a0a2224711aac9115.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
@@ -8480,7 +8481,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   },
   {
     title: "Quentin+Tarantino+Kill+Bill+The+Whole+Bloody+Affair,+2025+Movie",
-    src: "https://archive.org/details/quentin-tarantino-kill-bill-movies-collection/Quentin+Tarantino+Kill+Bill+The+Whole+Bloody+Affair%2C+2025+Movie.mkv",
+    src: "https://archive.org/download/quentin-tarantino-kill-bill-movies-collection/Quentin+Tarantino+Kill+Bill+The+Whole+Bloody+Affair%2C+2025+Movie.mkv",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
     thumb: "http://georgekelley.org/wp-content/uploads/2025/12/KILL-BILL-THE-WHOLE-BLOODY-AFFAIR-1024x675.webp",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
@@ -8720,7 +8721,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   },
   {
     title: "1 +Supercop+ Police+Story+3 +\u8b66\u5bdf\u6545\u4e8b\uff13\u8d85\u7d1a\u8b66\u5bdf+ Dubbed+export+cut",
-    src: "https://archive.org/details/supercop-police-story-3--dubbed-subtitled-hong-kong/1.+Supercop+(Police+Story+3)+%E8%AD%A6%E5%AF%9F%E6%95%85%E4%BA%8B%EF%BC%93%E8%B6%85%E7%B4%9A%E8%AD%A6%E5%AF%9F+(DUBBED+EXPORT+CUT).mp4",
+    src: "https://archive.org/download/supercop-police-story-3--dubbed-subtitled-hong-kong/1.+Supercop+(Police+Story+3)+%E8%AD%A6%E5%AF%9F%E6%95%85%E4%BA%8B%EF%BC%93%E8%B6%85%E7%B4%9A%E8%AD%A6%E5%AF%9F+(DUBBED+EXPORT+CUT).mp4",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
     thumb: "https://gbaike-image.cdn.bcebos.com/7af40ad162d9f2d3572cf9d58cb59d13632762d066cd/7af40ad162d9f2d3572cf9d58cb59d13632762d066cd_url?x-bce-process=image/format,f_auto/resize,m_lfit,w_400,limit_1",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
@@ -8732,7 +8733,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   },
   {
     title: "1 +Yuen+Woo+Ping's+Iron+Monkey+ Subtitled+English",
-    src: "https://archive.org/details/yuen-woo-pings-iron-monkey/1.+Yuen+Woo+Ping's+Iron+Monkey+%5BSubtitled+English%5D.mp4",
+    src: "https://archive.org/download/yuen-woo-pings-iron-monkey/1.+Yuen+Woo+Ping's+Iron+Monkey+%5BSubtitled+English%5D.mp4",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
     thumb: "https://themindreels.com/wp-content/uploads/2013/08/iron-monkey-1993_80161371626603.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
@@ -8744,7 +8745,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   },
   {
     title: "2 +King+Boxer+ The+5+Fingers+Of+Death +remastered",
-    src: "https://archive.org/details/5-fingers-of-death-king-boxer-not-remastered-remastered/2.+King+Boxer+(The+5+Fingers+Of+Death)+remastered.mp4",
+    src: "https://archive.org/download/5-fingers-of-death-king-boxer-not-remastered-remastered/2.+King+Boxer+(The+5+Fingers+Of+Death)+remastered.mp4",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
     thumb: "https://www.hirescovers.net/gallery/albums/userpics/13565/normal_King_Boxer_miang.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
@@ -8756,7 +8757,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   },
   {
     title: "2 +The+Bodyguard+ (1973)",
-    src: "https://archive.org/details/the-bodyguard-chiba/2.+The+Bodyguard+(1973)+(Subtitled).mp4",
+    src: "https://archive.org/download/the-bodyguard-chiba/2.+The+Bodyguard+(1973)+(Subtitled).mp4",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
     thumb: "https://static.vecteezy.com/system/resources/previews/011/287/861/original/golden-number-2-png.png",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
@@ -8780,7 +8781,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   },
   {
     title: "Day+of+the+Jackal,+The+1973",
-    src: "https://archive.org/details/dads-army-1500-kbits/Day+of+the+Jackal%2C+The+1973.mp4",
+    src: "https://archive.org/download/dads-army-1500-kbits/Day+of+the+Jackal%2C+The+1973.mp4",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
     thumb: "https://www.vintagemovieposters.co.uk/wp-content/uploads/2016/04/IMG_1419.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
@@ -8804,7 +8805,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   },
   {
     title: "The Beekeeper (2024)",
-    src: "https://archive.org/details/movies-zipped/The+Beekeeper.2024.720p.AMZN.WEBRip.800MB.x264-GalaxyRG%5BTGx%5D.action.thriller.Jason+Statham/The.Beekeeper.2024.720p.AMZN.WEBRip.800MB.x264-GalaxyRG.mkv",
+    src: "https://archive.org/download/movies-zipped/The+Beekeeper.2024.720p.AMZN.WEBRip.800MB.x264-GalaxyRG%5BTGx%5D.action.thriller.Jason+Statham/The.Beekeeper.2024.720p.AMZN.WEBRip.800MB.x264-GalaxyRG.mkv",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
     thumb: "https://4kwallpapers.com/images/wallpapers/the-beekeeper-2024-2560x1440-14022.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
@@ -8876,7 +8877,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   },
   {
     title: "Heads Of State (2025)",
-    src: "https://archive.org/details/movies-zipped/heads.of.state.2025..action.comedy.John+Cena.Paddy+Considine.480p.web.x264.mkv",
+    src: "https://archive.org/download/movies-zipped/heads.of.state.2025..action.comedy.John+Cena.Paddy+Considine.480p.web.x264.mkv",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
     thumb: "https://vaguevisages.com/wp-content/uploads/2025/07/Heads-Of-State-Cast-Amazon-Every-Actor-Character.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
@@ -8888,7 +8889,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   },
   {
     title: "Zoom+ Tim+Allen,+Courtney+Cox +2007 XviD",
-    src: "https://archive.org/details/movies-zipped/Zoom+(Tim+Allen%2C+Courtney+Cox)+2007.XviD.avi",
+    src: "https://archive.org/download/movies-zipped/Zoom+(Tim+Allen%2C+Courtney+Cox)+2007.XviD.avi",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
     thumb: "https://m.media-amazon.com/images/M/MV5BZTQ1NGU5MmItNDg5Yi00OTY5LTlmYjEtOWVmNjhkNGZkYjY5XkEyXkFqcGc@._V1_.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
@@ -9008,7 +9009,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   },
   {
     title: "Crazy+enough",
-    src: "https://archive.org/details/PG-movie-dump/crazy+enough.mp4",
+    src: "https://archive.org/download/PG-movie-dump/crazy+enough.mp4",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
     thumb: "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/6c/e4/76/6ce476f2-bed5-1182-a76e-256a23afeea3/WW-artwork-16-9.png/1200x675.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
@@ -9020,7 +9021,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   },
   {
     title: "Major+Payne+ (1995)",
-    src: "https://archive.org/details/PG-movie-dump/Major+Payne+%5B1995%5D+%5BDVDRip+XviD%5D+%5BMulti+Subs%5D+%5B1337x%5D-Dita496.mp4",
+    src: "https://archive.org/download/PG-movie-dump/Major+Payne+%5B1995%5D+%5BDVDRip+XviD%5D+%5BMulti+Subs%5D+%5B1337x%5D-Dita496.mp4",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
     thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/MAJ_VS_LCDR.png/250px-MAJ_VS_LCDR.png",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
@@ -9032,7 +9033,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   },
   {
     title: "Daddy+daughter+trip",
-    src: "https://archive.org/details/PG-movie-dump/daddy+daughter+trip.mp4",
+    src: "https://archive.org/download/PG-movie-dump/daddy+daughter+trip.mp4",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
     thumb: "https://images.fanart.tv/fanart/daddy-daughter-trip-6571e581e5e30.png",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
@@ -9044,7 +9045,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   },
   {
     title: "Ernest+goes+to+jail",
-    src: "https://archive.org/details/PG-movie-dump/ernest+goes+to+jail.mp4",
+    src: "https://archive.org/download/PG-movie-dump/ernest+goes+to+jail.mp4",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
     thumb: "https://screencaps.us/wp-content/uploads/2021/07/ernestjail-movie-screencaps.com--1536x858.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
@@ -9056,7 +9057,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   },
   {
     title: "Get+smart+again",
-    src: "https://archive.org/details/PG-movie-dump/get+smart+again.mp4",
+    src: "https://archive.org/download/PG-movie-dump/get+smart+again.mp4",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
     thumb: "https://images.fanart.tv/fanart/get-smart-again-62e9b8ade33f6.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
@@ -9068,7 +9069,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   },
   {
     title: "Killer+bean+forever",
-    src: "https://archive.org/details/PG-movie-dump/killer+bean+forever.mp4",
+    src: "https://archive.org/download/PG-movie-dump/killer+bean+forever.mp4",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
     thumb: "https://metadata-static.plex.tv/5/gracenote/5e0fdd5126309e74c9c8fb955a62c181.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
@@ -9080,7 +9081,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   },
   {
     title: "Little+monsters",
-    src: "https://archive.org/details/PG-movie-dump/little+monsters.mp4",
+    src: "https://archive.org/download/PG-movie-dump/little+monsters.mp4",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
     thumb: "https://static1.srcdn.com/wordpress/wp-content/uploads/2020/09/Little-Monsters-Poster.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
@@ -9092,7 +9093,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   },
   {
     title: "The+longshots",
-    src: "https://archive.org/details/PG-movie-dump/the+longshots.mp4",
+    src: "https://archive.org/download/PG-movie-dump/the+longshots.mp4",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
     thumb: "https://i.ebayimg.com/images/g/BxwAAOSwwu1kR02V/s-l400.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
@@ -9104,7 +9105,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   },
   {
     title: "The+ron+clark+story",
-    src: "https://archive.org/details/PG-movie-dump/the+ron+clark+story.mp4",
+    src: "https://archive.org/download/PG-movie-dump/the+ron+clark+story.mp4",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
     thumb: "https://i.pinimg.com/originals/c9/9d/4f/c99d4f847b8d0d2275f7b5ae3d699307.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
@@ -9116,7 +9117,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   },
   {
     title: "The+stupids",
-    src: "https://archive.org/details/PG-movie-dump/the+stupids.mp4",
+    src: "https://archive.org/download/PG-movie-dump/the+stupids.mp4",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
     thumb: "https://is1-ssl.mzstatic.com/image/thumb/gL7-WK-_7NhhvibeTRDVCg/1200x675.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
@@ -9164,7 +9165,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   },
   {
     title: "Welcome+to+Sony+Semiconductor+World+ Feat +Genesis,+Yuji+Toriyama + 1990+Prototype+HDTV+1035i+Demo + Ipk3 LCsnLA",
-    src: "https://archive.org/details/draculas-haunted-castle-1996-1080i-hd-60-fps-hdvs-cg-showscan-ride-video-bx-xjrcurtm/Welcome+to+Sony+Semiconductor+World+(Feat.+Genesis%2C+Yuji+Toriyama)+(1990+Prototype+HDTV+1035i+Demo)+%5BIpk3-LCsnLA%5D.webm",
+    src: "https://archive.org/download/draculas-haunted-castle-1996-1080i-hd-60-fps-hdvs-cg-showscan-ride-video-bx-xjrcurtm/Welcome+to+Sony+Semiconductor+World+(Feat.+Genesis%2C+Yuji+Toriyama)+(1990+Prototype+HDTV+1035i+Demo)+%5BIpk3-LCsnLA%5D.webm",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
     thumb: "https://c8.alamy.com/comp/FB5YFE/taj-mahal-and-the-mughal-gardens-of-the-taj-mahal-agra-uttar-pradesh-FB5YFE.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
@@ -9176,7 +9177,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   },
   {
     title: "Stash+Movies+ +Over+America+\uff5c+Visual+Essay+\uff5c+Full+Movie+\uff5c+Tom+Skerritt",
-    src: "https://archive.org/details/draculas-haunted-castle-1996-1080i-hd-60-fps-hdvs-cg-showscan-ride-video-bx-xjrcurtm/Stash+Movies+-+Over+America+%EF%BD%9C+Visual+Essay+%EF%BD%9C+Full+Movie+%EF%BD%9C+Tom+Skerritt.mp4",
+    src: "https://archive.org/download/draculas-haunted-castle-1996-1080i-hd-60-fps-hdvs-cg-showscan-ride-video-bx-xjrcurtm/Stash+Movies+-+Over+America+%EF%BD%9C+Visual+Essay+%EF%BD%9C+Full+Movie+%EF%BD%9C+Tom+Skerritt.mp4",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
     thumb: "https://rjgdcnzjkzxpvqohbtdp.supabase.co/storage/v1/object/public/listicle-images/og-composite-3b76216d-db8d-4eb2-9f7a-ab5c115f23c4.png",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
@@ -9188,7 +9189,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   },
   {
     title: "Sony's+Waterfowl+At+WWT+Slimbridge+ 1993+Analog+HDTV+UNIHI+Outdoor+Trade+Show+Demo+Tape + FhCI7h7O8 W",
-    src: "https://archive.org/details/draculas-haunted-castle-1996-1080i-hd-60-fps-hdvs-cg-showscan-ride-video-bx-xjrcurtm/Sony's+Waterfowl+At+WWT+Slimbridge+(1993+Analog+HDTV+UNIHI+Outdoor+Trade+Show+Demo+Tape)+%5BFhCI7h7O8_w%5D.webm",
+    src: "https://archive.org/download/draculas-haunted-castle-1996-1080i-hd-60-fps-hdvs-cg-showscan-ride-video-bx-xjrcurtm/Sony's+Waterfowl+At+WWT+Slimbridge+(1993+Analog+HDTV+UNIHI+Outdoor+Trade+Show+Demo+Tape)+%5BFhCI7h7O8_w%5D.webm",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
     thumb: "https://i.ebayimg.com/images/g/3~EAAOSwxo5nHuKc/s-l400.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
@@ -9200,7 +9201,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   },
   {
     title: "Sony's+Okinawa+Underwater+ 1992+Analog+HDTV+MUSE+Hi Vision+Laserdisc+Footage + L9EfSR1LvGY",
-    src: "https://archive.org/details/draculas-haunted-castle-1996-1080i-hd-60-fps-hdvs-cg-showscan-ride-video-bx-xjrcurtm/Sony's+Okinawa+Underwater+(1992+Analog+HDTV+MUSE+Hi-Vision+Laserdisc+Footage)+%5BL9EfSR1LvGY%5D.webm",
+    src: "https://archive.org/download/draculas-haunted-castle-1996-1080i-hd-60-fps-hdvs-cg-showscan-ride-video-bx-xjrcurtm/Sony's+Okinawa+Underwater+(1992+Analog+HDTV+MUSE+Hi-Vision+Laserdisc+Footage)+%5BL9EfSR1LvGY%5D.webm",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
     thumb: "https://img.kleinanzeigen.de/api/v1/prod-ads/images/dc/dc8fe721-6ae8-4355-b50b-9eac13df972a?rule=$_59.JPG",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
@@ -9212,7 +9213,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   },
   {
     title: "Sony+HDL 2000+Demonstration+Disc+ 1988+Analog+HDTV+1080i+HDVS+Video+BGV + F uPJwsOs A",
-    src: "https://archive.org/details/draculas-haunted-castle-1996-1080i-hd-60-fps-hdvs-cg-showscan-ride-video-bx-xjrcurtm/Sony+HDL-2000+Demonstration+Disc+(1988+Analog+HDTV+1080i+HDVS+Video+BGV)+%5Bf_uPJwsOs_A%5D.webm",
+    src: "https://archive.org/download/draculas-haunted-castle-1996-1080i-hd-60-fps-hdvs-cg-showscan-ride-video-bx-xjrcurtm/Sony+HDL-2000+Demonstration+Disc+(1988+Analog+HDTV+1080i+HDVS+Video+BGV)+%5Bf_uPJwsOs_A%5D.webm",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
     thumb: "https://substackcdn.com/image/fetch/$s_!VVeC!,f_auto,q_auto:good,fl_progressive:steep/https://substack-post-media.s3.amazonaws.com/public/images/63a503d9-aa55-44c3-b92f-43b2bc948221_1280x720.png",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
@@ -9224,7 +9225,7 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
   },
   {
     title: "Sony+A+place+in+the+Sun+HD+ 7rkiLIEz32o",
-    src: "https://archive.org/details/draculas-haunted-castle-1996-1080i-hd-60-fps-hdvs-cg-showscan-ride-video-bx-xjrcurtm/Sony+A+place+in+the+Sun+HD+%5B7rkiLIEz32o%5D.mkv",
+    src: "https://archive.org/download/draculas-haunted-castle-1996-1080i-hd-60-fps-hdvs-cg-showscan-ride-video-bx-xjrcurtm/Sony+A+place+in+the+Sun+HD+%5B7rkiLIEz32o%5D.mkv",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
     thumb: "https://images.fanart.tv/fanart/a-place-in-the-sun-678a9ceed8271.png",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
