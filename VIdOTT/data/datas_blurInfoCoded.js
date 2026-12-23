@@ -316,7 +316,7 @@
   {
     title: "Up (2009)",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
-    src: "https://archive.org/download/Up.2009.720p.BluRay.x264.YIFY/Up.2009.720p.BluRay.x264.YIFY.mp4",
+    src: "https://dn711105.ca.archive.org/0/items/My-Favorite-Movies_202503/Up.mp4",
     thumb: "https://www.arthipo.com/image/cache/catalog/poster/movie/759-1554/pfilm1417-up-movie-poster-500x500h.webp",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category: "Family"
@@ -783,6 +783,7 @@
   {
     title: "E T The Extra Terrestrial (1982)",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
+    //src: "https://archive.org/download/e.-t.-l-extra-terrestre-1982/E.T.%20l%27Extra-Terrestre%20%281982%29.mp4",
     src: "https://archive.org/download/e.-t.-l-extra-terrestre-1982/E.T.%20l%27Extra-Terrestre%20%281982%29.mp4",
     thumb: "https://www.vintagemovieposters.co.uk/wp-content/uploads/2022/12/IMG_0175-scaled.jpeg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
@@ -1205,7 +1206,8 @@
   {
     title: "Honey, I Shrunk The Kids",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
-    src: "https://archive.org/download/honey-i-shrunk-the-kids-laserdisc-rf-capture/Honey%2C%20I%20Shrunk%20the%20Kids.mp4",
+    //src: "https://archive.org/download/honey-i-shrunk-the-kids-laserdisc-rf-capture/Honey%2C%20I%20Shrunk%20the%20Kids.mp4",
+    src: "https://dn711105.ca.archive.org/0/items/My-Favorite-Movies_202503/Honey%2C%20I%20Shrunk%20The%20Kids%21.mp4",
     thumb: "https://m.media-amazon.com/images/S/pv-target-images/069768fd28111534f17f2c09a975bc4c732ae221b65ab16f1edb2ece47748475.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category: "Family"
@@ -1475,7 +1477,7 @@
   {
     title: "Rush Hour (1998)",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
-    src: "https://archive.org/download/rush.-hour.-2.2001.1080p.-blu-ray.x-264.-yify_202306/Rush%20Hour%20%281998%29%201080p%20Hevc%20bluury%20.mp4",
+    src: "https://archive.org/download/My-Favorite-Movies_202503/Rush%20Hour%201.mp4",
     thumb: "https://i.etsystatic.com/61579341/r/il/127d15/7328191846/il_1080xN.7328191846_b7x9.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category: "Action"
@@ -1483,7 +1485,7 @@
   {
     title: "Rush Hour 2 (2001)",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
-    src: "https://archive.org/download/rush.-hour.-2.2001.1080p.-blu-ray.x-264.-yify_202306/Rush.Hour.2.2001.1080p.BluRay.x264.YIFY.mp4",
+    src: "https://archive.org/download/My-Favorite-Movies_202503/Rush%20Hour%202.mp4",
     thumb: "https://www.chisholm-poster.com/enlarge/CL85579.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category: "Action"
@@ -1491,7 +1493,7 @@
   {
     title: "Rush Hour 3 (2007)",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
-    src: "https://archive.org/download/rush.-hour.-2.2001.1080p.-blu-ray.x-264.-yify_202306/Rush%20Hour%203%20%282007%29%201080P%20Hevc%20Bluury.mp4",
+    src: "https://archive.org/download/My-Favorite-Movies_202503/Rush%20Hour%203.mp4",
     thumb: "https://ntvb.tmsimg.com/assets/p166593_v_h8_az.jpg?w=960&h=540",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category: "Action"
@@ -3712,7 +3714,7 @@
   {
     title: "Gone With The Wind(1939)",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
-    src: "https://ia800902.us.archive.org/35/items/some-of-the-best-movies-ever-produced/Gone%20With%20the%20Wind%2C%20by%20Victor%20Fleming%20%281939%29%20VHS.mp4",
+    src: "https://dn711003.ca.archive.org/0/items/TheScarlettOharaStory/WatchGoneWithTheWind1939.mp4",
     thumb: "https://c8.alamy.com/comp/R00CB0/gone-with-the-wind-year-1939-usa-director-victor-fleming-clark-gable-vivien-leigh-movie-poster-fr-R00CB0.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category: "unknown",
@@ -9151,87 +9153,64 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
       { start: "0:03", end: "0:05", opacity: 0.5 }
     ]
   },
+ 
   {
-    title: "Psychedelic Summer Lsd Visions @ Progressive Psy Trance Visual Trippy Mix (2019)",
-    src: "https://archive.org/download/psychedelic-summer-lsd-visions-progressive-psy-trance-visual-trippy-mix-2019/Psychedelic%20Summer%20LSD%20VISIONS%20%40%20Progressive%20Psy-Trance%20Visual%20Trippy%20MIX%202019.mp4",
+    title: "The Greatest Show On Earth (1952)",
+    src: "https://archive.org/download/the-ten-commandments-1956-charlton-heston-yul-brynner-anne-baxter-edward-g.-robi/THE%20GREATEST%20SHOW%20ON%20EARTH%20-%201952%20-%20Betty%20Hutton%20Cornel%20Wilde%20Charlton%20Heston%20James%20Stewart%20Dorothy%20Lamour%20-%20Director%20and%20Producer%20Cecl%20B%20DeMille.mp4",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
-    thumb: "https://i.ytimg.com/vi/eKFJXwFcHf8/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGH8gEyhkMA8=&rs=AOn4CLCR76Xdy85CPoccT3YrvI7WsF2iIg",
+    thumb: "https://cdn11.bigcommerce.com/s-yshlhd/images/stencil/1280x1280/products/23183/169682/thegreatestshowonearth_29382__70340.1617234050.jpg?c=2?imbypass=on",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category: "unknown", // "Action"|"Shorts"|"Family"|"Comedy"|"Drama"|"Thriller"|"Myth"|"Sci-Fi"|"Bio"|"Foreign"|["Action", "007"]
     blurTimecodes: [
-      { start: "0:01", end: "0:02", opacity: 0.5 },
+      { start: "0:00", end: "0:02", opacity: 0.5 },
       { start: "0:03", end: "0:05", opacity: 0.5 }
     ]
   },
   {
-    title: "Welcome+to+Sony+Semiconductor+World+ Feat +Genesis,+Yuji+Toriyama + 1990+Prototype+HDTV+1035i+Demo + Ipk3 LCsnLA",
-    src: "https://archive.org/download/draculas-haunted-castle-1996-1080i-hd-60-fps-hdvs-cg-showscan-ride-video-bx-xjrcurtm/Welcome+to+Sony+Semiconductor+World+(Feat.+Genesis%2C+Yuji+Toriyama)+(1990+Prototype+HDTV+1035i+Demo)+%5BIpk3-LCsnLA%5D.webm",
+    title: "The Sound Of Music Movie",
+    src: "https://archive.org/download/the-sound-of-music-movie/the-sound-of-music-movie.mp4",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
-    thumb: "https://c8.alamy.com/comp/FB5YFE/taj-mahal-and-the-mughal-gardens-of-the-taj-mahal-agra-uttar-pradesh-FB5YFE.jpg",
+    thumb: "https://sfo3.digitaloceanspaces.com/images.koolteee/wp-content/uploads/2024/04/03170553/The-Sound-Of-Music-Movie-Poster-2.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category: "unknown", // "Action"|"Shorts"|"Family"|"Comedy"|"Drama"|"Thriller"|"Myth"|"Sci-Fi"|"Bio"|"Foreign"|["Action", "007"]
     blurTimecodes: [
-      { start: "0:01", end: "0:02", opacity: 0.5 },
+      { start: "0:00", end: "0:02", opacity: 0.5 },
       { start: "0:03", end: "0:05", opacity: 0.5 }
     ]
   },
   {
-    title: "Stash+Movies+ +Over+America+\uff5c+Visual+Essay+\uff5c+Full+Movie+\uff5c+Tom+Skerritt",
-    src: "https://archive.org/download/draculas-haunted-castle-1996-1080i-hd-60-fps-hdvs-cg-showscan-ride-video-bx-xjrcurtm/Stash+Movies+-+Over+America+%EF%BD%9C+Visual+Essay+%EF%BD%9C+Full+Movie+%EF%BD%9C+Tom+Skerritt.mp4",
+    title: "The Sound Of Music (1965)",
+    src: "https://archive.org/download/the-sound-of-music-1965-1080p/The%20Sound%20of%20Music%20%281965%29%20%5B1080p%5D.mp4",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
-    thumb: "https://rjgdcnzjkzxpvqohbtdp.supabase.co/storage/v1/object/public/listicle-images/og-composite-3b76216d-db8d-4eb2-9f7a-ab5c115f23c4.png",
-    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    thumb: "https://gclh.zaptv.com/dfJ2nv-9uf4wpz0CviMN7mmYVl5WsFFSl5w_v_SpyWxNDuWeLqNxTRpN9ycifZanzuqv0KmPukloWadHK0LLg64=e365-w1200-h630-l75-v1-p",
+    subtitle: "https://archive.org/download/the-omen-1976_202611/the%20omen%20%281976%29%20-%20english.srt",
     category: "unknown", // "Action"|"Shorts"|"Family"|"Comedy"|"Drama"|"Thriller"|"Myth"|"Sci-Fi"|"Bio"|"Foreign"|["Action", "007"]
     blurTimecodes: [
-      { start: "0:01", end: "0:02", opacity: 0.5 },
+      { start: "0:00", end: "0:02", opacity: 0.5 },
       { start: "0:03", end: "0:05", opacity: 0.5 }
     ]
   },
   {
-    title: "Sony's+Waterfowl+At+WWT+Slimbridge+ 1993+Analog+HDTV+UNIHI+Outdoor+Trade+Show+Demo+Tape + FhCI7h7O8 W",
-    src: "https://archive.org/download/draculas-haunted-castle-1996-1080i-hd-60-fps-hdvs-cg-showscan-ride-video-bx-xjrcurtm/Sony's+Waterfowl+At+WWT+Slimbridge+(1993+Analog+HDTV+UNIHI+Outdoor+Trade+Show+Demo+Tape)+%5BFhCI7h7O8_w%5D.webm",
+    title: "100 Masterpiece",
+    src: "https://dn800201.us.archive.org/0/items/100-masterpiece/100%20masterpiece.mp4",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
-    thumb: "https://i.ebayimg.com/images/g/3~EAAOSwxo5nHuKc/s-l400.jpg",
+    thumb: "https://mir-s3-cdn-cf.behance.net/project_modules/fs/520c4a72680777.5bf7fc117b9f2.png",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category: "unknown", // "Action"|"Shorts"|"Family"|"Comedy"|"Drama"|"Thriller"|"Myth"|"Sci-Fi"|"Bio"|"Foreign"|["Action", "007"]
     blurTimecodes: [
-      { start: "0:01", end: "0:02", opacity: 0.5 },
+      { start: "0:00", end: "0:02", opacity: 0.5 },
       { start: "0:03", end: "0:05", opacity: 0.5 }
     ]
   },
   {
-    title: "Sony's+Okinawa+Underwater+ 1992+Analog+HDTV+MUSE+Hi Vision+Laserdisc+Footage + L9EfSR1LvGY",
-    src: "https://archive.org/download/draculas-haunted-castle-1996-1080i-hd-60-fps-hdvs-cg-showscan-ride-video-bx-xjrcurtm/Sony's+Okinawa+Underwater+(1992+Analog+HDTV+MUSE+Hi-Vision+Laserdisc+Footage)+%5BL9EfSR1LvGY%5D.webm",
+    title: "The Omen (1976)",
+    src: "https://archive.org/download/the-omen-1976_202611/the%20omen%20%281976%29.mp4",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
-    thumb: "https://img.kleinanzeigen.de/api/v1/prod-ads/images/dc/dc8fe721-6ae8-4355-b50b-9eac13df972a?rule=$_59.JPG",
-    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    thumb: "https://dygtyjqp7pi0m.cloudfront.net/i/77879/59739863_1.jpg?v=8DEA01F3D694A90",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/the%20omen%20%281976%29%20-%20english.srt",
     category: "unknown", // "Action"|"Shorts"|"Family"|"Comedy"|"Drama"|"Thriller"|"Myth"|"Sci-Fi"|"Bio"|"Foreign"|["Action", "007"]
     blurTimecodes: [
-      { start: "0:01", end: "0:02", opacity: 0.5 },
-      { start: "0:03", end: "0:05", opacity: 0.5 }
-    ]
-  },
-  {
-    title: "Sony+HDL 2000+Demonstration+Disc+ 1988+Analog+HDTV+1080i+HDVS+Video+BGV + F uPJwsOs A",
-    src: "https://archive.org/download/draculas-haunted-castle-1996-1080i-hd-60-fps-hdvs-cg-showscan-ride-video-bx-xjrcurtm/Sony+HDL-2000+Demonstration+Disc+(1988+Analog+HDTV+1080i+HDVS+Video+BGV)+%5Bf_uPJwsOs_A%5D.webm",
-    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
-    thumb: "https://substackcdn.com/image/fetch/$s_!VVeC!,f_auto,q_auto:good,fl_progressive:steep/https://substack-post-media.s3.amazonaws.com/public/images/63a503d9-aa55-44c3-b92f-43b2bc948221_1280x720.png",
-    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
-    category: "unknown", // "Action"|"Shorts"|"Family"|"Comedy"|"Drama"|"Thriller"|"Myth"|"Sci-Fi"|"Bio"|"Foreign"|["Action", "007"]
-    blurTimecodes: [
-      { start: "0:01", end: "0:02", opacity: 0.5 },
-      { start: "0:03", end: "0:05", opacity: 0.5 }
-    ]
-  },
-  {
-    title: "Sony+A+place+in+the+Sun+HD+ 7rkiLIEz32o",
-    src: "https://archive.org/download/draculas-haunted-castle-1996-1080i-hd-60-fps-hdvs-cg-showscan-ride-video-bx-xjrcurtm/Sony+A+place+in+the+Sun+HD+%5B7rkiLIEz32o%5D.mkv",
-    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
-    thumb: "https://images.fanart.tv/fanart/a-place-in-the-sun-678a9ceed8271.png",
-    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
-    category: "unknown", // "Action"|"Shorts"|"Family"|"Comedy"|"Drama"|"Thriller"|"Myth"|"Sci-Fi"|"Bio"|"Foreign"|["Action", "007"]
-    blurTimecodes: [
-      { start: "0:01", end: "0:02", opacity: 0.5 },
+      { start: "0:00", end: "0:02", opacity: 0.5 },
       { start: "0:03", end: "0:05", opacity: 0.5 }
     ]
   },
@@ -9618,6 +9597,90 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category: "unknown",
   },
+ {
+    title: "Psychedelic Summer Lsd Visions @ Progressive Psy Trance Visual Trippy Mix (2019)",
+    src: "https://archive.org/download/psychedelic-summer-lsd-visions-progressive-psy-trance-visual-trippy-mix-2019/Psychedelic%20Summer%20LSD%20VISIONS%20%40%20Progressive%20Psy-Trance%20Visual%20Trippy%20MIX%202019.mp4",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
+    thumb: "https://i.ytimg.com/vi/eKFJXwFcHf8/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGH8gEyhkMA8=&rs=AOn4CLCR76Xdy85CPoccT3YrvI7WsF2iIg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "unknown", // "Action"|"Shorts"|"Family"|"Comedy"|"Drama"|"Thriller"|"Myth"|"Sci-Fi"|"Bio"|"Foreign"|["Action", "007"]
+    blurTimecodes: [
+      { start: "0:01", end: "0:02", opacity: 0.5 },
+      { start: "0:03", end: "0:05", opacity: 0.5 }
+    ]
+  },
+  {
+    title: "Welcome+to+Sony+Semiconductor+World+ Feat +Genesis,+Yuji+Toriyama + 1990+Prototype+HDTV+1035i+Demo + Ipk3 LCsnLA",
+    src: "https://archive.org/download/draculas-haunted-castle-1996-1080i-hd-60-fps-hdvs-cg-showscan-ride-video-bx-xjrcurtm/Welcome+to+Sony+Semiconductor+World+(Feat.+Genesis%2C+Yuji+Toriyama)+(1990+Prototype+HDTV+1035i+Demo)+%5BIpk3-LCsnLA%5D.webm",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
+    thumb: "https://c8.alamy.com/comp/FB5YFE/taj-mahal-and-the-mughal-gardens-of-the-taj-mahal-agra-uttar-pradesh-FB5YFE.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "unknown", // "Action"|"Shorts"|"Family"|"Comedy"|"Drama"|"Thriller"|"Myth"|"Sci-Fi"|"Bio"|"Foreign"|["Action", "007"]
+    blurTimecodes: [
+      { start: "0:01", end: "0:02", opacity: 0.5 },
+      { start: "0:03", end: "0:05", opacity: 0.5 }
+    ]
+  },
+  {
+    title: "Stash+Movies+ +Over+America+\uff5c+Visual+Essay+\uff5c+Full+Movie+\uff5c+Tom+Skerritt",
+    src: "https://archive.org/download/draculas-haunted-castle-1996-1080i-hd-60-fps-hdvs-cg-showscan-ride-video-bx-xjrcurtm/Stash+Movies+-+Over+America+%EF%BD%9C+Visual+Essay+%EF%BD%9C+Full+Movie+%EF%BD%9C+Tom+Skerritt.mp4",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
+    thumb: "https://rjgdcnzjkzxpvqohbtdp.supabase.co/storage/v1/object/public/listicle-images/og-composite-3b76216d-db8d-4eb2-9f7a-ab5c115f23c4.png",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "unknown", // "Action"|"Shorts"|"Family"|"Comedy"|"Drama"|"Thriller"|"Myth"|"Sci-Fi"|"Bio"|"Foreign"|["Action", "007"]
+    blurTimecodes: [
+      { start: "0:01", end: "0:02", opacity: 0.5 },
+      { start: "0:03", end: "0:05", opacity: 0.5 }
+    ]
+  },
+  {
+    title: "Sony's+Waterfowl+At+WWT+Slimbridge+ 1993+Analog+HDTV+UNIHI+Outdoor+Trade+Show+Demo+Tape + FhCI7h7O8 W",
+    src: "https://archive.org/download/draculas-haunted-castle-1996-1080i-hd-60-fps-hdvs-cg-showscan-ride-video-bx-xjrcurtm/Sony's+Waterfowl+At+WWT+Slimbridge+(1993+Analog+HDTV+UNIHI+Outdoor+Trade+Show+Demo+Tape)+%5BFhCI7h7O8_w%5D.webm",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
+    thumb: "https://i.ebayimg.com/images/g/3~EAAOSwxo5nHuKc/s-l400.jpg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "unknown", // "Action"|"Shorts"|"Family"|"Comedy"|"Drama"|"Thriller"|"Myth"|"Sci-Fi"|"Bio"|"Foreign"|["Action", "007"]
+    blurTimecodes: [
+      { start: "0:01", end: "0:02", opacity: 0.5 },
+      { start: "0:03", end: "0:05", opacity: 0.5 }
+    ]
+  },
+  {
+    title: "Sony's+Okinawa+Underwater+ 1992+Analog+HDTV+MUSE+Hi Vision+Laserdisc+Footage + L9EfSR1LvGY",
+    src: "https://archive.org/download/draculas-haunted-castle-1996-1080i-hd-60-fps-hdvs-cg-showscan-ride-video-bx-xjrcurtm/Sony's+Okinawa+Underwater+(1992+Analog+HDTV+MUSE+Hi-Vision+Laserdisc+Footage)+%5BL9EfSR1LvGY%5D.webm",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
+    thumb: "https://img.kleinanzeigen.de/api/v1/prod-ads/images/dc/dc8fe721-6ae8-4355-b50b-9eac13df972a?rule=$_59.JPG",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "unknown", // "Action"|"Shorts"|"Family"|"Comedy"|"Drama"|"Thriller"|"Myth"|"Sci-Fi"|"Bio"|"Foreign"|["Action", "007"]
+    blurTimecodes: [
+      { start: "0:01", end: "0:02", opacity: 0.5 },
+      { start: "0:03", end: "0:05", opacity: 0.5 }
+    ]
+  },
+  {
+    title: "Sony+HDL 2000+Demonstration+Disc+ 1988+Analog+HDTV+1080i+HDVS+Video+BGV + F uPJwsOs A",
+    src: "https://archive.org/download/draculas-haunted-castle-1996-1080i-hd-60-fps-hdvs-cg-showscan-ride-video-bx-xjrcurtm/Sony+HDL-2000+Demonstration+Disc+(1988+Analog+HDTV+1080i+HDVS+Video+BGV)+%5Bf_uPJwsOs_A%5D.webm",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
+    thumb: "https://substackcdn.com/image/fetch/$s_!VVeC!,f_auto,q_auto:good,fl_progressive:steep/https://substack-post-media.s3.amazonaws.com/public/images/63a503d9-aa55-44c3-b92f-43b2bc948221_1280x720.png",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "unknown", // "Action"|"Shorts"|"Family"|"Comedy"|"Drama"|"Thriller"|"Myth"|"Sci-Fi"|"Bio"|"Foreign"|["Action", "007"]
+    blurTimecodes: [
+      { start: "0:01", end: "0:02", opacity: 0.5 },
+      { start: "0:03", end: "0:05", opacity: 0.5 }
+    ]
+  },
+  {
+    title: "Sony+A+place+in+the+Sun+HD+ 7rkiLIEz32o",
+    src: "https://archive.org/download/draculas-haunted-castle-1996-1080i-hd-60-fps-hdvs-cg-showscan-ride-video-bx-xjrcurtm/Sony+A+place+in+the+Sun+HD+%5B7rkiLIEz32o%5D.mkv",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
+    thumb: "https://images.fanart.tv/fanart/a-place-in-the-sun-678a9ceed8271.png",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "unknown", // "Action"|"Shorts"|"Family"|"Comedy"|"Drama"|"Thriller"|"Myth"|"Sci-Fi"|"Bio"|"Foreign"|["Action", "007"]
+    blurTimecodes: [
+      { start: "0:01", end: "0:02", opacity: 0.5 },
+      { start: "0:03", end: "0:05", opacity: 0.5 }
+    ]
+  },
 
   {
     title: "Bbc Horizon (2012)",
@@ -9715,6 +9778,124 @@ src: "https://ia601901.us.archive.org/29/items/ghostbusters-1984_202510/Ghostbus
       series: "SEVEN WORLDS ONE PLANET",
       episode: 8,
       episodeTitle: "Africa"
+    },
+
+    {
+      title: "JourneysToTheEndsOfTheEarth-Ep01 Afghanistan",
+      AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
+      src: "https://ia801001.us.archive.org/26/items/journeys-to-the-ends-of-the-earth-complete/Journeys%20S01E01%20-%20Afghanistan.mp4",
+      thumb: "https://images.plex.tv/photo?size=large-1280&url=https%3A%2F%2Fassets.fanart.tv%2Ffanart%2Fjourneys-to-the-ends-of-the-earth-4f450fc331e73.jpg",
+      series: "JourneysToTheEndsOfTheEarth",
+      episode: 1,
+      episodeTitle: "Afghanistan"
+    },
+    {
+      title: "JourneysToTheEndsOfTheEarth-Ep02 Iran",
+      AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
+      src: "https://archive.org/download/journeys-to-the-ends-of-the-earth-complete/Journeys%20S01E02%20-%20Iran.mp4",
+      thumb: "https://images.plex.tv/photo?size=large-1280&url=https%3A%2F%2Fassets.fanart.tv%2Ffanart%2Fjourneys-to-the-ends-of-the-earth-4f450fc331e73.jpg",
+      series: "JourneysToTheEndsOfTheEarth",
+      episode: 2,
+      episodeTitle: "Iran"
+    },
+    {
+      title: "JourneysToTheEndsOfTheEarth-Ep03 Pakistan",
+      AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
+      src: "https://ia801001.us.archive.org/26/items/journeys-to-the-ends-of-the-earth-complete/Journeys%20S01E03%20-%20Pakistan.mp4",
+      thumb: "https://images.plex.tv/photo?size=large-1280&url=https%3A%2F%2Fassets.fanart.tv%2Ffanart%2Fjourneys-to-the-ends-of-the-earth-4f450fc331e73.jpg",
+      series: "JourneysToTheEndsOfTheEarth",
+      episode: 3,
+      episodeTitle: "Pakistan"
+    },
+    {
+      title: "JourneysToTheEndsOfTheEarth-Ep04 Kamchatka",
+      AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
+      src: "https://ia801001.us.archive.org/26/items/journeys-to-the-ends-of-the-earth-complete/Journeys%20S01E04%20-%20Kamchatka.mp4",
+      thumb: "https://images.plex.tv/photo?size=large-1280&url=https%3A%2F%2Fassets.fanart.tv%2Ffanart%2Fjourneys-to-the-ends-of-the-earth-4f450fc331e73.jpg",
+      series: "JourneysToTheEndsOfTheEarth",
+      episode: 4,
+      episodeTitle: "Kamchatka"
+    },
+    {
+      title: "JourneysToTheEndsOfTheEarth-Ep05 Peru",
+      AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
+      src: "https://ia601001.us.archive.org/26/items/journeys-to-the-ends-of-the-earth-complete/Journeys%20S02E01%20-%20Peru.mp4",
+      thumb: "https://images.plex.tv/photo?size=large-1280&url=https%3A%2F%2Fassets.fanart.tv%2Ffanart%2Fjourneys-to-the-ends-of-the-earth-4f450fc331e73.jpg",
+      series: "JourneysToTheEndsOfTheEarth",
+      episode: 5,
+      episodeTitle: "Peru"
+    },
+    {
+      title: "JourneysToTheEndsOfTheEarth-Ep06 Bolivia",
+      AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
+      src: "https://ia801001.us.archive.org/26/items/journeys-to-the-ends-of-the-earth-complete/Journeys%20S02E02%20-%20Bolivia.mp4",
+      thumb: "https://images.plex.tv/photo?size=large-1280&url=https%3A%2F%2Fassets.fanart.tv%2Ffanart%2Fjourneys-to-the-ends-of-the-earth-4f450fc331e73.jpg",
+      series: "JourneysToTheEndsOfTheEarth",
+      episode: 6,
+      episodeTitle: "Bolivia"
+    },
+    {
+      title: "JourneysToTheEndsOfTheEarth-Ep07 Cambodia",
+      AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
+      src: "https://ia601001.us.archive.org/26/items/journeys-to-the-ends-of-the-earth-complete/Journeys%20S02E03%20-%20Cambodia.mp4",
+      thumb: "https://images.plex.tv/photo?size=large-1280&url=https%3A%2F%2Fassets.fanart.tv%2Ffanart%2Fjourneys-to-the-ends-of-the-earth-4f450fc331e73.jpg",
+      series: "JourneysToTheEndsOfTheEarth",
+      episode: 7,
+      episodeTitle: "Cambodia"
+    },
+    {
+      title: "JourneysToTheEndsOfTheEarth-Ep08 Gorgia",
+      AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
+      src: "https://ia601001.us.archive.org/26/items/journeys-to-the-ends-of-the-earth-complete/Journeys%20S02E04%20-%20Georgia.mp4",
+      thumb: "https://images.plex.tv/photo?size=large-1280&url=https%3A%2F%2Fassets.fanart.tv%2Ffanart%2Fjourneys-to-the-ends-of-the-earth-4f450fc331e73.jpg",
+      series: "JourneysToTheEndsOfTheEarth",
+      episode: 8,
+      episodeTitle: "Gorgia"
+    },
+    {
+      title: "JourneysToTheEndsOfTheEarth-Ep09 Niger",
+      AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
+      src: "https://ia601001.us.archive.org/26/items/journeys-to-the-ends-of-the-earth-complete/Journeys%20S03E01%20-%20Niger.mp4",
+      thumb: "https://images.plex.tv/photo?size=large-1280&url=https%3A%2F%2Fassets.fanart.tv%2Ffanart%2Fjourneys-to-the-ends-of-the-earth-4f450fc331e73.jpg",
+      series: "JourneysToTheEndsOfTheEarth",
+      episode: 9,
+      episodeTitle: "Niger"
+    },
+    {
+      title: "JourneysToTheEndsOfTheEarth-Ep10 Libiya",
+      AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
+      src: "https://archive.org/download/journeys-to-the-ends-of-the-earth-complete/Journeys%20S03E02%20-%20Libya.mp4",
+      thumb: "https://images.plex.tv/photo?size=large-1280&url=https%3A%2F%2Fassets.fanart.tv%2Ffanart%2Fjourneys-to-the-ends-of-the-earth-4f450fc331e73.jpg",
+      series: "JourneysToTheEndsOfTheEarth",
+      episode: 10,
+      episodeTitle: "Libiya"
+    },
+    {
+      title: "JourneysToTheEndsOfTheEarth-Ep11 Ethiopia",
+      AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
+      src: "https://archive.org/download/journeys-to-the-ends-of-the-earth-complete/Journeys%20S03E03%20-%20Ethiopia.mp4",
+      thumb: "https://images.plex.tv/photo?size=large-1280&url=https%3A%2F%2Fassets.fanart.tv%2Ffanart%2Fjourneys-to-the-ends-of-the-earth-4f450fc331e73.jpg",
+      series: "JourneysToTheEndsOfTheEarth",
+      episode: 11,
+      episodeTitle: "Ethiopia"
+    },
+    {
+      title: "JourneysToTheEndsOfTheEarth-Ep12 Kenya",
+      AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
+      src: "https://ia601001.us.archive.org/26/items/journeys-to-the-ends-of-the-earth-complete/Journeys%20S03E04%20-%20Kenya.mp4",
+      thumb: "https://images.plex.tv/photo?size=large-1280&url=https%3A%2F%2Fassets.fanart.tv%2Ffanart%2Fjourneys-to-the-ends-of-the-earth-4f450fc331e73.jpg",
+      series: "JourneysToTheEndsOfTheEarth",
+      episode: 12,
+      episodeTitle: "Kenya"
+    },
+    {
+      title: "JourneysToTheEndsOfTheEarth-Ep13 Sudan",
+      AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
+      src: "https://ia801001.us.archive.org/26/items/journeys-to-the-ends-of-the-earth-complete/Journeys%20S03E05%20-%20Sudan.mp4",
+      thumb: "https://images.plex.tv/photo?size=large-1280&url=https%3A%2F%2Fassets.fanart.tv%2Ffanart%2Fjourneys-to-the-ends-of-the-earth-4f450fc331e73.jpg",
+      series: "JourneysToTheEndsOfTheEarth",
+      episode: 13,
+      episodeTitle: "Sudan"
     },
 
     {
