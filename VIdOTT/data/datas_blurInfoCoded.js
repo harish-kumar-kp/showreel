@@ -784,7 +784,7 @@
     title: "E T The Extra Terrestrial (1982)",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
     //src: "https://archive.org/download/e.-t.-l-extra-terrestre-1982/E.T.%20l%27Extra-Terrestre%20%281982%29.mp4",
-    src: "https://archive.org/download/e.-t.-l-extra-terrestre-1982/E.T.%20l%27Extra-Terrestre%20%281982%29.mp4",
+    src: "https://archive.org/download/My-Favorite-Movies_202503/E.T%20The%20Extra%20Terrestrial.mp4",
     thumb: "https://www.vintagemovieposters.co.uk/wp-content/uploads/2022/12/IMG_0175-scaled.jpeg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category:  "Family",
@@ -1239,8 +1239,8 @@
 
    {
       title: "DUMB & DUMBER 1994",
-      AspectRatio: "zoom", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
-      src: "https://ia600700.us.archive.org/32/items/dumb-and-dumber-dvdiso/DUMBDUMBER.mp4",
+      AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
+      src: "https://archive.org/download/lord-of-the-rings-two-towers-ext-2002-1080p-blu-ray-qebs-5-aac-51-ps-3-mp-4-fasm/1994%20%E2%80%A2%20Dumb%20and%20Dumber%20%E2%80%A2%20%28EXTENDED%2C%20Farce%2C%20Buddy%20Comedy%2C%20Slapstick%2C%20Comedy%29%20%E2%80%A2%20Jim%20Carrey%2C%20Jeff%20Daniels%2C%20Lauren%20Holly.mp4",
       thumb: "https://shatpod.com/movies/wp-content/uploads/Dumb-and-Dumber-Poster-1994.jpg",
       subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
       category: "Comedy"
@@ -1372,7 +1372,7 @@
   {
     title: "White Chicks (2004)",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze"
-    src: "https://archive.org/download/white.-chicks.-2004.1080p.-webrip.x-264-yts.-am/White.Chicks.2004.1080p.WEBRip.x264-%5BYTS.AM%5D.mp4",
+    src: "https://ia600801.us.archive.org/31/items/white.-chicks.-2004.-unrated.-1080p.-webrip.x-264-rarbg_202605/White.Chicks.2004.UNRATED.1080p.WEBRip.x264-RARBG.mp4",
     thumb: "https://resizing.flixster.com/LQZxAPtD0re7YXCWW4NdF7kw1wE=/fit-in/352x330/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34622_v_h8_ad.jpg",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category: "Comedy"
@@ -2608,7 +2608,11 @@
     src: "https://archive.org/download/the.-specialist.-1994.720p.-brrip.x-264.-yify/The.Specialist.1994.720p.BRrip.x264.YIFY.mp4",
     thumb: "https://www.picclickimg.com/zqUAAOSwk4Rc8peF/The-Specialist-Original-VHS-Movie-A3-Poster-Sylvester.webp",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
-    category: "Action"
+    category: "Action",
+      blurTimecodes: [
+        { start: "1:45", end: "1:47", opacity: 0.2 },
+        { start: "74:04", end: "77:27", opacity: 0.9 }
+      ]
   },
   {
     title: "Judge Dredd (1995)",
@@ -4383,8 +4387,17 @@
   {
     title: "Speed (1994)",
     AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
-    src: "https://ia903103.us.archive.org/1/items/speed.-1994.720p.-br-rip.x-264.-bokutox.-yify/Speed.1994.720p.BrRip.x264.BOKUTOX.YIFY.mp4",
+    //src: "https://ia903103.us.archive.org/1/items/speed.-1994.720p.-br-rip.x-264.-bokutox.-yify/Speed.1994.720p.BrRip.x264.BOKUTOX.YIFY.mp4",
+    src:"https://archive.org/details/chain.-reaction.-blu-ray.-1080p.x-264.5.1.-judas/Speed+(1994)+1080p-H264-AC+3+(DolbyDigital-5.1)+%26+nickarad.mp4",
     thumb: "https://www.vintagemovieposters.co.uk/wp-content/uploads/2015/01/IMG_7578-scaled.jpeg",
+    subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
+    category: "Action",
+  },
+ {
+    title: "Chain Reaction (1996)",
+    AspectRatio: "fit", // "fit" (default) | "fill" | "zoom" | "16:9" | "4:3" | "squeeze" 
+    src:"https://archive.org/details/chain.-reaction.-blu-ray.-1080p.x-264.5.1.-judas/Chain.Reaction.BluRay.1080p.x264.5.1.Judas.mp4",
+    thumb: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTy184p_xl3pQpbuQuKtBK1Xep1pmdj5KJrH39xFZTvDm8kdy4Qm5e4b8U&s=10",
     subtitle: "https://raw.githubusercontent.com/harish-kumar-kp/showreel/main/VIdOTT/subtitles/Dummy_Subtitles.srt",
     category: "Action",
   },
